@@ -1,6 +1,6 @@
 # Documentação do Sistema
 
-* [Documento de Visão](https://github.com/lab-ds/lds-2019-d1-Carinaemerim/wiki/Documento-de-Vis%C3%A3o)
+* [Documento de Visão](https://github.com/Carinaemerim/petlandia/wiki/Documento-de-vis%C3%A3o)
 * [Diagrama de Caso de Uso](https://github.com/lab-ds/lds-2019-d1-Carinaemerim/wiki/Diagrama-de-Caso-de-Uso)
 * [Regras de Negócio e Mensagens do Sistema](https://github.com/lab-ds/lds-2019-d1-Carinaemerim/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema)
 
