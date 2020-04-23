@@ -1,25 +1,19 @@
-## Bem vindo à Wiki Petlandia!
+# Documentação do Sistema
 
-### Casos de Uso
-_Visitante_
-- Visualizar anúncios extend filtrar anúncios
-- Cadastrar novo usuário
+* [Documento de Visão](https://github.com/lab-ds/lds-2019-d1-Carinaemerim/wiki/Documento-de-Vis%C3%A3o)
+* [Diagrama de Caso de Uso](https://github.com/lab-ds/lds-2019-d1-Carinaemerim/wiki/Diagrama-de-Caso-de-Uso)
+* [Regras de Negócio e Mensagens do Sistema](https://github.com/lab-ds/lds-2019-d1-Carinaemerim/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema)
 
-_Usuário logado (Herança visitante)_
-- Gerenciar comentários (apenas os seus);
-- Gerenciar anúncios (apenas os seus);
-- Gerenciar usuário (apenas o seu);
-- Denunciar comentários;
-- Denunciar anúncios;
+## Especificação de Casos de uso
+
+* [cdU001 - Visualizar Anúncios](https://github.com/lab-ds/lds-2019-d1-Carinaemerim/wiki/cdU001---Visualizar-An%C3%BAncio)
+
+## Teste de Software 
+
+* [Plano de Teste](https://github.com/lab-ds/lds-2019-d1-Carinaemerim/wiki/Plano-de-Teste)
+* [CdT001 - Visualizar Anúncio](https://github.com/lab-ds/lds-2019-d1-Carinaemerim/wiki/CdT001-Visualizar-An%C3%BAncios)
 
 
-_Moderador (herança Usuário logado)_
-- Excluir anúncios;
-- Excluir comentários;
-
-_Administrador (herança moderador)_
-- Excluir usuários;
-- Gerenciar usuário moderador.
 
 
 
