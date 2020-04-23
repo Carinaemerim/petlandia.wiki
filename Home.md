@@ -11,7 +11,7 @@
 ## Teste de Software 
 
 * [Plano de Teste](https://github.com/lab-ds/lds-2019-d1-Carinaemerim/wiki/Plano-de-Teste)
-* [CdT001 - Visualizar Anúncio](https://github.com/lab-ds/lds-2019-d1-Carinaemerim/wiki/CdT001-Visualizar-An%C3%BAncios)
+* [Casos e Cenários de teste](https://github.com/Carinaemerim/petlandia/wiki/Testes)
 
 
 
