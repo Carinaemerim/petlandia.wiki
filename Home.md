@@ -4,7 +4,7 @@
 
 ## Especificação de Casos de uso
 
-* [cdU001 - Visualizar Anúncios](https://github.com/lab-ds/lds-2019-d1-Carinaemerim/wiki/cdU001---Visualizar-An%C3%BAncio)
+* [cdU001 - Exemplo especificação](https://github.com/Carinaemerim/petlandia/wiki/Exemplo-especifica%C3%A7%C3%A3o)
 
 ## Teste de Software 
 
