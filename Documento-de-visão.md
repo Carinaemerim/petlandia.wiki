@@ -58,7 +58,7 @@ Para &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb
 Que | necessitam de meios para compartilhar fotos e informações de animais que estão aguardando adoção e poderem manter contato com pessoas que desejam adotar ou auxiliar estes animais
 O | Petlandia
 É | um sistema de cadastramento e promoção de anúncios de animais disponíveis para adoção.
-Ao contrário | o oloboalfa.com.br
+Ao contrário | do oloboalfa.com.br
 Nosso Produto | é desenvolvido e disponibilizado de maneira voluntária, baseando-se nas necessidades identificadas dentro do problema explanado e assim oferecendo uma ferramenta simples e que possa realizar o elo de ligação entre animais e seus possíveis adotantes. Além disso os próprios usuários poderão inserir anúncios de animais que necessitam de adoção, mediante cadastro na ferramenta.
 
 ## 5. Necessidades e Funcionalidades do Produto
