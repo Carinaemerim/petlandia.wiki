@@ -64,42 +64,42 @@ Nosso Produto | é desenvolvido e disponibilizado de maneira voluntária, basean
 ## 5. Necessidades e Funcionalidades do Produto
 
 ### 1. Gerenciar Perfil
- - **Benefício**: Critico
- - **Funcionalidades**:  
-    1.1 Cadastro de Usuário 
-       - Atores Envolvidos: Visitante
-    1.2 Modificar Perfil
-       - Atores Envolvidos: Administrador, Moderador, Usuário Logado
+* **Benefício**: Critico
+* **Funcionalidades**: <br/> 
+#### 1.1 Cadastro de Usuário<br/>
+  * Atores Envolvidos: Visitante<br/>
+#### 1.2 Modificar Perfil<br/>
+  * Atores Envolvidos: Administrador, Moderador, Usuário Logado<br/>
 
 ### 2. Gerenciar Anúncios
- - **Benefício**: Critico
- - **Funcionalidades**: 
-    2.1 Gerenciar Anúncio(s) 
-        - Atores Envolvidos: Administrador, Moderador, Usuário Logado.
-    2.2 Moderar anúncio(s)
-        - Atores Envolvidos: Administrador, Moderador
+* **Benefício**: Critico
+* **Funcionalidades**: <br/>
+#### 2.1 Gerenciar Anúncio(s)<br/>
+  * Atores Envolvidos: Administrador, Moderador, Usuário Logado.<br/>
+#### 2.2 Moderar anúncio(s)<br/>
+  * Atores Envolvidos: Administrador, Moderador<br/>
 
 ### 3. Gerenciar Comentários
- - **Benefício**: Critico
- - **Funcionalidades**: 
-    3.1 Gerenciar Comentários(s) 
-        - Atores Envolvidos: Administrador, Moderador, Usuário Logado.
-    3.2 Moderar comentários(s)
-        - Atores Envolvidos: Administrador, Moderador
+* **Benefício**: Critico
+* **Funcionalidades**: <br/>
+#### 3.1 Gerenciar Comentários(s) <br/>
+  * Atores Envolvidos: Administrador, Moderador, Usuário Logado.<br/>
+#### 3.2 Moderar comentários(s)<br/>
+  * Atores Envolvidos: Administrador, Moderador<br/>
 
 ### 4. Gerenciar permissões de usuário
- - **Benefício**: Importante
- - **Funcionalidades**: 
-    4.1 Gerenciar permissão moderador
-        - Atores Envolvidos: Moderador, Administrador.
-    4.2 Gerenciar permissão Administrador
-        - Atores Envolvidos: Administrador.
+* **Benefício**: Importante
+* **Funcionalidades**: <br/>
+#### 4.1 Gerenciar permissão moderador<br/>
+  * Atores Envolvidos: Moderador, Administrador.<br/>
+#### 4.2 Gerenciar permissão Administrador<br/>
+  * Atores Envolvidos: Administrador.<br/>
 
 ### 5. Gerenciar usuário
- - **Benefício**: Importante
- - **Funcionalidades**: 
-    5.1 Banir usuário
-        - Atores Envolvidos: Administrador.
+* **Benefício**: Importante
+* **Funcionalidades**: <br/>
+#### 5.1 Banir usuário(s)<br/>
+  * Atores Envolvidos: Administrador.<br/>
 
 ## 6. Proposta de Solução Tecnológica Escolhida
 
