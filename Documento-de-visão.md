@@ -17,7 +17,6 @@ O principal objetivo do sistema é dar visibilidade aos animais que estão em si
 ## 2. Descrição do Problema
 
 O problema de | **abandono de animais nas vias provocando acidentes de trânsito, disseminação de doenças e o sofrimento do animal com a falta de condições** | 
----- | ------ | 
 afeta| **pessoas que convivem com animais que estão em situação de abandono sem vacinação ou controle populacional** | 
 cujo impacto é | **além de questões de saúde e segurança pública, também se trata de uma questão social, visto que somos emocionalmente ligados principalmente a cães e gatos** |
 uma boa solução seria | **a utilização de um sistema onde seja possível cadastrar os animais que estão necessitando de adoção para que possam encontrar um lar mais rapidamente, fazendo o elo de ligação entre pessoas que desejam adotar e animais disponíveis para este fim, através de anúncios que estarão disponíveis na plataforma. Também seria interessante identificar no sistema, animais que possam se adequar ao perfil de cada adotante que realizar seu cadastro.** |
