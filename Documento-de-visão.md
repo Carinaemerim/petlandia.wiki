@@ -66,42 +66,40 @@ Nosso Produto | é desenvolvido e disponibilizado de maneira voluntária, basean
 ### 1. Gerenciar Perfil
  - **Benefício**: Critico
  - **Funcionalidades**:  
-    1.1 Cadastrar Voluntário
+    1.1 Cadastro de Usuário 
        - Atores Envolvidos: Visitante
-    1.2 Pesquisar/Listar Usuário
-       - Atores Envolvidos: Voluntário, Visitante
-    1.3 Editar Voluntário
-       - Atores Envolvidos: Voluntário
-    1.4 Excluir Voluntário
-       - Atores Envolvidos: Voluntário, Administrador
+    1.2 Modificar Perfil
+       - Atores Envolvidos: Administrador, Moderador, Usuário Logado
 
-### 2. Manter Anúncio Animal
+### 2. Gerenciar Anúncios
  - **Benefício**: Critico
  - **Funcionalidades**: 
-    2.1 Cadastrar Anúncio 
-        - Atores Envolvidos: Voluntário.
-    2.2 Editar Anúncio 
-       - Atores Envolvidos: Voluntário.
-    2.3 Excluir Anúncio
-       - Atores Envolvidos: Voluntário, Administrador
-    2.4 Listar Anúncios 
-        - Atores Envolvidos: Voluntário, Visitante, Administrador.
+    2.1 Gerenciar Anúncio(s) 
+        - Atores Envolvidos: Administrador, Moderador, Usuário Logado.
+    2.2 Moderar anúncio(s)
+        - Atores Envolvidos: Administrador, Moderador
 
-### 3. Manter Comentário Anúncio 3
+### 3. Gerenciar Comentários
  - **Benefício**: Critico
  - **Funcionalidades**: 
-    1. Cadastrar Comentário 3.1
-        - Atores Envolvidos: Voluntário, Administrador.
-    2. Editar Comentário 3.2
-       - Atores Envolvidos: Voluntário, Administrador.
-    3. Excluir Comentário 3.3
-       - Atores Envolvidos: Voluntário, Administrador
+    3.1 Gerenciar Comentários(s) 
+        - Atores Envolvidos: Administrador, Moderador, Usuário Logado.
+    3.2 Moderar comentários(s)
+        - Atores Envolvidos: Administrador, Moderador
 
-### 4. Manter Notificação 4
+### 4. Gerenciar permissões de usuário
  - **Benefício**: Importante
  - **Funcionalidades**: 
-    1. Emitir Notificação 4.1
-        - Atores Envolvidos: Voluntário, Visitante, Administrador.
+    4.1 Gerenciar permissão moderador
+        - Atores Envolvidos: Moderador, Administrador.
+    4.2 Gerenciar permissão Administrador
+        - Atores Envolvidos: Administrador.
+
+### 5. Gerenciar usuário
+ - **Benefício**: Importante
+ - **Funcionalidades**: 
+    5.1 Banir usuário
+        - Atores Envolvidos: Administrador.
 
 ## 6. Proposta de Solução Tecnológica Escolhida
 
