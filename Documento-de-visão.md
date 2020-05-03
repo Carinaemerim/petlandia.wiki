@@ -1,37 +1,43 @@
 ## Histórico da Revisão
 
-Data | Versão | Descrição | Autor
----- | ------ | --------- | ------
-27/04| 1.0    | Versão inicial documento | Carina Leal
-03/05| 2.0    | Adequação para as alterações realizadas no projeto | Carina Leal
+Data &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| Versão &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| Descrição &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| Autor &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+:-----: | :----: | ------------------------ | :----------------:
+27/04   | 1.0    | Versão inicial documento | Carina Leal
+03/05   | 2.0    | Adequação para as alterações realizadas no projeto | Carina Leal
 
 ## 1. Objetivo
 
-O propósito deste documento é coletar, analisar e definir as necessidades de alto-nível e características do sistema, focando nas potencialidades requeridas pelos afetados e usuários-alvo, e como estes requisitos serão abordados no sistema.
-A visão do sistema documenta o ambiente geral de processos desenvolvidos para o sistema, fornecendo a todos os envolvidos uma descrição compreensível deste e suas funcionalidades.
+O propósito deste documento é coletar, analisar e definir as necessidades de alto-nível e características 
+do sistema, focando nas potencialidades requeridas pelos afetados e usuários-alvo, e como estes requisitos
+ serão abordados no sistema.
+A visão do sistema documenta o ambiente geral de processos desenvolvidos para o sistema, fornecendo a todos
+os envolvidos uma descrição compreensível deste e suas funcionalidades.
 O Documento de Visão documenta as necessidades e funcionalidades do sistema.
 
-Este software está sendo concebido com a intenção de auxiliar no processo de adoção de animais abandonados e é destinado tanto a utilização de ONGs de proteção a causa animal, como a pessoas sem vínculo com instituições que tenham o interesse em contribuir com a causa.
-O principal objetivo do sistema é dar visibilidade aos animais que estão em situação de abandono e precisando de um lar. Retirá-los das ruas também irá impactar na redução da propagação de doenças por estes transmitidas, bem como reduzir possíveis acidentes de trânsitos causados por animais soltos nas estradas.
+Este software está sendo concebido com a intenção de auxiliar no processo de adoção de animais abandonados 
+e é destinado tanto a utilização de ONGs de proteção a causa animal, como a pessoas sem vínculo com 
+instituições que tenham o interesse em contribuir com a causa.
+O principal objetivo do sistema é dar visibilidade aos animais que estão em situação de abandono e precisando
+ de um lar. Retirá-los das ruas também irá impactar na redução da propagação de doenças por estes transmitidas, bem como reduzir possíveis acidentes de trânsitos causados por animais soltos nas estradas.
 
 ## 2. Descrição do Problema
 
-O problema de | **abandono de animais nas vias provocando acidentes de trânsito, disseminação de doenças e o sofrimento do animal com a falta de condições** | 
----- | ------ |
-afeta| **pessoas que convivem com animais que estão em situação de abandono sem vacinação ou controle populacional** | 
-cujo impacto é | **além de questões de saúde e segurança pública, também se trata de uma questão social, visto que somos emocionalmente ligados principalmente a cães e gatos** |
-uma boa solução seria | **a utilização de um sistema onde seja possível cadastrar os animais que estão necessitando de adoção para que possam encontrar um lar mais rapidamente, fazendo o elo de ligação entre pessoas que desejam adotar e animais disponíveis para este fim, através de anúncios que estarão disponíveis na plataforma. Também seria interessante identificar no sistema, animais que possam se adequar ao perfil de cada adotante que realizar seu cadastro.** |
+O problema de &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|abandono de animais nas vias provocando acidentes de trânsito, disseminação de doenças e o sofrimento do animal com a falta de condições.
+| :----: | :------: |
+afeta| pessoas que convivem com animais que estão em situação de abandono sem vacinação ou controle populacional. | 
+cujo impacto é | além de questões de saúde e segurança pública, também se trata de uma questão social, visto que somos emocionalmente ligados principalmente a cães e gatos.|
+uma boa solução seria | a utilização de um sistema onde seja possível cadastrar os animais que estão necessitando de adoção para que possam encontrar um lar mais rapidamente, fazendo o elo de ligação entre pessoas que desejam adotar e animais disponíveis para este fim, através de anúncios que estarão disponíveis na plataforma. Também seria interessante identificar no sistema, animais que possam se adequar ao perfil de cada adotante que realizar seu cadastro. |
 
 ## 3. Definição das Partes Interessadas
 
 ### Usuários
 Nome | Descrição | Responsabilidade
----- | ----------| ---------------- 
+---- | :----------:| :----------------: 
 Usuário logado| São os principais utilizadores do sistema. Tratam-se de pessoas que desejam contribuir para a causa animal promovendo a adoção de animais por meio da divulgação ou pessoas que procuram animais para adotar. | Eles serão responsáveis por criar anúncios de animais para adoção ou interagir nos demais anúncios com intuito de adquirir informações sobre animais disponíveis para adoção.
 
 ### Moderadores
 Nome | Descrição | Responsabilidade
----- | ----------| ---------------- 
+---- | :----------:| :----------------: 
 Moderador de anúncios e comentários| O moderador de anúncios e comentários é um usuário logado com privilégio de bloquear conteúdos de anúncios e comentários previamente reportados por outros usuários logados. | Pessoa que analisar as denúncias de anúncios e comentários realizadas por usuários logados, para assegurar que informações indevidas ou incorretas não estejam disponíveis na plataforma.
 
 ### Administradores
@@ -39,19 +45,11 @@ Nome | Descrição | Responsabilidade
 ---- | ----------| ---------------- 
 Administrador do sistema| O Administrador do sistema possui os privilégios de um Moderador de anúncios e comentários. | Além de possuir as responsabilidades do Moderador, também é responsável por bloquear outros usuários logados e moderadores como forma de prevenir ações e conteúdos impróprios na plataforma.
 
-### Patrocinador
-
-Nome | Descrição | Responsabilidade 
----- | --------- | ----------------
-_Aluno_| _Pessoa que irá tornar viável a execução do projeto_ | _Será responsável por administrar a criação do projeto e a correta aderência do mesmo as necessidades dos usuários._
-
 ### Time de Desenvolvimento
 
 Nome | Descrição | Responsabilidade 
----- | --------- | ----------------
-_Analista de Sistema_ | _Representa Clientes e Usuários finais afim de recolher informações das partes interessadas para compreender o problema a ser resolvido._ | _Responsável por analisar, documentar, e levantar os requisitos do sistema._
-_Desenvolvedor de Software_ | _Segue especificações para o desenvolvimento do Software em linguagem de programação._ | _Transcrever as funcionalidades do sistema para Linguagem de programação com soluções que atendam as necessidades do cliente._
-_Testador_ | _Garante a qualidade do sistema que está sendo desenvolvido_ | _Responsável pelas atividades centrais do esforço de teste de software, que envolve conduzir os testes necessários e registrar os resultados desses testes_
+:----: | :---------: | :-----------:
+Analista e desenvolvedor do sistema |  | Responsável pela elaboração do Documento de Visão, criação dos diagramas de casos de uso e entidade-relacionamento, desenvolver e gerenciar o projeto.
 
 ## 4. Descrição do Produto
 
@@ -61,7 +59,10 @@ Que | **necessitam de meios para compartilhar fotos e informações de animais q
 O | **Petlandia**
 É | **um sistema que permite que os usuários se cadastrem e os próprios possam criar anúncios de animais que estão aguardando adoção**
 Ao contrário | **do oloboalfa.com.br**
-Nosso Produto | **será desenvolvido e disponibilizado de maneira voluntária, baseando-se nas necessidades identificadas dentro do problema explanado e assim oferecendo uma ferramenta simples e que possa realizar o elo de ligação entre animais e seus possíveis adotantes. Uma das preocupações é manter o sistema simples e efetivo para que as pessoas queiram usá-lo e não ocorram problemas de aderência devido a usabilidade. Além disso os próprios usuários poderão inserir anúncios mediante cadastro na ferramenta.**
+Nosso Produto | **será desenvolvido e disponibilizado de maneira voluntária, baseando-se nas necessidades identificadas dentro do problema explanado e assim oferecendo uma ferramenta simples e que possa realizar 
+o elo de ligação entre animais e seus possíveis adotantes. Uma das preocupações é manter o sistema simples 
+e efetivo para que as pessoas queiram usá-lo e não ocorram problemas de aderência devido a usabilidade. Além 
+disso os próprios usuários poderão inserir anúncios mediante cadastro na ferramenta.**
 
 ## 5. Necessidades e Funcionalidades do Produto
 
