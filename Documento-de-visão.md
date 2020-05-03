@@ -2,12 +2,8 @@
 
 Data | Versão | Descrição | Autor
 ---- | ------ | --------- | ------
-27/02| 1.0    | Versão inicial documento | Carina Leal
-01/03| 2.0    | Correção de layout e inserção de funcionalidades | Carina Leal
-06/03| 3.0    | Inserção de nova funcionalidade | Carina Leal
-07/03| 3.1    | Correção de Layout | Carina Leal
-11/03| 3.2    | Alteração ator envolvido e restrição tecnológica | Carina Leal
-15/03| 4.0    | Alteração das necessidades e funcionalidades | Carina Leal
+27/04| 1.0    | Versão inicial documento | Carina Leal
+03/05| 2.0    | Adequação para as alterações realizadas no projeto | Carina Leal
 
 ## 1. Objetivo
 
@@ -15,23 +11,26 @@ _O propósito deste documento é coletar, analisar e definir as necessidades de 
 _A visão do sistema documenta o ambiente geral de processos desenvolvidos para o sistema, fornecendo a todos os envolvidos uma descrição compreensível deste e suas funcionalidades._
 _O Documento de Visão documenta as necessidades e funcionalidades do sistema._
 
-_Este software está sendo concebido com a intenção de auxiliar no processo de adoção de animais abandonados e é destinado a utilização de ONGs de proteção a causa animal, além de pessoas sem vínculo com instituições que tenham o interesse em contribuir com a causa._
-_O principal objetivo do sistema é dar visibilidade aos animais que estão em situação de abandono e precisando de um lar. Retirá-los das ruas também irá impactar na redução da propagação de doenças por estes transmitidas, bem como reduzir possíveis incidentes de trânsitos causados por animais soltos nas estradas._
+_Este software está sendo concebido com a intenção de auxiliar no processo de adoção de animais abandonados e é destinado tanto a utilização de ONGs de proteção a causa animal, como a pessoas sem vínculo com instituições que tenham o interesse em contribuir com a causa._
+_O principal objetivo do sistema é dar visibilidade aos animais que estão em situação de abandono e precisando de um lar. Retirá-los das ruas também irá impactar na redução da propagação de doenças por estes transmitidas, bem como reduzir possíveis acidentes de trânsitos causados por animais soltos nas estradas._
 
 ## 2. Descrição do Problema
 
-O problema de | **abandono de animais nas vias provocando acidentes de trânsito, disseminando doenças e sofrendo com a falta de condições** | 
+O problema de | **abandono de animais nas vias provocando acidentes de trânsito, disseminação de doenças e o sofrimento do animal com a falta de condições** | 
 ---- | ------ | 
-afeta| **pessoas que necessitam conviver com animais que estão abandonados sem vacinação ou controle populacional** | 
-cujo impacto é | **além de afetar questões de saúde e segurança pública, também se trata de uma questão social, visto que somos emocionalmente ligados principalmente a cães e gatos** |
-uma boa solução seria | **o desenvolvimento de um sistema onde seja possível cadastrar os animais que estão aguardando adoção para que possam encontrar um lar mais rapidamente, fazendo o elo de ligação entre pessoas que desejam adotar e animais disponíveis para este fim, através de anúncios e comentários que estarão disponíveis na plataforma. A ideia é que, colaborativamente, todos possam se engajar com a causa animal mesmo sem sair de casa** |
+afeta| **pessoas que convivem com animais que estão em situação de abandono sem vacinação ou controle populacional** | 
+cujo impacto é | **além de questões de saúde e segurança pública, também se trata de uma questão social, visto que somos emocionalmente ligados principalmente a cães e gatos** |
+uma boa solução seria | **a utilização de um sistema onde seja possível cadastrar os animais que estão necessitando de adoção para que possam encontrar um lar mais rapidamente, fazendo o elo de ligação entre pessoas que desejam adotar e animais disponíveis para este fim, através de anúncios que estarão disponíveis na plataforma. Também seria interessante identificar no sistema, animais que possam se adequar ao perfil de cada adotante que realizar seu cadastro.* |
 
 ## 3. Definição das Partes Interessadas
 ### Cliente
 
 Nome | Descrição | Responsabilidade
 ---- | ----------| ---------------- 
-_Voluntário_| _Pessoa para quem o projeto está sendo desenvolvido, ou seja, tanto quem trabalha em ONGs, quanto pessoas sem vínculo com instituições mas que desejam contribuir com a causa animal._ | _É responsável por auxiliar na definção dos requisitos e aprovar os resultados ao final de cada entrega do projeto._
+_Visitante_| _Pessoa para quem o projeto está sendo desenvolvido, ou seja, tanto quem trabalha em ONGs, quanto pessoas sem vínculo com instituições mas que desejam contribuir com a causa animal._ | _É responsável por auxiliar na definção dos requisitos e aprovar os resultados ao final de cada entrega do projeto._
+_Usuário_| _Pessoa para quem o projeto está sendo desenvolvido, ou seja, tanto quem trabalha em ONGs, quanto pessoas sem vínculo com instituições mas que desejam contribuir com a causa animal._ | _É responsável por auxiliar na definção dos requisitos e aprovar os resultados ao final de cada entrega do projeto._
+_Moderador_| _Pessoa para quem o projeto está sendo desenvolvido, ou seja, tanto quem trabalha em ONGs, quanto pessoas sem vínculo com instituições mas que desejam contribuir com a causa animal._ | _É responsável por auxiliar na definção dos requisitos e aprovar os resultados ao final de cada entrega do projeto._
+_Administrador_| _Pessoa para quem o projeto está sendo desenvolvido, ou seja, tanto quem trabalha em ONGs, quanto pessoas sem vínculo com instituições mas que desejam contribuir com a causa animal._ | _É responsável por auxiliar na definção dos requisitos e aprovar os resultados ao final de cada entrega do projeto._
 
 ### Patrocinador
 
