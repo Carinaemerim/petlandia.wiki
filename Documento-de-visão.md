@@ -31,68 +31,61 @@ uma boa solução seria | a utilização de um sistema onde seja possível cadas
 ## 3. Definição das Partes Interessadas
 
 ### Usuários
-Nome | Descrição | Responsabilidade
+Nome&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Descrição | Responsabilidade
 ---- | :----------:| :----------------: 
 Usuário logado| São os principais utilizadores do sistema. Tratam-se de pessoas que desejam contribuir para a causa animal promovendo a adoção de animais por meio da divulgação ou pessoas que procuram animais para adotar. | Eles serão responsáveis por criar anúncios de animais para adoção ou interagir nos demais anúncios com intuito de adquirir informações sobre animais disponíveis para adoção.
 
 ### Moderadores
-Nome | Descrição | Responsabilidade
+Nome&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Descrição | Responsabilidade
 ---- | :----------:| :----------------: 
 Moderador de anúncios e comentários| O moderador de anúncios e comentários é um usuário logado com privilégio de bloquear conteúdos de anúncios e comentários previamente reportados por outros usuários logados. | Pessoa que analisar as denúncias de anúncios e comentários realizadas por usuários logados, para assegurar que informações indevidas ou incorretas não estejam disponíveis na plataforma.
 
 ### Administradores
-Nome | Descrição | Responsabilidade
+Nome&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| Descrição | Responsabilidade
 ---- | ----------| ---------------- 
 Administrador do sistema| O Administrador do sistema possui os privilégios de um Moderador de anúncios e comentários. | Além de possuir as responsabilidades do Moderador, também é responsável por bloquear outros usuários logados e moderadores como forma de prevenir ações e conteúdos impróprios na plataforma.
 
 ### Time de Desenvolvimento
-
-Nome | Descrição | Responsabilidade 
+Nome &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| Descrição | Responsabilidade 
 :----: | :---------: | :-----------:
-Analista e desenvolvedor do sistema |  | Responsável pela elaboração do Documento de Visão, criação dos diagramas de casos de uso e entidade-relacionamento, desenvolver e gerenciar o projeto.
+Analista de sistemas | Terá o papel de analista do sistema | Responsável pela elaboração do Documento de Visão, criação dos diagramas de casos de uso e entidade-relacionamento e gerenciamento do projeto.
+Desenvolvedor de sistemas  | Terá o papel de desenvolvedor do sistema | Responsável pelo desenvolvimento das funcionalidades e testes do projeto.
 
 ## 4. Descrição do Produto
 
-Para | **instituições que acolhem bichos abandonados e pessoas que possuam interesse em auxiliar na causa animal**  
----- | --------- 
-Que | **necessitam de meios para compartilhar fotos e informações de animais que estão aguardando adoção e poderem manter contato com pessoas que desejam adotar ou auxiliar estes animais**
-O | **Petlandia**
-É | **um sistema que permite que os usuários se cadastrem e os próprios possam criar anúncios de animais que estão aguardando adoção**
-Ao contrário | **do oloboalfa.com.br**
-Nosso Produto | **será desenvolvido e disponibilizado de maneira voluntária, baseando-se nas necessidades identificadas dentro do problema explanado e assim oferecendo uma ferramenta simples e que possa realizar 
-o elo de ligação entre animais e seus possíveis adotantes. Uma das preocupações é manter o sistema simples 
-e efetivo para que as pessoas queiram usá-lo e não ocorram problemas de aderência devido a usabilidade. Além 
-disso os próprios usuários poderão inserir anúncios mediante cadastro na ferramenta.**
+Para &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| pessoas que desejam promover a adoção de animais abandonados e pessoas que desejam realizar a adoção de cães e gatos.  
+:----: | :---------: 
+Que | necessitam de meios para compartilhar fotos e informações de animais que estão aguardando adoção e poderem manter contato com pessoas que desejam adotar ou auxiliar estes animais
+O | Petlandia
+É | um sistema de cadastramento e promoção de anúncios de animais disponíveis para adoção.
+Ao contrário | o oloboalfa.com.br
+Nosso Produto | é desenvolvido e disponibilizado de maneira voluntária, baseando-se nas necessidades identificadas dentro do problema explanado e assim oferecendo uma ferramenta simples e que possa realizar o elo de ligação entre animais e seus possíveis adotantes. Além disso os próprios usuários poderão inserir anúncios de animais que necessitam de adoção, mediante cadastro na ferramenta.
 
 ## 5. Necessidades e Funcionalidades do Produto
 
-### 1. Manter Usuário Voluntário 1
+### 1. Gerenciar Perfil
  - **Benefício**: Critico
  - **Funcionalidades**:  
-    1. Cadastrar Voluntário 1.1
+    1.1 Cadastrar Voluntário
        - Atores Envolvidos: Visitante
-    2. Pesquisar/Listar Usuário 1.2
+    1.2 Pesquisar/Listar Usuário
        - Atores Envolvidos: Voluntário, Visitante
-    3. Editar Voluntário 1.3
+    1.3 Editar Voluntário
        - Atores Envolvidos: Voluntário
-    4. Excluir Voluntário 1.4
+    1.4 Excluir Voluntário
        - Atores Envolvidos: Voluntário, Administrador
 
-### 2. Manter Anúncio Animal 2
+### 2. Manter Anúncio Animal
  - **Benefício**: Critico
  - **Funcionalidades**: 
-    1. Cadastrar Anúncio 2.1
+    2.1 Cadastrar Anúncio 
         - Atores Envolvidos: Voluntário.
-    2. Editar Anúncio 2.2
+    2.2 Editar Anúncio 
        - Atores Envolvidos: Voluntário.
-    3. Excluir Anúncio 2.3
+    2.3 Excluir Anúncio
        - Atores Envolvidos: Voluntário, Administrador
-    4. Listar Anúncios 2.4
+    2.4 Listar Anúncios 
         - Atores Envolvidos: Voluntário, Visitante, Administrador.
-    5. Filtrar Anúncios por Cidade 2.5
-       - Atores Envolvidos: Voluntário, Visitante, Administrador.
-    6. Filtrar Anúncios por Tipo de Animal 2.6
-       - Atores Envolvidos: Voluntário, Visitante, Administrador.
 
 ### 3. Manter Comentário Anúncio 3
  - **Benefício**: Critico
@@ -112,8 +105,8 @@ disso os próprios usuários poderão inserir anúncios mediante cadastro na fer
 
 ## 6. Proposta de Solução Tecnológica Escolhida
 
-_O projeto será desenvolvido em linguagem de programação [Java](https://www.java.com/pt_BR/download/faq/whatis_java.xml), utilizando o Framework [Spring MVC](https://docs.spring.io/spring/docs/current/spring-framework-reference/web.html), também serão utilizadas as linguagens [.CSS](https://www.tecmundo.com.br/programacao/2705-o-que-e-css-.htm), [JavaScript](https://www.javascript.com/) e [HTML](https://tableless.com.br/o-que-html-basico/)._
-_Durante o processo de desenvolvimento algumas outras ferramentas serão utilizadas como [Thymeleaf](https://www.thymeleaf.org/), Editor de Diagramas, [navegador Web Firefox](https://www.mozilla.org/pt-BR/firefox/new/), [Banco de dados MySql](https://www.mysql.com/), [Spring Tool Suit](https://spring.io/), [FluentLenium](https://fluentlenium.com/)._
+O projeto será desenvolvido em linguagem de programação [Java](https://www.java.com/pt_BR/download/faq/whatis_java.xml), utilizando o Framework [Spring MVC](https://docs.spring.io/spring/docs/current/spring-framework-reference/web.html), também serão utilizadas as linguagens [.CSS](https://www.tecmundo.com.br/programacao/2705-o-que-e-css-.htm), [JavaScript](https://www.javascript.com/) e [HTML](https://tableless.com.br/o-que-html-basico/).
+Durante o processo de desenvolvimento algumas outras ferramentas serão utilizadas como [Thymeleaf](https://www.thymeleaf.org/), Editor de Diagramas, [navegador Web Firefox](https://www.mozilla.org/pt-BR/firefox/new/), [Banco de dados MySql](https://www.mysql.com/), [IntelliJ IDEA](https://www.jetbrains.com/pt-br/idea/).
 
 ## 7. Restrições
 
