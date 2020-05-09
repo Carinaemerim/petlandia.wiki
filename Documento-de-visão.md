@@ -4,6 +4,7 @@ Data &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb
 :-----: | :----: | ------------------------ | :----------------:
 27/04   | 1.0    | Versão inicial documento | Carina Leal
 03/05   | 2.0    | Adequação para as alterações realizadas no projeto | Carina Leal
+05/05   | 2.1    | Inserção de usuário não logado como parte interessada | Carina Leal
 
 ## 1. Objetivo
 
@@ -32,7 +33,8 @@ uma boa solução seria | a utilização de um sistema onde seja possível cadas
 
 ### Usuários
 Nome&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Descrição | Responsabilidade
----- | :----------:| :----------------: 
+---- | :----------:| :----------------:
+Usuário| São todas as pessoas que acessam o sistema e que não realizaram autenticação. | Eles realizarão a navegação no site e visualização dos anúncios. 
 Usuário logado| São os principais utilizadores do sistema. Tratam-se de pessoas que desejam contribuir para a causa animal promovendo a adoção de animais por meio da divulgação ou pessoas que procuram animais para adotar. | Eles serão responsáveis por criar anúncios de animais para adoção ou interagir nos demais anúncios com intuito de adquirir informações sobre animais disponíveis para adoção.
 
 ### Moderadores
