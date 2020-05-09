@@ -110,5 +110,25 @@ Durante o processo de desenvolvimento algumas outras ferramentas serão utilizad
 
 ## 7. Restrições
 
-_**Funcionais/Negócio** - A ideia da plataforma é facilitar a ligação entre o adotante e o animal que precisa ser adotado, portanto em um primeiro momento não será necessário se cadastrar para poder interagir nas postagens, o cadastro será obrigatório apenas para inserção de anúncios. Devido a isso, para correta utilização do sistema, é importante que os usuários tenham consciência e contribuam utilizando-o para seu devido fim.<br>_
-_**Tecnológicas** - O sistema dependerá de conexão com a internet para poder ser utilizado. Em um primeiro momento não será otimizado para uso mobile._
+**Funcionais/Negócio:**<br>
+_Administrador:_
+* <br>
+* <br>
+
+_Moderador:_
+* <br>
+* <br>
+
+_Usuário logado:_
+* O usuário só poderá realizar cadastro usando um cpf que ainda não existe no sistema. <br>
+* O sistema só poderá realizar cadastro usando um e-mail que ainda não existe no sistema.<br>
+* O usuário poderá fazer upload de no mínimo uma e no máximo três fotos por anúncio.<br>
+* O usuário só poderá realizar alterações nos anúncios que ele próprio criou. <br>
+* O usuário só poderá alterar um anúncio que ele criou, se o mesmo estiver ativo. <br>
+
+_Usuário:_
+* Este usuário poderá apenas realizar consultas e filtros no sistema.<br>
+
+**Tecnológicas:** O sistema dependerá de conexão com a internet para poder ser utilizado. Em um primeiro momento não será otimizado para uso mobile.
+
+**Operacionais:** O sistema deverá estar disponível 24 horas por dia, 7 dias da semana.
