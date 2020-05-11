@@ -5,6 +5,7 @@ Data &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb
 27/04   | 1.0    | Versão inicial documento | Carina Leal
 03/05   | 2.0    | Adequação para as alterações realizadas no projeto | Carina Leal
 05/05   | 2.1    | Inserção de usuário não logado como parte interessada | Carina Leal
+11/05   | 3.0    | Adição de restrições | Carina Leal
 
 ## 1. Objetivo
 
@@ -112,19 +113,20 @@ Durante o processo de desenvolvimento algumas outras ferramentas serão utilizad
 
 **Funcionais/Negócio:**<br>
 _Administrador:_
-* <br>
-* <br>
+* O administrador poderá banir usuários.<br>
+* O administrador poderá conceder ou retirar permissão de administrador ou moderador de outros usuários existentes na plataforma.<br>
+* O administrador não poderá retirar sua própria permissão.<br>
 
 _Moderador:_
-* <br>
-* <br>
+* O moderador poderá aprovar ou bloquear anúncios e comentários.<br>
+* O moderador não poderá moderar seus próprios anúncios e comentários.<br>
 
 _Usuário logado:_
-* O usuário só poderá realizar cadastro usando um cpf que ainda não existe no sistema. <br>
-* O sistema só poderá realizar cadastro usando um e-mail que ainda não existe no sistema.<br>
-* O usuário poderá fazer upload de no mínimo uma e no máximo três fotos por anúncio.<br>
-* O usuário só poderá realizar alterações nos anúncios que ele próprio criou. <br>
-* O usuário só poderá alterar um anúncio que ele criou, se o mesmo estiver ativo. <br>
+* O usuário logado só poderá realizar cadastro usando um cpf que ainda não existe no sistema. <br>
+* O sistema logado só poderá realizar cadastro usando um e-mail que ainda não existe no sistema.<br>
+* O usuário logado poderá fazer upload de no mínimo uma e no máximo três fotos por anúncio.<br>
+* O usuário logado só poderá realizar alterações nos anúncios que ele próprio criou. <br>
+* O usuário logado só poderá alterar um anúncio que ele criou se o mesmo estiver ativo. <br>
 
 _Usuário:_
 * Este usuário poderá apenas realizar consultas e filtros no sistema.<br>
