@@ -2,9 +2,7 @@
 
 Data | Versão | Descrição | Autor
 ---- | ------ | --------- | ------
-17/03| 1.0    | Versão inicial documento | Carina Leal
-18/03| 2.0    | Adicionados cenários de teste | Carina Leal
-26/03| 2.1    | Cenário de Teste corrigido | Carina Leal
+14/06/2020| 1.0    | Versão inicial documento | Carina Leal
 
 
 
@@ -13,17 +11,9 @@ Data | Versão | Descrição | Autor
 Esta funcionalidade irá abranger a visualização de anúncios de animais disponíveis para adoção, bem como as opções de filtro por cidade ou tipo e animal.
 
 ## Caso de Uso
-- [CdU001 Visualizar anúncios](https://github.com/lab-ds/lds-2019-d1-Carinaemerim/wiki/cdU001---Visualizar-An%C3%BAncio)
+- [CdU001 Visualizar anúncios]()
 
-## Regras de Negócio ou Critérios de Aceitação
-- [RNG001](https://github.com/lab-ds/lds-2019-d1-Carinaemerim/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng001)
-- [RGN002](https://github.com/lab-ds/lds-2019-d1-Carinaemerim/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng002)
-- [RGN003](https://github.com/lab-ds/lds-2019-d1-Carinaemerim/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng003)
-- [RGN004](https://github.com/lab-ds/lds-2019-d1-Carinaemerim/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng004)
-- [RGN005](https://github.com/lab-ds/lds-2019-d1-Carinaemerim/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng005)
-- [RGN006](https://github.com/lab-ds/lds-2019-d1-Carinaemerim/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng006)
-
-### Cenário 1 - [RGN001](https://github.com/lab-ds/lds-2019-d1-Carinaemerim/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng001), [RGN003](https://github.com/lab-ds/lds-2019-d1-Carinaemerim/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng003)
+### Cenário 1 - 
 
 ```gherkin
     Dado que existem anúncios cadastrados para a cidade de "Canoas"
@@ -31,7 +21,7 @@ Esta funcionalidade irá abranger a visualização de anúncios de animais dispo
     Então os cadastros inseridos com a cidade "Canoas" serão retornados para visualização.
 ```   
 
-### Cenário 2 - [RGN002](https://github.com/lab-ds/lds-2019-d1-Carinaemerim/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng002), [RGN003](https://github.com/lab-ds/lds-2019-d1-Carinaemerim/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng003)
+### Cenário 2 - 
 
 ```gherkin
     Dado que existem anúncios cadastrados com o tipo de animal "Cachorro Fêmea"
@@ -39,7 +29,7 @@ Esta funcionalidade irá abranger a visualização de anúncios de animais dispo
     Então os cadastros inseridos com o tipo de animal "Cachorro Fêmea" serão retornados para visualização.
 ```
 
-### Cenário 3 - [RGN004](https://github.com/lab-ds/lds-2019-d1-Carinaemerim/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng004)
+### Cenário 3 - 
 
 ```gherkin
     Dado que existem anúncios cadastrados no sistema
@@ -49,7 +39,7 @@ Esta funcionalidade irá abranger a visualização de anúncios de animais dispo
     Então será possível editar ou excluir este anúncio.
 ```
 
-### Cenário 4 - [RGN005](https://github.com/lab-ds/lds-2019-d1-Carinaemerim/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng005)
+### Cenário 4 - 
 
 ```gherkin
     Dado que existem anúncios cadastrados no sistema
