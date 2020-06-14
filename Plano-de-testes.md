@@ -44,9 +44,9 @@ Testes funcionais serão aplicados para verificar as funcionalidades da aplicaç
 
 Os testes funcionais devem ser implementados utilizando Selenium WebDriver, JUnit, AssertJ. Deve-se utilizar o padrão Page Object Model para separação de responsabilidades.
 
-### Testes Estruturais
+### Testes Unitários
 
-Serão implementados testes unitários estruturais nas seguintes categorias:
+Serão implementados testes unitários nas seguintes categorias:
 - Repository.
 - Service.
 - Controller.
