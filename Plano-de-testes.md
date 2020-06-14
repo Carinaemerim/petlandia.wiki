@@ -2,61 +2,61 @@
 
 Data | Versão | Descrição | Autor
 ---- | ------ | --------- | ------
-11/03| 1.0    | Versão inicial documento | Carina Leal
-11/03| 2.0    | Adaptação do documento ao template padrão | Carina Leal
-17/03| 3.0    | Inseridos itens a serem testados e itens que não serão testados | Carina Leal
-
+14/06/2020| 1.0    | Versão inicial documento | Carina Leal
+14/06/2020| 2.0    | Atualizado o documento com as necessidades atuais do projeto | Carina Leal
 
 ## 1. Objetivo
 
 Este plano de teste suporta as atividades de teste para o desenvolvimento do presente sistema de informação e possui os seguintes objetivos:
 - Definir as ferramentas que serão utilizadas ao longo do processo.
-- Comunicar as partes interessadas sobre os itens a serem testados, alinhar expectativas em torno do prazo e definir as necessidades de infraestrutura.
+- Comunicar as partes interessadas sobre os itens a serem testados.
 - Definir como os testes serão conduzidos.
 
 O produto final deve incluir:
-- Um software disponível para o ambiente de produção
-- Um conjunto estável de scripts de teste que podem ser usados também para o Teste de Aceitação do Usuário.
+- Um software disponível para acesso.
+- Um conjunto de scripts de teste.
 
 ## 2. Itens a serem testados
-O sistema a ser testado inclui uma ferramenta para **cadastro e visualização de animais disponíveis para adoção**. O sistema deve ser testado no **Chrome** e **FireFox**.
-
-O sistema deve ser testado em ambientes Windows e Linux.
+O sistema a ser testado inclui uma ferramenta para **cadastro e visualização de animais disponíveis para adoção**, um **esquema de gerenciamento de usuários**, um **sistema de denúncias de anúncios e comentários** e um **sistema de sugestões baseado na distância euclidiana**. O sistema deve ser testado no **Chrome** e **FireFox**.
+O sistema será testado em ambiente Linux Ubuntu 18.04.
 
 ## 3. Funcionalidades a serem testadas
 
-- Eu como Visitante/Voluntário gostaria de Visualizar Anúncios de animais disponíveis para adoção para que seja possível encontrar um animal e adotá-lo.
+- Eu como Visitante/Usuário logado/moderador/administrador gostaria de Visualizar Anúncios de animais disponíveis para adoção para que seja possível encontrar um animal e adotá-lo.
 
-- Eu como Visitante/Voluntário gostaria de Filtrar os anúncios visualizados por tipo de animal para que seja mais fácil encontrar um anúncio que corresponda as minhas possibilidades de adoção.
+- Eu como Visitante/Usuário logado/moderador/administrador gostaria de Filtrar os anúncios visualizados por tipo de animal para que seja mais fácil encontrar um anúncio que corresponda as minhas possibilidades de adoção.
 
-- Eu como Visitante/Voluntário gostaria de Filtrar os anúncios visualizados por cidade para que seja possível ir até o local onde se encontrar o animal e assim poder adotá-lo.
+- Eu como Usuário logado/moderador/administrador gostaria de visualizar as sugestões de anúncios que são mais aderentes as minhas possibilidades de adoção para que possa localizar um animal para adoção mais assertivamente e rapidamente.
+
+- Eu como ...
 
 ## 4. Funcionalidades que não serão testadas
 
-Manter usuário voluntário, Manter Comentário Anúncio, Manter Notificação. 
+Auto-preenchimento de endereço via API. 
 
 ## 5. Técnicas e Níveis de teste
 
-Testes funcionais serão conduzidos pelos casos de teste especificados na Wiki do projeto. Os testadores irão planejar os casos de teste, implementar e executar os testes. Testes estruturais serão implementados com base nos métodos implementados nas classes do projeto, obtendo uma cobertura de 100%, com pelo menos 2 casos de teste por método implementado.
+Testes funcionais serão conduzidos pelos casos de teste especificados na Wiki do projeto. O testador irá planejar os cenários e casos de teste, implementar e executar os testes. 
 
 ### Testes Funcionais
 
-Testes funcionais serão aplicados para verificar as funcionalidades da aplicação. Eles são conduzidos entrando dados no sistema e avaliando sua resposta.
+Testes funcionais serão aplicados para verificar as funcionalidades da aplicação. Eles são conduzidos com a entrada de dados no sistema e avaliando seu retorno.
 
-Os testes funcionais devem ser implementados utilizando Selenium WebDriver, FluentLenium, JUnit 4.x, AssertJ. Deve-se utilizar o padrão Page Object Model para separação de responsabilidades.
+Os testes funcionais devem ser implementados utilizando Selenium WebDriver, JUnit, AssertJ. Deve-se utilizar o padrão Page Object Model para separação de responsabilidades.
 
 ### Testes Estruturais
 
-Serão implementados testes unitários estruturais com cobertura 100%, com pelo menos dois casos de teste por métodos implementados, nas seguintes categorias:
-- Repository: DataJpaTest
-- Service:
-- Controller: WebMvcTest e Mocks
-- Utilitárias
+Serão implementados testes unitários estruturais nas seguintes categorias:
+- Repository.
+- Service.
+- Controller.
+- Utilitárias.
 
 ## 6. Tarefas de teste
 
 As seguintes tarefas devem ser completadas:
 - Preparação do Plano de Teste.
-- Especificações funcionais formalizadas pela equipe.
-- Organização do ambiente(dados de teste, login, etc)
-- Execução dos casos de teste
+- Especificação funcional.
+- Organização do ambiente.
+- Criação dos scripts de testes automatizados.
+- Execução dos casos de teste.
