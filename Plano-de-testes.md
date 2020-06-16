@@ -4,6 +4,7 @@ Data | Versão | Descrição | Autor
 ---- | ------ | --------- | ------
 14/06/2020| 1.0    | Versão inicial documento | Carina Leal
 14/06/2020| 2.0    | Atualizado o documento com as necessidades atuais do projeto | Carina Leal
+16/06/2020| 2.1    | Atualização do escopo do documento | Carina Leal
 
 ## 1. Objetivo
 
@@ -18,7 +19,6 @@ O produto final deve incluir:
 
 ## 2. Itens a serem testados
 O sistema a ser testado inclui uma ferramenta para **cadastro e visualização de animais disponíveis para adoção**, um **esquema de gerenciamento de usuários**, um **sistema de denúncias de anúncios e comentários** e um **sistema de sugestões baseado na distância euclidiana**. O sistema deve ser testado no **Chrome** e **FireFox**.
-O sistema será testado em ambiente Linux Ubuntu 18.04.
 
 ## 3. Funcionalidades a serem testadas
 
@@ -43,14 +43,6 @@ Testes funcionais serão conduzidos pelos casos de teste especificados na Wiki d
 Testes funcionais serão aplicados para verificar as funcionalidades da aplicação. Eles são conduzidos com a entrada de dados no sistema e avaliando seu retorno.
 
 Os testes funcionais devem ser implementados utilizando Selenium WebDriver, JUnit, AssertJ. Deve-se utilizar o padrão Page Object Model para separação de responsabilidades.
-
-### Testes Unitários
-
-Serão implementados testes unitários nas seguintes categorias:
-- Repository.
-- Service.
-- Controller.
-- Utilitárias.
 
 ## 6. Tarefas de teste
 
