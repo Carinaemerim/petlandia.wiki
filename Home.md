@@ -4,7 +4,15 @@
 
 ## Especificação de Casos de uso
 
-* [cdU001 - Exemplo especificação](https://github.com/Carinaemerim/petlandia/wiki/Exemplo-especifica%C3%A7%C3%A3o)
+* [cdU001 - Gerenciar Anúncios](https://github.com/Carinaemerim/petlandia/wiki/Exemplo-especifica%C3%A7%C3%A3o)
+* [cdU002 - Gerenciar Usuários](https://github.com/Carinaemerim/petlandia/wiki/Exemplo-especifica%C3%A7%C3%A3o)
+* [cdU003 - Visualizar Anúncios](https://github.com/Carinaemerim/petlandia/wiki/Exemplo-especifica%C3%A7%C3%A3o)
+* [cdU004 - Gerenciar Comentários](https://github.com/Carinaemerim/petlandia/wiki/Exemplo-especifica%C3%A7%C3%A3o)
+* [cdU005 - Moderar Comentários](https://github.com/Carinaemerim/petlandia/wiki/Exemplo-especifica%C3%A7%C3%A3o)
+* [cdU006 - Moderar Anúncios](https://github.com/Carinaemerim/petlandia/wiki/Exemplo-especifica%C3%A7%C3%A3o)
+* [cdU007 - Moderar Usuários](https://github.com/Carinaemerim/petlandia/wiki/Exemplo-especifica%C3%A7%C3%A3o)
+* [cdU008 - Denunciar Conteúdo Impróprio](https://github.com/Carinaemerim/petlandia/wiki/Exemplo-especifica%C3%A7%C3%A3o)
+
 
 ## Teste de Software 
 
