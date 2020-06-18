@@ -3,12 +3,7 @@
 Data | Versão | Descrição | Autor
 ---- | ------ | --------- | ------
 11/03| 1.0    | Versão inicial documento | Carina Leal
-11/03| 2.0    | Adicionados fluxo principal, exceção e alternativos | Carina Leal
-11/03| 2.1    | Inseridas referências as regras de negócio e mensagens do sistema | Carina Leal
-17/03| 2.2    | Pequenas correções realizadas nos links de mensagens e regras de negócio | Carina Leal 
-17/03| 2.3    | Complementado um passo do fluxo de exceção e corrigido alguns problemas de layout | Carina Leal 
-18/03| 2.4    | Realizadas algumas correções no Diagrama de casos de uso | Carina Leal 
-18/03| 2.5    | Correções em regras de negócio e mensagens do sistema | Carina Leal 
+18/06| 2.0    | Adicionados fluxo principal, exceção e alternativos | Carina Leal
 
 ![](https://raw.githubusercontent.com/lab-ds/lds-2019-d1-Carinaemerim/master/src/main/resources/static/UserCaseDiagram/UseCaseToImplement.png?token=AZeeCTYeClp5Cnm6V2odCdEWypJk2uutks5co2YPwA%3D%3D)
 
