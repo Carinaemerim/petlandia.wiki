@@ -29,7 +29,25 @@ O sistema a ser testado inclui uma ferramenta para **cadastro e visualização d
 
 - Eu como Usuário logado/moderador/administrador gostaria de visualizar as sugestões de anúncios que são mais aderentes as minhas possibilidades de adoção para que possa localizar um animal para adoção mais assertivamente e rapidamente.
 
-- Eu como 
+- Eu como Visitante gostaria de me cadastrar no sistema para poder ter acesso a criação de anúncios, criação de comentários e visualização dos animais sugeridos para o meu perfil.
+
+- Eu como Usuário logado/moderador/administrador gostaria de gerenciar meu perfil para que possa editar informações desejadas.
+
+- Eu como Usuário logado/moderador/administrador gostaria de gerenciar meus comentários para que possa interagir em anúncios publicados.
+
+- Eu como Usuário logado/moderador/administrador gostaria de gerenciar meus anúncios para disponibilizar animais que necessitam de adoção na plataforma.
+
+- Eu como Usuário logado/moderador/administrador gostaria de denunciar conteúdos impróprios ou inválidos para evitar informações que possam comprometer os possíveis processos de adoção realizados através da plataforma.
+
+- Eu como Usuário logado/moderador/administrador gostaria de gerenciar meus comentários para que possa inserir novos comentários e excluir comentários enviados indevidamente.
+
+- Eu como Usuário moderador/administrador gostaria de moderar as denuncias de comentários para que seja possível excluir o conteúdo caso seja impróprio ou retorná-lo para a plataforma.
+
+- Eu como Usuário moderador/administrador gostaria de moderar as denuncias de anúncios para que seja possível excluir o conteúdo caso seja impróprio ou retorná-lo para a plataforma.
+
+- Eu como Usuário administrador gostaria de moderar os usuários para que seja possível banir um usuário da plataforma.
+
+- Eu como Usuário administrador gostaria de moderar os usuários para que seja possível tornar um usuário logado, um usuário moderador e vice-versa.
 
 ## 4. Funcionalidades que não serão testadas
 
@@ -43,7 +61,7 @@ Testes funcionais serão conduzidos pelos casos de teste especificados na Wiki d
 
 Testes funcionais serão aplicados para verificar as funcionalidades da aplicação. Eles são conduzidos com a entrada de dados no sistema e avaliando seu retorno.
 
-Os testes funcionais devem ser implementados utilizando Selenium WebDriver, JUnit, AssertJ. Deve-se utilizar o padrão Page Object Model para separação de responsabilidades.
+Os testes funcionais foram implementados utilizando Selenium WebDriver, JUnit, AssertJ. Foi utilizado o padrão Page Object Model para separação de responsabilidades.
 
 ## 6. Tarefas de teste
 
