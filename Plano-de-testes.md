@@ -5,6 +5,7 @@ Data | Versão | Descrição | Autor
 14/06/2020| 1.0    | Versão inicial documento | Carina Leal
 14/06/2020| 2.0    | Atualizado o documento com as necessidades atuais do projeto | Carina Leal
 16/06/2020| 2.1    | Atualização do escopo do documento | Carina Leal
+18/06/2020| 2.2    | Adição de funcionalidades a serem testadas | Carina Leal
 
 ## 1. Objetivo
 
@@ -28,7 +29,7 @@ O sistema a ser testado inclui uma ferramenta para **cadastro e visualização d
 
 - Eu como Usuário logado/moderador/administrador gostaria de visualizar as sugestões de anúncios que são mais aderentes as minhas possibilidades de adoção para que possa localizar um animal para adoção mais assertivamente e rapidamente.
 
-- Eu como ...
+- Eu como 
 
 ## 4. Funcionalidades que não serão testadas
 
