@@ -106,7 +106,7 @@ Nosso Produto | é desenvolvido e disponibilizado de maneira voluntária, basean
 
 ## 6. Proposta de Solução Tecnológica Escolhida
 
-O projeto será desenvolvido em linguagem de programação [Java](https://www.java.com/pt_BR/download/faq/whatis_java.xml), utilizando o Framework [Spring MVC](https://docs.spring.io/spring/docs/current/spring-framework-reference/web.html), também serão utilizadas as linguagens [.CSS](https://www.tecmundo.com.br/programacao/2705-o-que-e-css-.htm), [JavaScript](https://www.javascript.com/) e [HTML](https://tableless.com.br/o-que-html-basico/).
+O projeto será desenvolvido em linguagem de programação [Java](https://www.java.com/pt_BR/download/faq/whatis_java.xml), utilizando o Framework Spring Boot, também serão utilizadas as linguagens [.CSS](https://www.tecmundo.com.br/programacao/2705-o-que-e-css-.htm), [JavaScript](https://www.javascript.com/) e [HTML](https://tableless.com.br/o-que-html-basico/).
 Durante o processo de desenvolvimento algumas outras ferramentas serão utilizadas como [Thymeleaf](https://www.thymeleaf.org/), Editor de Diagramas, [navegador Web Firefox](https://www.mozilla.org/pt-BR/firefox/new/), [Banco de dados MySql](https://www.mysql.com/), [IntelliJ IDEA](https://www.jetbrains.com/pt-br/idea/).
 
 ## 7. Restrições
