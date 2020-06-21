@@ -6,7 +6,7 @@ Data | Versão | Descrição | Autor
 18/06| 2.0    | Adicionado fluxo principal | Carina Leal
 
 **Resumo:** 
-Este Caso de Uso irá abranger a funcionalidade de criação e edição de anúncios de animais para adoção. <br>
+Este Caso de Uso irá abranger a funcionalidade de criação de anúncios de animais para adoção. <br>
 **Tipo:** 
 Concreto <br>
 **Atores:** <br>
