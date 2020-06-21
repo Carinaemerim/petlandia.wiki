@@ -69,7 +69,7 @@ Nosso Produto | é desenvolvido e disponibilizado de maneira voluntária, basean
 ### 1. Gerenciar Perfil
 * **Benefício**: Critico
 * **Funcionalidades**: <br/> 
-#### 1.1 Cadastro de Usuário<br/>
+#### 1.1 Cadastrar Usuário<br/>
   * Atores Envolvidos: Visitante<br/>
 #### 1.2 Modificar Perfil<br/>
   * Atores Envolvidos: Administrador, Moderador, Usuário Logado<br/>
