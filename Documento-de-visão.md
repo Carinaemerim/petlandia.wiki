@@ -6,6 +6,7 @@ Data &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb
 03/05   | 2.0    | Adequação para as alterações realizadas no projeto | Carina Leal
 05/05   | 2.1    | Inserção de usuário não logado como parte interessada | Carina Leal
 11/05   | 3.0    | Adição de restrições | Carina Leal
+21/06   | 4.0    | Adição de funcionalidades | Carina Leal
 
 ## 1. Objetivo
 
@@ -67,7 +68,7 @@ Nosso Produto | é desenvolvido e disponibilizado de maneira voluntária, basean
 ## 5. Necessidades e Funcionalidades do Produto
 
 ### 1. Gerenciar Perfil
-* **Benefício**: Critico
+* **Benefício**: Crítico
 * **Funcionalidades**: <br/> 
 #### 1.1 Cadastrar Usuário<br/>
   * Atores Envolvidos: Visitante<br/>
@@ -75,7 +76,7 @@ Nosso Produto | é desenvolvido e disponibilizado de maneira voluntária, basean
   * Atores Envolvidos: Administrador, Moderador, Usuário Logado<br/>
 
 ### 2. Gerenciar Anúncios
-* **Benefício**: Critico
+* **Benefício**: Crítico
 * **Funcionalidades**: <br/>
 #### 2.1 Gerenciar Anúncio(s)<br/>
   * Atores Envolvidos: Administrador, Moderador, Usuário Logado.<br/>
@@ -83,7 +84,7 @@ Nosso Produto | é desenvolvido e disponibilizado de maneira voluntária, basean
   * Atores Envolvidos: Administrador, Moderador<br/>
 
 ### 3. Gerenciar Comentários
-* **Benefício**: Critico
+* **Benefício**: Crítico
 * **Funcionalidades**: <br/>
 #### 3.1 Gerenciar Comentários(s) <br/>
   * Atores Envolvidos: Administrador, Moderador, Usuário Logado.<br/>
@@ -104,10 +105,20 @@ Nosso Produto | é desenvolvido e disponibilizado de maneira voluntária, basean
 #### 5.1 Banir usuário(s)<br/>
   * Atores Envolvidos: Administrador.<br/>
 
+### 6. Visualizar anúncios
+* **Benefício**: Crítico
+* **Funcionalidades**: <br/>
+#### 6.1 Visualizar anúncio(s)<br/>
+  * Atores Envolvidos: Usuário, Usuário logado, Moderador, Administrador.<br/>
+#### 6.2 Filtrar anúncio(s)<br/>
+  * Atores Envolvidos: Usuário, Usuário logado, Moderador, Administrador.<br/>
+#### 6.3 Visualizar anúncio(s) sugeridos<br/>
+  * Atores Envolvidos: Usuário logado, Moderador, Administrador.<br/>
+
 ## 6. Proposta de Solução Tecnológica Escolhida
 
 O projeto será desenvolvido em linguagem de programação [Java](https://www.java.com/pt_BR/download/faq/whatis_java.xml), utilizando o Framework Spring Boot, também serão utilizadas as linguagens [.CSS](https://www.tecmundo.com.br/programacao/2705-o-que-e-css-.htm), [JavaScript](https://www.javascript.com/) e [HTML](https://tableless.com.br/o-que-html-basico/).
-Durante o processo de desenvolvimento algumas outras ferramentas serão utilizadas como [Thymeleaf](https://www.thymeleaf.org/), Editor de Diagramas, [navegador Web Firefox](https://www.mozilla.org/pt-BR/firefox/new/), [Banco de dados MySql](https://www.mysql.com/), [IntelliJ IDEA](https://www.jetbrains.com/pt-br/idea/).
+Durante o processo de desenvolvimento algumas outras ferramentas foram utilizadas como [Thymeleaf](https://www.thymeleaf.org/), Editor de Diagramas, [navegador Web Firefox](https://www.mozilla.org/pt-BR/firefox/new/), [Banco de dados MySql](https://www.mysql.com/), [IntelliJ IDEA](https://www.jetbrains.com/pt-br/idea/).
 
 ## 7. Restrições
 
