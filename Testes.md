@@ -1,7 +1,7 @@
 ## Casos e Cenários de teste
 
-* [cdT001 - Gerenciar Anúncios](https://github.com/Carinaemerim/petlandia/wiki/cdT001---Gerenciar-An%C3%BAncios)
-* [cdT002 - Gerenciar Usuários](https://github.com/Carinaemerim/petlandia/wiki/cdT002-Gerenciar-Usu%C3%A1rios)
+* [cdT001 - Gerenciar Usuários](https://github.com/Carinaemerim/petlandia/wiki/cdT002-Gerenciar-Usu%C3%A1rios)
+* [cdT002 - Gerenciar Anúncios](https://github.com/Carinaemerim/petlandia/wiki/cdT001---Gerenciar-An%C3%BAncios)
 * [cdT003 - Gerenciar Comentários](https://github.com/Carinaemerim/petlandia/wiki/cdT003-Gerenciar-Coment%C3%A1rios)
 * [cdT004 - Gerenciar Permissões de Usuário](https://github.com/Carinaemerim/petlandia/wiki/cdT004-Gerenciar-Permiss%C3%B5es-de-Usu%C3%A1rio)
 * [cdT005 - Visualizar Anúncios](https://github.com/Carinaemerim/petlandia/wiki/cdT005-Visualizar-An%C3%BAncios)
