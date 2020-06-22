@@ -108,7 +108,7 @@ Nosso Produto | é desenvolvido e disponibilizado de maneira voluntária, basean
   * Atores Envolvidos: Moderador, Administrador.<br/>
 #### 4.3 Conceder permissão Administrador<br/>
   * Atores Envolvidos: Administrador.<br/>
-#### 4.3 Retirar permissão Administrador<br/>
+#### 4.4 Retirar permissão Administrador<br/>
   * Atores Envolvidos: Administrador.<br/>
 
 ### 5. Visualizar anúncios
