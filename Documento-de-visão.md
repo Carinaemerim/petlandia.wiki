@@ -86,8 +86,6 @@ Nosso Produto | é desenvolvido e disponibilizado de maneira voluntária, basean
   * Atores Envolvidos: Administrador, Moderador, Usuário Logado.<br/>
 #### 2.3 Inativar Anúncio(s)<br/>
   * Atores Envolvidos: Administrador, Moderador, Usuário Logado.<br/>
-#### 2.4 Moderar Anúncio(s)<br/>
-  * Atores Envolvidos: Administrador, Moderador.<br/>
 
 ### 3. Gerenciar Comentários
 * **Benefício**: Crítico
@@ -96,8 +94,6 @@ Nosso Produto | é desenvolvido e disponibilizado de maneira voluntária, basean
   * Atores Envolvidos: Administrador, Moderador, Usuário Logado.<br/>
 #### 3.2 Inativar comentários(s)<br/>
   * Atores Envolvidos: Administrador, Moderador, Usuário Logado.<br/>
-#### 3.3 Moderar comentários(s)<br/>
-  * Atores Envolvidos: Administrador, Moderador<br/>
 
 ### 4. Gerenciar permissões de usuário
 * **Benefício**: Importante
@@ -128,6 +124,13 @@ Nosso Produto | é desenvolvido e disponibilizado de maneira voluntária, basean
   * Atores Envolvidos: Administrador, Moderador, Usuário Logado<br/>
 #### 6.2 Denunciar comentário(s)<br/>
   * Atores Envolvidos: Administrador, Moderador, Usuário Logado<br/>
+
+### 7. Moderar conteúdo denunciado
+* **Benefício**: Crítico
+#### 7.1 Moderar Anúncio(s)<br/>
+  * Atores Envolvidos: Administrador, Moderador.<br/>
+#### 7.2 Moderar comentários(s)<br/>
+  * Atores Envolvidos: Administrador, Moderador<br/>
 
 ## 6. Proposta de Solução Tecnológica Escolhida
 
