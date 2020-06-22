@@ -5,7 +5,7 @@ Data | Versão | Descrição | Autor
 21/06| 1.0    | Versão inicial documento | Carina Leal
 
 **Resumo:** 
-Este Caso de Uso irá abranger a funcionalidade de criação de usuários no sistema. <br>
+Este Caso de Uso irá abranger a funcionalidade de gerenciamento de usuários no sistema. <br>
 **Tipo:** 
 Concreto <br>
 **Atores:** <br>
