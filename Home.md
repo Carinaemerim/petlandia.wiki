@@ -5,7 +5,7 @@
 ## Especificação de Casos de uso
 
 ### Gerenciar Usuário
-* [cdU001 - Cadastrar Usuário](https://github.com/Carinaemerim/petlandia/wiki/Exemplo-especifica%C3%A7%C3%A3o)
+* [cdU001 - Cadastrar Usuário](https://github.com/Carinaemerim/petlandia/wiki/Cadastrar-Usu%C3%A1rios)
 * [cdU002 - Editar Usuário](https://github.com/Carinaemerim/petlandia/wiki/Exemplo-especifica%C3%A7%C3%A3o)
 * [cdU003 - Banir Usuário](https://github.com/Carinaemerim/petlandia/wiki/Exemplo-especifica%C3%A7%C3%A3o)
 
