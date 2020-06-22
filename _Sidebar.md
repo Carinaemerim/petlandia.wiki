@@ -1,0 +1,16 @@
+* [Documento de Visão](https://github.com/Carinaemerim/petlandia/wiki/Documento-de-vis%C3%A3o)
+
+## Especificação de Casos de uso
+
+* [cdU001 - Gerenciar Usuário](https://github.com/Carinaemerim/petlandia/wiki/Cadastrar-Usu%C3%A1rios)
+* [cdU002 - Gerenciar Anúncios](https://github.com/Carinaemerim/petlandia/wiki/Gerenciar-An%C3%BAncios)
+* [cdU003 - Gerenciar Comentários](https://github.com/Carinaemerim/petlandia/wiki/Gerenciar-Coment%C3%A1rios)
+* [cdU004 - Gerenciar Permissões de Usuário](https://github.com/Carinaemerim/petlandia/wiki/Gerenciar-Permiss%C3%B5es-de-Usu%C3%A1rio)
+* [cdU005 - Visualizar Anúncios](https://github.com/Carinaemerim/petlandia/wiki/Visualizar-An%C3%BAncios)
+* [cdU006 - Denunciar Conteúdo Impróprio](https://github.com/Carinaemerim/petlandia/wiki/Denunciar-Conte%C3%BAdo-Impr%C3%B3prio)
+* [cdU007 - Moderar Conteúdo Denunciado](https://github.com/Carinaemerim/petlandia/wiki/Moderar-Conte%C3%BAdo-Denunciado)
+
+## Teste de Software 
+
+* [Plano de Teste](https://github.com/Carinaemerim/petlandia/wiki/Plano-de-testes)
+* [Casos e Cenários de teste](https://github.com/Carinaemerim/petlandia/wiki/Testes)
