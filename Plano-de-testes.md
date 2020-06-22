@@ -5,7 +5,8 @@ Data | Versão | Descrição | Autor
 14/06/2020| 1.0    | Versão inicial documento | Carina Leal
 14/06/2020| 2.0    | Atualizado o documento com as necessidades atuais do projeto | Carina Leal
 16/06/2020| 2.1    | Atualização do escopo do documento | Carina Leal
-18/06/2020| 2.2    | Adição de funcionalidades a serem testadas | Carina Leal
+18/06/2020| 3.0    | Adição de funcionalidades a serem testadas | Carina Leal
+21/06/2020| 3.1    | Atualização de funcionalidades a serem testadas | Carina Leal
 
 ## 1. Objetivo
 
