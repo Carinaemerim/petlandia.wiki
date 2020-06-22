@@ -4,18 +4,36 @@
 
 ## Especificação de Casos de uso
 
-* [cdU001 - Cadastrar Usuários](https://github.com/Carinaemerim/petlandia/wiki/Exemplo-especifica%C3%A7%C3%A3o)
-* [cdU002 - Modificar perfil](https://github.com/Carinaemerim/petlandia/wiki/Exemplo-especifica%C3%A7%C3%A3o)
-* [cdU003 - Gerenciar Anúncios](https://github.com/Carinaemerim/petlandia/wiki/Exemplo-especifica%C3%A7%C3%A3o)
-* [cdU004 - Moderar Anúncios](https://github.com/Carinaemerim/petlandia/wiki/Exemplo-especifica%C3%A7%C3%A3o)
-* [cdU005 - Gerenciar Comentários](https://github.com/Carinaemerim/petlandia/wiki/Exemplo-especifica%C3%A7%C3%A3o)
-* [cdU006 - Moderar Comentários](https://github.com/Carinaemerim/petlandia/wiki/Exemplo-especifica%C3%A7%C3%A3o)
-* [cdU007 - Gerenciar permissão moderador](https://github.com/Carinaemerim/petlandia/wiki/Exemplo-especifica%C3%A7%C3%A3o)
-* [cdU008 - Gerenciar permissão Administrador](https://github.com/Carinaemerim/petlandia/wiki/Exemplo-especifica%C3%A7%C3%A3o)
-* [cdU009 - Banir Usuários](https://github.com/Carinaemerim/petlandia/wiki/Exemplo-especifica%C3%A7%C3%A3o)
-* [cdU010 - Visualizar Anúncios](https://github.com/Carinaemerim/petlandia/wiki/Exemplo-especifica%C3%A7%C3%A3o)
-* [cdU011 - Filtrar Anúncios](https://github.com/Carinaemerim/petlandia/wiki/Exemplo-especifica%C3%A7%C3%A3o)
-* [cdU012 - Visualizar Anúncios sugeridos](https://github.com/Carinaemerim/petlandia/wiki/Exemplo-especifica%C3%A7%C3%A3o)
+### Gerenciar Usuário
+* [cdU001 - Cadastrar Usuário](https://github.com/Carinaemerim/petlandia/wiki/Exemplo-especifica%C3%A7%C3%A3o)
+* [cdU002 - Editar Usuário](https://github.com/Carinaemerim/petlandia/wiki/Exemplo-especifica%C3%A7%C3%A3o)
+* [cdU003 - Banir Usuário](https://github.com/Carinaemerim/petlandia/wiki/Exemplo-especifica%C3%A7%C3%A3o)
+
+### Gerenciar anúncios
+* [cdU004 - Cadastrar Anúncios](https://github.com/Carinaemerim/petlandia/wiki/Cadastrar-An%C3%BAncios)
+* [cdU005 - Editar Anúncios](https://github.com/Carinaemerim/petlandia/wiki/Cadastrar-An%C3%BAncios)
+* [cdU006 - Inativar Anúncios](https://github.com/Carinaemerim/petlandia/wiki/Cadastrar-An%C3%BAncios)
+* [cdU007 - Moderar Anúncios](https://github.com/Carinaemerim/petlandia/wiki/Cadastrar-An%C3%BAncios)
+
+### Gerenciar comentários
+* [cdU008 - Criar comentários](https://github.com/Carinaemerim/petlandia/wiki/Exemplo-especifica%C3%A7%C3%A3o)
+* [cdU009 - Inativar comentários](https://github.com/Carinaemerim/petlandia/wiki/Exemplo-especifica%C3%A7%C3%A3o)
+* [cdU010 - Moderar comentários](https://github.com/Carinaemerim/petlandia/wiki/Cadastrar-An%C3%BAncios)
+
+### Gerenciar permissões de usuário
+* [cdU011 - Conceder permissão moderador](https://github.com/Carinaemerim/petlandia/wiki/Exemplo-especifica%C3%A7%C3%A3o)
+* [cdU012 - Retirar permissão moderador](https://github.com/Carinaemerim/petlandia/wiki/Exemplo-especifica%C3%A7%C3%A3o)
+* [cdU013 - Conceder permissão Administrador](https://github.com/Carinaemerim/petlandia/wiki/Exemplo-especifica%C3%A7%C3%A3o)
+* [cdU014 - Retirar permissão Administrador](https://github.com/Carinaemerim/petlandia/wiki/Exemplo-especifica%C3%A7%C3%A3o)
+
+### Visualizar anúncios
+* [cdU015 - Visualizar anúncios](https://github.com/Carinaemerim/petlandia/wiki/Exemplo-especifica%C3%A7%C3%A3o)
+* [cdU016 - Filtrar anúncios](https://github.com/Carinaemerim/petlandia/wiki/Exemplo-especifica%C3%A7%C3%A3o)
+* [cdU017 - Visualizar anúncios sugeridos](https://github.com/Carinaemerim/petlandia/wiki/Exemplo-especifica%C3%A7%C3%A3o)
+
+### Denunciar conteúdo impróprio
+* [cdU018 - Denunciar anúncios](https://github.com/Carinaemerim/petlandia/wiki/Exemplo-especifica%C3%A7%C3%A3o)
+* [cdU019 - Denunciar comentários](https://github.com/Carinaemerim/petlandia/wiki/Exemplo-especifica%C3%A7%C3%A3o)
 
 ## Teste de Software 
 
