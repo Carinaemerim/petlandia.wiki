@@ -155,7 +155,7 @@ _Usuário logado:_
 * O sistema logado só poderá realizar cadastro usando um nome de usuário que ainda não existe no sistema.<br>
 * O usuário logado poderá fazer upload de no mínimo uma e no máximo três fotos por anúncio.<br>
 * O usuário logado só poderá realizar alterações nos anúncios que ele próprio criou. <br>
-* O usuário logado só poderá alterar um anúncio que ele criou se o mesmo não estiver inativo. <br>
+* O usuário logado só poderá alterar um anúncio que ele criou se o mesmo estiver ativo. <br>
 
 _Visitante:_
 * Este usuário poderá apenas realizar consultas e filtros no sistema.<br>
