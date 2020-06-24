@@ -12,40 +12,61 @@ Concreto <br>
    - _Primário_: Visitante<br> 
 
 ## Fluxo Principal de Eventos: Criar Usuário
-P1. Usuário realiza login na plataforma. <br>
-P2. Usuário clica em Criar anúncio. <br>
+P1. Usuário acessa o sistema. <br>
+P2. Usuário clica em Criar Cadastro. <br>
 P3. Usuário preenche todas as informações requeridas.<br>
-P4. Usuário clica em Criar Anúncio. <br>
-P5. Uma mensagem de sucesso é exibida e o usuário é direcionado para a página de detalhes do anúncio criado. <br>
+P4. Usuário clica em Criar Cadastro. <br>
+P5. Uma mensagem de sucesso é exibida e o usuário é direcionado para a página de detalhes do cadastro criado. <br>
 O caso de uso se encerra.
 
-## Fluxo Alternativo:
+## Fluxos Alternativos
 
-A1.1 Após execução de P3, usuário digita/seleciona o nome da cidade que deseja filtrar no select "Filtrar por Cidade".<br>
-A1.2 Usuário clica em Buscar.<br>
-A1.3 Sistema ordena os anúncios por data mais recente.<br>
-A1.4 Sistema retorna Lista de anúncios conforme filtro selecionado.<br>
-A1.5 Usuário clica em "Ver Detalhes" de um anúncio. <br>
-A1.6 Sistema retorna os detalhes do anúncio selecionado. <br>
-O caso de uso se encerra.
+### A1 Editar Usuário.
+A1.1 Após execução de P5, usuário precisa editar um dado previamente cadastrado.<br>
+A1.2 Usuário clica em Gerenciar.<br>
+A1.3 Usuário clica em Meus Dados.<br>
+A1.4 Usuário clica em editar.<br>
+A1.5 Usuário realiza as alterações nos campos editáveis.<br>
+A1.6 Usuário clica em Atualizar Dados.<br>
+A1.7 Uma mensagem de sucesso é exibida e o usuário é direcionado para os Detalhes do seu cadastro.<br>
+O caso de uso se encerra.<br>
 
-
-
-A2.1 Após execução de P3, usuário digita/seleciona o nome da cidade que deseja filtrar no select "Filtrar por Cidade". <br>
-A2.2 Usuário clica em Buscar. <br>
-A2.3 Sistema ordena os anúncios por data mais recente. <br>
-A2.4 Sistema retorna Lista de anúncios conforme filtro selecionado. <br>
-A2.5 Usuário clica em "Ver Detalhes" de um anúncio. <br>
-A2.6 Sistema retorna os detalhes do anúncio selecionado.<br>
-O caso de uso se encerra.
+### A2 .  <br>
+A2.1 Após execução de P5, usuário precisa editar um dado previamente cadastrado".<br>
+A2.2 Usuário clica em Gerenciar.<br>
+A2.3 Usuário clica em Meus Dados.<br>
+A2.4 Usuário clica em editar.<br>
+A2.5 Usuário realiza as alterações nos campos editáveis.<br>
+A2.6 Usuário clica em Atualizar Dados. <br>
+O caso de uso se encerra. <br>
 
 ## Fluxos de Exceção:
 
-### E1 Buscar cidade onde não existe anúncio cadastrado
+### E1 Salvar cadastro com dados requeridos em branco.
+E1.1 Após execução de P2, usuário não preenche todos os campos requeridos. <br>
+E1.2 Usuário clica em Criar cadastro.<br>
+E1.3 Uma mensagem de erro informando o problema deve ser apresentada.<br>
+E1.4 O cadastro não deve ser criado.
+O caso de uso se encerra.<br>
 
-E1.1 Após execução de P3, usuário deseja filtrar anúncios por cidade. <br>
-E1.2 digita no campo de busca o nome de uma cidade onde não existe anúncio cadastrado no select "Filtrar por Cidade".[RNG002](https://github.com/lab-ds/lds-2019-d1-Carinaemerim/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng002), [MSG005](https://github.com/lab-ds/lds-2019-d1-Carinaemerim/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg005), [RNG006](https://github.com/lab-ds/lds-2019-d1-Carinaemerim/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng006)<br>
-E1.3 Sistema não localiza resultados para a busca. <br>
-E1.4 Sistema retorna mensagem ao usuário. [MSG004](https://github.com/lab-ds/lds-2019-d1-Carinaemerim/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg004).<br>
-O caso de uso se encerra.
+### E2 Criar cadastro com cpf/nome de usuário já utilizado em outro cadastro.
+E2.1 Após execução de P3, usuário insere no campo cpf/nome de usuário uma informação já utilizada em outro cadastro. <br>
+E2.2 Usuário clica em Criar cadastro.<br>
+E2.3 Uma mensagem de erro informando o problema deve ser apresentada.<br>
+E2.4 O cadastro não deve ser criado.
+O caso de uso se encerra.<br>
+
+### E3 Editar cadastro com dados requeridos em branco.
+E3.1 Após execução de A2.4, usuário altera campos requeridos para vazio. <br>
+E3.2 Usuário clica em Atualizar dados.<br>
+E3.3 Uma mensagem de erro informando o problema deve ser apresentada.<br>
+E3.4 O cadastro não deve ser atualizado.
+O caso de uso se encerra.<br>
+
+### E4 Editar cadastro com cpf/nome de usuário já utilizado em outro cadastro.
+E2.1 Após execução de A2.4 usuário insere no campo cpf/nome de usuário uma informação já utilizada em outro cadastro. <br>
+E2.2 Usuário clica em Atualizar Dados.<br>
+E2.3 Uma mensagem de erro informando o problema deve ser apresentada.<br>
+E2.4 O cadastro não deve ser criado.
+O caso de uso se encerra.<br>
 
