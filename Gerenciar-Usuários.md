@@ -62,3 +62,17 @@ E4.3 Uma mensagem de erro informando o problema deve ser apresentada.<br>
 E4.4 O cadastro não deve ser criado.
 O caso de uso se encerra.<br>
 
+### E5 Salvar cadastro com dado inválido.
+E5.1 Após execução de P2, usuário preenche todos os campos requeridos porém com algum dado inválido.<br>
+E5.2 Usuário clica em Criar cadastro.<br>
+E5.3 Uma mensagem de erro informando o problema deve ser apresentada.<br>
+E5.4 O cadastro não deve ser criado. <br>
+O caso de uso se encerra.<br>
+
+### E6 Editar cadastro com dado inválido.
+E6.1 Após execução de A1.4, usuário realiza as alterações porém insere um dado inválido.<br>
+E6.2 Usuário clica em Atualizar cadastro.<br>
+E6.3 Uma mensagem de erro informando o problema deve ser apresentada.<br>
+E6.4 O cadastro não deve ser atualizado. <br>
+O caso de uso se encerra.<br>
+
