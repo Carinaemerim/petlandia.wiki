@@ -7,6 +7,7 @@ Data &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb
 05/05   | 2.1    | Inserção de usuário não logado como parte interessada | Carina Leal
 11/05   | 3.0    | Adição de restrições | Carina Leal
 21/06   | 4.0    | Adição de funcionalidades | Carina Leal
+2/06   | 4.    | Pequenas correções nos textos | Carina Leal
 
 ## 1. Objetivo
 
@@ -36,7 +37,7 @@ uma boa solução seria | a utilização de um sistema onde seja possível cadas
 ### Usuários
 Nome&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Descrição | Responsabilidade
 ---- | :----------:| :----------------:
-Visitante| São todas as pessoas que acessam o sistema e que não realizaram autenticação. | Eles realizarão a navegação no site e visualização dos anúncios. 
+Visitante| São todas as pessoas que acessam o sistema e que não realizam a autenticação. | Eles realizam a navegação no site, visualização dos anúncios e filtragem dos anúncios. 
 Usuário logado| São os principais utilizadores do sistema. Tratam-se de pessoas que desejam contribuir para a causa animal promovendo a adoção de animais por meio da divulgação ou pessoas que procuram animais para adotar. | Eles serão responsáveis por criar anúncios de animais para adoção ou interagir nos demais anúncios com intuito de adquirir informações sobre animais disponíveis para adoção.
 
 ### Moderadores
