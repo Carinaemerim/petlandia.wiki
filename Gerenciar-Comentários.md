@@ -5,11 +5,11 @@ Data | Versão | Descrição | Autor
 21/06| 1.0    | Versão inicial documento | Carina Leal
 
 **Resumo:** 
-Este Caso de Uso irá abranger a funcionalidade de criação de usuários no sistema. <br>
+Este Caso de Uso irá abranger a funcionalidade de criação de Comentários no sistema. <br>
 **Tipo:** 
 Concreto <br>
 **Atores:** <br>
-   - _Primário_: Visitante<br> 
+   - _Primário_: Usuário Logado, Moderador,Administrador<br> 
 
 ## Fluxo Principal de Eventos: Criar Usuário
 P1. Usuário realiza login na plataforma. <br>
