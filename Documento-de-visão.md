@@ -36,7 +36,7 @@ uma boa solução seria | a utilização de um sistema onde seja possível cadas
 ### Usuários
 Nome&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Descrição | Responsabilidade
 ---- | :----------:| :----------------:
-Usuário| São todas as pessoas que acessam o sistema e que não realizaram autenticação. | Eles realizarão a navegação no site e visualização dos anúncios. 
+Visitante| São todas as pessoas que acessam o sistema e que não realizaram autenticação. | Eles realizarão a navegação no site e visualização dos anúncios. 
 Usuário logado| São os principais utilizadores do sistema. Tratam-se de pessoas que desejam contribuir para a causa animal promovendo a adoção de animais por meio da divulgação ou pessoas que procuram animais para adotar. | Eles serão responsáveis por criar anúncios de animais para adoção ou interagir nos demais anúncios com intuito de adquirir informações sobre animais disponíveis para adoção.
 
 ### Moderadores
@@ -111,7 +111,7 @@ Nosso Produto | é desenvolvido e disponibilizado de maneira voluntária, basean
 * **Benefício**: Crítico
 * **Funcionalidades**: <br/>
 #### 5.1 Visualizar anúncio(s)<br/>
-  * Atores Envolvidos: Usuário, Usuário logado, Moderador, Administrador.<br/>
+  * Atores Envolvidos: Visitante, Usuário logado, Moderador, Administrador.<br/>
 #### 5.2 Filtrar anúncio(s)<br/>
   * Atores Envolvidos: Usuário, Usuário logado, Moderador, Administrador.<br/>
 #### 5.3 Visualizar anúncio(s) sugeridos<br/>
@@ -151,12 +151,12 @@ _Moderador:_
 
 _Usuário logado:_
 * O usuário logado só poderá realizar cadastro usando um cpf que ainda não existe no sistema. <br>
-* O sistema logado só poderá realizar cadastro usando um e-mail que ainda não existe no sistema.<br>
+* O sistema logado só poderá realizar cadastro usando um nome de usuário que ainda não existe no sistema.<br>
 * O usuário logado poderá fazer upload de no mínimo uma e no máximo três fotos por anúncio.<br>
 * O usuário logado só poderá realizar alterações nos anúncios que ele próprio criou. <br>
-* O usuário logado só poderá alterar um anúncio que ele criou se o mesmo estiver ativo. <br>
+* O usuário logado só poderá alterar um anúncio que ele criou se o mesmo não estiver inativo. <br>
 
-_Usuário:_
+_Visitante:_
 * Este usuário poderá apenas realizar consultas e filtros no sistema.<br>
 
 **Tecnológicas:** O sistema dependerá de conexão com a internet para poder ser utilizado. Em um primeiro momento não será otimizado para uso mobile.
