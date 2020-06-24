@@ -32,15 +32,6 @@ A1.6 Usuário clica em Atualizar Dados.<br>
 A1.7 Uma mensagem de sucesso é exibida e o usuário é direcionado para os Detalhes do seu cadastro.<br>
 O caso de uso se encerra.<br>
 
-### A2 .  <br>
-A2.1 Após execução de P5, usuário precisa editar um dado previamente cadastrado".<br>
-A2.2 Usuário clica em Gerenciar.<br>
-A2.3 Usuário clica em Meus Dados.<br>
-A2.4 Usuário clica em editar.<br>
-A2.5 Usuário realiza as alterações nos campos editáveis.<br>
-A2.6 Usuário clica em Atualizar Dados. <br>
-O caso de uso se encerra. <br>
-
 ## Fluxos de Exceção:
 
 ### E1 Salvar cadastro com dados requeridos em branco.
