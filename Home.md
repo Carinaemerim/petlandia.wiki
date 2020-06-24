@@ -1,6 +1,7 @@
 # Documentação do Sistema
 
 * [Documento de Visão](https://github.com/Carinaemerim/petlandia/wiki/Documento-de-vis%C3%A3o)
+* [Regras de negócio](https://github.com/Carinaemerim/petlandia/wiki/Regras-de-Neg%C3%B3cio)
 
 ## Especificação de Casos de uso
 
