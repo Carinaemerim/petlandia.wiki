@@ -56,9 +56,9 @@ E3.4 O cadastro não deve ser atualizado.
 O caso de uso se encerra.<br>
 
 ### E4 Editar cadastro com cpf/nome de usuário já utilizado em outro cadastro.
-E2.1 Após execução de A2.4 usuário insere no campo cpf/nome de usuário uma informação já utilizada em outro cadastro. <br>
-E2.2 Usuário clica em Atualizar Dados.<br>
-E2.3 Uma mensagem de erro informando o problema deve ser apresentada.<br>
-E2.4 O cadastro não deve ser criado.
+E4.1 Após execução de A2.4 usuário insere no campo cpf/nome de usuário uma informação já utilizada em outro cadastro. <br>
+E4.2 Usuário clica em Atualizar Dados.<br>
+E4.3 Uma mensagem de erro informando o problema deve ser apresentada.<br>
+E4.4 O cadastro não deve ser criado.
 O caso de uso se encerra.<br>
 
