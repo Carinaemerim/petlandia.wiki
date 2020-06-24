@@ -4,13 +4,14 @@ Data | Versão | Descrição | Autor
 ---- | ------ | --------- | ------
 11/03| 1.0    | Versão inicial documento | Carina Leal
 18/06| 2.0    | Adicionado fluxo principal | Carina Leal
+24/06| 3.0    | Adicionado fluxos alternativos e de exceção | Carina Leal
 
 **Resumo:** 
 Este Caso de Uso irá abranger a funcionalidade de criação de anúncios de animais para adoção. <br>
 **Tipo:** 
 Concreto <br>
 **Atores:** <br>
-   - _Primário_: Visitante, Voluntário, Administrador <br> 
+   - _Primário_: Usuário Logado, Voluntário, Administrador <br> 
 
 ## Fluxo Principal de Eventos: Criar anúncio
 P1. Usuário realiza login na plataforma. <br>
@@ -22,31 +23,45 @@ O caso de uso se encerra.
 
 ## Fluxo Alternativo:
 
-A1.1 Após execução de P3, usuário digita/seleciona o nome da cidade que deseja filtrar no select "Filtrar por Cidade".<br>
-A1.2 Usuário clica em Buscar.<br>
-A1.3 Sistema ordena os anúncios por data mais recente.<br>
-A1.4 Sistema retorna Lista de anúncios conforme filtro selecionado.<br>
-A1.5 Usuário clica em "Ver Detalhes" de um anúncio. <br>
-A1.6 Sistema retorna os detalhes do anúncio selecionado. <br>
-O caso de uso se encerra.
-
-
-
-A2.1 Após execução de P3, usuário digita/seleciona o nome da cidade que deseja filtrar no select "Filtrar por Cidade". <br>
-A2.2 Usuário clica em Buscar. <br>
-A2.3 Sistema ordena os anúncios por data mais recente. <br>
-A2.4 Sistema retorna Lista de anúncios conforme filtro selecionado. <br>
-A2.5 Usuário clica em "Ver Detalhes" de um anúncio. <br>
-A2.6 Sistema retorna os detalhes do anúncio selecionado.<br>
-O caso de uso se encerra.
+### Editar Anúncio
+A1.1 Após execução de P5, usuário precisa editar um dado no anúncio previamente cadastrado.<br>
+A1.2 Usuário clica em Gerenciar.<br>
+A1.3 No Menu Meus Anúncios, o Usuário clica em Todos.<br>
+A1.4 Usuário clica sobre o anúncio da lista que deseja editar.<br>
+A1.5 Usuário clica em editar.<br>
+A1.6 Usuário realiza as alterações nos campos editáveis.<br>
+A1.7 Usuário clica em Atualizar Anúncio.<br>
+A1.8 Uma mensagem de sucesso é exibida e o usuário é direcionado para os Detalhes do anúncio.<br>
+O caso de uso se encerra.<br>
 
 ## Fluxos de Exceção:
 
-### E1 Buscar cidade onde não existe anúncio cadastrado
+### E1 Salvar anúncio com dados requeridos em branco.
+E1.1 Após execução de P2, usuário não preenche todos os campos requeridos.<br>
+E1.2 Usuário clica em Criar anúncio.<br>
+E1.3 Uma mensagem de erro informando o problema deve ser apresentada.<br>
+E1.4 O anúncio não deve ser criado. <br>
+O caso de uso se encerra.<br>
 
-E1.1 Após execução de P3, usuário deseja filtrar anúncios por cidade. <br>
-E1.2 digita no campo de busca o nome de uma cidade onde não existe anúncio cadastrado no select "Filtrar por Cidade".[RNG002](https://github.com/lab-ds/lds-2019-d1-Carinaemerim/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng002), [MSG005](https://github.com/lab-ds/lds-2019-d1-Carinaemerim/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg005), [RNG006](https://github.com/lab-ds/lds-2019-d1-Carinaemerim/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng006)<br>
-E1.3 Sistema não localiza resultados para a busca. <br>
-E1.4 Sistema retorna mensagem ao usuário. [MSG004](https://github.com/lab-ds/lds-2019-d1-Carinaemerim/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg004).<br>
-O caso de uso se encerra.
+### E2 Editar anúncio com dados requeridos em branco.
+E1.1 Após execução de A1.4, usuário não preenche todos os campos requeridos.<br>
+E1.2 Usuário clica em Atualizar anúncio.<br>
+E1.3 Uma mensagem de erro informando o problema deve ser apresentada.<br>
+E1.4 O anúncio não deve ser atualizado. <br>
+O caso de uso se encerra.<br>
+
+### E3 Salvar anúncio com dado inválido.
+E1.1 Após execução de P2, usuário preenche todos os campos requeridos porém com algum dado inválido.<br>
+E1.2 Usuário clica em Criar anúncio.<br>
+E1.3 Uma mensagem de erro informando o problema deve ser apresentada.<br>
+E1.4 O anúncio não deve ser criado. <br>
+O caso de uso se encerra.<br>
+
+### E4 Editar anúncio com dado inválido.
+E1.1 Após execução de A1.4, usuário realiza as alterações porém insere um dado inválido.<br>
+E1.2 Usuário clica em Atualizar anúncio.<br>
+E1.3 Uma mensagem de erro informando o problema deve ser apresentada.<br>
+E1.4 O anúncio não deve ser atualizado. <br>
+O caso de uso se encerra.<br>
+
 
