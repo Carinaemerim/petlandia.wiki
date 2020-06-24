@@ -10,7 +10,7 @@ Este Caso de Uso irá abranger a funcionalidade de gerenciamento de usuários no
 **Tipo:** 
 Concreto <br>
 **Atores:** <br>
-   - _Primário_: Visitante<br> 
+   - _Primário_: Visitante, Usuário logado, Moderador, Administrador <br> 
 
 ## Fluxo Principal de Eventos: Criar Usuário
 P1. Usuário acessa o sistema. <br>
