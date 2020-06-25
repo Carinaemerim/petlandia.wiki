@@ -14,6 +14,8 @@
 * RNG009 Os campos marcados com * são requeridos na criação do anúncio.
 
 ## cdU003 - Gerenciar Comentários
+* O Comentário precisa ter entre 5 e 250 caracteres.
+
 ## cdU004 - Gerenciar Permissões de Usuário
 ## cdU005 - Visualizar Anúncios
 ## cdU006 - Denunciar Conteúdo Impróprio
