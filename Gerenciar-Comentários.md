@@ -17,8 +17,9 @@ P1. Usuário realiza login na plataforma. <br>
 P2. Usuário clica em Ver anúncios. <br>
 P3. Usuário clica sobre um anúncio para ver seus detalhes.<br>
 P4. Na seção de comentários do anúncio, o usuário clica em Digite o Comentário. <br>
-P5. O usuário clica em Enviar. <br>
-P6. Uma mensagem de sucesso é apresentada e o comentário é exibido na seção correspondente.<br>
+P5. O usuário insere o comentário desejado. <br>
+P6. O usuário clica em Enviar. <br>
+P7. Uma mensagem de sucesso é apresentada e o comentário é exibido na seção correspondente.<br>
 O caso de uso se encerra.
 
 ## Fluxo Alternativo:
@@ -27,26 +28,27 @@ O caso de uso se encerra.
 A1.1 Usuário clica em ver Anúncios.<br>
 A1.2 Usuário clica sobre um anúncio para ver seus detalhes.<br>
 A1.3 Na seção de comentários do anúncio, o usuário clica em Digite o Comentário.<br>
-A1.4 O usuário clica em Enviar.<br>
-A1.5 O usuário é direcionado para a página de login. <br>
-A1.6 O usuário realiza o login. <br>
-A1.6 O usuário é redirecionado para o anúncio e o comentário é exibido na seção correspondente. <br>
+A1.4. O usuário insere o comentário desejado. <br>
+A1.5 O usuário clica em Enviar.<br>
+A1.6 O usuário é direcionado para a página de login. <br>
+A1.7 O usuário realiza o login. <br>
+A1.8 O usuário é redirecionado para o anúncio e o comentário é exibido na seção correspondente. <br>
 O caso de uso se encerra.
 
 ### A2 Excluir comentário
-A1.1 Após execução de P6, o usuário decide excluir seu comentário.<br>
-A1.2 O usuário clica em Remover Comentário.<br>
-A1.3 Uma modal solicitando a confirmação da exclusão é apresentada.<br>
-A1.4 O usuário clica em Confirmar.<br>
-A1.5 A modal é fechada, o usuário é direcionado para a página do anúncio e o comentário é excluído. <br>
+A2.1 Após execução de P6, o usuário decide excluir seu comentário.<br>
+A2.2 O usuário clica em Remover Comentário.<br>
+A2.3 Uma modal solicitando a confirmação da exclusão é apresentada.<br>
+A2.4 O usuário clica em Confirmar.<br>
+A2.5 A modal é fechada, o usuário é direcionado para a página do anúncio e o comentário é excluído. <br>
 O caso de uso se encerra.
 
 ### A3 Cancelar processo de exclusão de comentário
-A1.1 Após execução de P6, o usuário decide excluir seu comentário.<br>
-A1.2 O usuário clica em Remover Comentário.<br>
-A1.3 Uma modal solicitando a confirmação da exclusão é apresentada.<br>
-A1.4 O usuário clica em Cancelar.<br>
-A1.5 A modal é fechada, o usuário é direcionado para a página do anúncio e o comentário não é excluído. <br>
+A3.1 Após execução de P6, o usuário decide excluir seu comentário.<br>
+A3.2 O usuário clica em Remover Comentário.<br>
+A3.3 Uma modal solicitando a confirmação da exclusão é apresentada.<br>
+A3.4 O usuário clica em Cancelar.<br>
+A3.5 A modal é fechada, o usuário é direcionado para a página do anúncio e o comentário não é excluído. <br>
 O caso de uso se encerra.
 
 ## Fluxos de Exceção:
@@ -55,3 +57,14 @@ O caso de uso se encerra.
 E1.1 Após execução de A1.5 o usuário não possui credenciais para login pois ainda não criou seu cadastro. <br>
 O caso de uso se encerra.
 
+### E2 Criar comentário com quantidade de caracteres inválida
+E2.1 Após execução de P4 o usuário insere um texto com menos de 5 caracteres ou mais de 250 caracteres. <br>
+E2.2 O usuário clica em Enviar. <br>
+E2.3 Uma mensagem de erro é exibida e o comentário não é criado.
+O caso de uso se encerra.
+
+### E3 Criar comentário mantendo o campo vazio.
+E3.1 Após execução de P4 o usuário deixa o campo vazio. <br>
+E3.2 O usuário clica em Enviar. <br>
+E3.3 Uma mensagem de erro é exibida.
+O caso de uso se encerra.
