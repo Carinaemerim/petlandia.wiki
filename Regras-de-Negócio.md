@@ -11,7 +11,7 @@
 * RNG008 O usuário não poderá Editar cadastro inserindo um dado inválido.
 
 ## cdU002 - Gerenciar Anúncios
-
+* RNG009 Os campos marcados com * são requeridos na criação do anúncio.
 
 ## cdU003 - Gerenciar Comentários
 ## cdU004 - Gerenciar Permissões de Usuário
