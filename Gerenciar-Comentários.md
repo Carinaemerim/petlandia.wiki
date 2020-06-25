@@ -3,49 +3,55 @@
 Data | Versão | Descrição | Autor
 ---- | ------ | --------- | ------
 21/06| 1.0    | Versão inicial documento | Carina Leal
+25/06| 2.0    | Adicionados fluxo principal, alternativos e exceção | Carina Leal
 
 **Resumo:** 
-Este Caso de Uso irá abranger a funcionalidade de criação de Comentários no sistema. <br>
+Este Caso de Uso irá abranger a funcionalidade de criação e edição de Comentários no sistema. <br>
 **Tipo:** 
 Concreto <br>
 **Atores:** <br>
    - _Primário_: Usuário Logado, Moderador,Administrador<br> 
 
-## Fluxo Principal de Eventos: Criar Usuário
+## Fluxo Principal de Eventos: Criar Comentário
 P1. Usuário realiza login na plataforma. <br>
-P2. Usuário clica em Criar anúncio. <br>
-P3. Usuário preenche todas as informações requeridas.<br>
-P4. Usuário clica em Criar Anúncio. <br>
-P5. Uma mensagem de sucesso é exibida e o usuário é direcionado para a página de detalhes do anúncio criado. <br>
+P2. Usuário clica em Ver anúncios. <br>
+P3. Usuário clica sobre um anúncio para ver seus detalhes.<br>
+P4. Na seção de comentários do anúncio, o usuário clica em Digite o Comentário. <br>
+P5. O usuário clica em Enviar. <br>
+P6. Uma mensagem de sucesso é apresentada e o comentário é exibido na seção correspondente.<br>
 O caso de uso se encerra.
 
 ## Fluxo Alternativo:
 
-A1.1 Após execução de P3, usuário digita/seleciona o nome da cidade que deseja filtrar no select "Filtrar por Cidade".<br>
-A1.2 Usuário clica em Buscar.<br>
-A1.3 Sistema ordena os anúncios por data mais recente.<br>
-A1.4 Sistema retorna Lista de anúncios conforme filtro selecionado.<br>
-A1.5 Usuário clica em "Ver Detalhes" de um anúncio. <br>
-A1.6 Sistema retorna os detalhes do anúncio selecionado. <br>
+### A1 Criar comentário sem realizar autenticação na plataforma
+A1.1 Usuário clica em ver Anúncios.<br>
+A1.2 Usuário clica sobre um anúncio para ver seus detalhes.<br>
+A1.3 Na seção de comentários do anúncio, o usuário clica em Digite o Comentário.<br>
+A1.4 O usuário clica em Enviar.<br>
+A1.5 O usuário é direcionado para a página de login. <br>
+A1.6 O usuário realiza o login. <br>
+A1.6 O usuário é redirecionado para o anúncio e o comentário é exibido na seção correspondente. <br>
 O caso de uso se encerra.
 
+### A2 Excluir comentário
+A1.1 Após execução de P6, o usuário decide excluir seu comentário.<br>
+A1.2 O usuário clica em Remover Comentário.<br>
+A1.3 Uma modal solicitando a confirmação da exclusão é apresentada.<br>
+A1.4 O usuário clica em Confirmar.<br>
+A1.5 A modal é fechada, o usuário é direcionado para a página do anúncio e o comentário é excluído. <br>
+O caso de uso se encerra.
 
-
-A2.1 Após execução de P3, usuário digita/seleciona o nome da cidade que deseja filtrar no select "Filtrar por Cidade". <br>
-A2.2 Usuário clica em Buscar. <br>
-A2.3 Sistema ordena os anúncios por data mais recente. <br>
-A2.4 Sistema retorna Lista de anúncios conforme filtro selecionado. <br>
-A2.5 Usuário clica em "Ver Detalhes" de um anúncio. <br>
-A2.6 Sistema retorna os detalhes do anúncio selecionado.<br>
+### A3 Cancelar processo de exclusão de comentário
+A1.1 Após execução de P6, o usuário decide excluir seu comentário.<br>
+A1.2 O usuário clica em Remover Comentário.<br>
+A1.3 Uma modal solicitando a confirmação da exclusão é apresentada.<br>
+A1.4 O usuário clica em Cancelar.<br>
+A1.5 A modal é fechada, o usuário é direcionado para a página do anúncio e o comentário não é excluído. <br>
 O caso de uso se encerra.
 
 ## Fluxos de Exceção:
 
-### E1 Buscar cidade onde não existe anúncio cadastrado
-
-E1.1 Após execução de P3, usuário deseja filtrar anúncios por cidade. <br>
-E1.2 digita no campo de busca o nome de uma cidade onde não existe anúncio cadastrado no select "Filtrar por Cidade".[RNG002](https://github.com/lab-ds/lds-2019-d1-Carinaemerim/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng002), [MSG005](https://github.com/lab-ds/lds-2019-d1-Carinaemerim/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg005), [RNG006](https://github.com/lab-ds/lds-2019-d1-Carinaemerim/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng006)<br>
-E1.3 Sistema não localiza resultados para a busca. <br>
-E1.4 Sistema retorna mensagem ao usuário. [MSG004](https://github.com/lab-ds/lds-2019-d1-Carinaemerim/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg004).<br>
+### E1 Criar comentário sem possui cadastro na plataforma
+E1.1 Após execução de A1.5 o usuário não possui credenciais para login pois ainda não criou seu cadastro. <br>
 O caso de uso se encerra.
 
