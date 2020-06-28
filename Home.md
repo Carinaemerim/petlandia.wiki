@@ -8,7 +8,7 @@
 * [cdU001 - Gerenciar Usuário](https://github.com/Carinaemerim/petlandia/wiki/Gerenciar-Usu%C3%A1rios)
 * [cdU002 - Gerenciar Anúncios](https://github.com/Carinaemerim/petlandia/wiki/Gerenciar-An%C3%BAncios)
 * [cdU003 - Gerenciar Comentários](https://github.com/Carinaemerim/petlandia/wiki/Gerenciar-Coment%C3%A1rios)
-* [cdU004 - Gerenciar Permissão de Administrador](https://github.com/Carinaemerim/petlandia/wiki/Gerenciar-Permiss%C3%B5es-de-Usu%C3%A1rio)
+* [cdU004 - Gerenciar Permissão de Administrador](https://github.com/Carinaemerim/petlandia/wiki/Gerenciar-Permiss%C3%B5es-de-Administrador)
 * [cdU005 - Gerenciar Permissão de Moderador](https://github.com/Carinaemerim/petlandia/wiki/Gerenciar-permiss%C3%A3o-moderador)
 * [cdU005 - Visualizar Anúncios](https://github.com/Carinaemerim/petlandia/wiki/Visualizar-An%C3%BAncios)
 * [cdU006 - Denunciar Conteúdo Impróprio](https://github.com/Carinaemerim/petlandia/wiki/Denunciar-Conte%C3%BAdo-Impr%C3%B3prio)
