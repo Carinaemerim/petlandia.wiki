@@ -12,7 +12,9 @@
 * [cdU006 - Visualizar Anúncios](https://github.com/Carinaemerim/petlandia/wiki/Visualizar-An%C3%BAncios)
 * [cdU007 - Denunciar Conteúdo Impróprio - Anúncios](https://github.com/Carinaemerim/petlandia/wiki/Denunciar-Conte%C3%BAdo-Impr%C3%B3prio---An%C3%BAncios)
 * [cdU008 - Denunciar Conteúdo Impróprio - Comentários](https://github.com/Carinaemerim/petlandia/wiki/Denunciar-Conte%C3%BAdo-Impr%C3%B3prio---Coment%C3%A1rios)
-* [cdU009 - Moderar Conteúdo Denunciado](https://github.com/Carinaemerim/petlandia/wiki/Moderar-Conte%C3%BAdo-Denunciado)
+* [cdU009 - Moderar Anúncio Denunciado](https://github.com/Carinaemerim/petlandia/wiki/Moderar-An%C3%BAncio-Denunciado)
+* [cdU010 - Moderar Comentário Denunciado](https://github.com/Carinaemerim/petlandia/wiki/Moderar-coment%C3%A1rio-denunciado)
+* [cdU011 - Banir usuário](https://github.com/Carinaemerim/petlandia/wiki/Moderar-An%C3%BAncio-Denunciado)
 
 ## Teste de Software 
 
