@@ -3,6 +3,7 @@
 Data | Versão | Descrição | Autor
 ---- | ------ | --------- | ------
 21/06| 1.0    | Versão inicial documento | Carina Leal
+28/06| 2.0    | Adicionados fluxos principal, alternativo, exceção | Carina Leal
 
 **Resumo:** 
 Este Caso de Uso irá abranger a funcionalidade de moderação de anúncio denunciado no sistema. <br>
