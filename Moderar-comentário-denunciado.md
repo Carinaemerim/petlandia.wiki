@@ -3,7 +3,7 @@
 Data | Versão | Descrição | Autor
 ---- | ------ | --------- | ------
 21/06| 1.0    | Versão inicial documento | Carina Leal
-28/06| 2.0    | Versão inicial documento | Carina Leal
+28/06| 2.0    | Adicionados fluxo principal, alternativos, exceção | Carina Leal
 
 **Resumo:** 
 Este Caso de Uso irá abranger a funcionalidade de moderação de comentário denunciado no sistema. <br>
