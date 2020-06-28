@@ -6,7 +6,7 @@ Data | Versão | Descrição | Autor
 28/06| 2.0    | Adição título fluxo principal, alternativo e exceção | Carina Leal
 
 **Resumo:** 
-Este Caso de Uso irá abranger a funcionalidade de denunciar conteúdos impróprios na plataforma. <br>
+Este Caso de Uso irá abranger a funcionalidade de denunciar conteúdos impróprios de anúncios na plataforma. <br>
 **Tipo:** 
 Concreto <br>
 **Atores:** <br>
