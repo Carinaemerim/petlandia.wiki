@@ -60,11 +60,11 @@ O caso de uso se encerra.
 ### E2 Criar comentário com quantidade de caracteres inválida
 E2.1 Após execução de P4 o usuário insere um texto com menos de 5 caracteres ou mais de 250 caracteres. <br>
 E2.2 O usuário clica em Enviar. <br>
-E2.3 Uma mensagem de erro é exibida e o comentário não é criado.
-O caso de uso se encerra.
+E2.3 Uma mensagem de erro é exibida e o comentário não é criado. <br>
+O caso de uso se encerra. 
 
 ### E3 Criar comentário mantendo o campo vazio.
 E3.1 Após execução de P4 o usuário deixa o campo vazio. <br>
 E3.2 O usuário clica em Enviar. <br>
-E3.3 Uma mensagem de erro é exibida.
+E3.3 Uma mensagem de erro é exibida. <br>
 O caso de uso se encerra.
