@@ -6,7 +6,7 @@ Data | Versão | Descrição | Autor
 28/06| 2.0    | Adição dos títulos do fluxo principal, alternativos e de exceção | Carina Leal
 
 **Resumo:** 
-Este Caso de Uso irá abranger a funcionalidade de gerenciamento de permissões de usuário no sistema. <br>
+Este Caso de Uso irá abranger a funcionalidade de gerenciamento de permissões de usuário moderador no sistema. <br>
 **Tipo:** 
 Concreto <br>
 **Atores:** <br>
@@ -19,20 +19,9 @@ O caso de uso se encerra.
 
 ## Fluxo Alternativo:
 
-### A1 Conceder permissão Administrador
-A1.1 Após execução de P3, usuário digita/seleciona o nome da cidade que deseja filtrar no select "Filtrar por Cidade".<br>
-A1.2 Usuário clica em Buscar.<br>
-A1.3 <br>
-O caso de uso se encerra.
-
-### A2 Retirar permissão Administrador
-A2.1 Após execução de P3, usuário digita/seleciona o nome da cidade que deseja filtrar no select "Filtrar por Cidade". <br>
-A2.2  <br>
-O caso de uso se encerra.
-
-### A3 Retirar permissão Moderador
-A3.1 Após execução de P3, usuário digita/seleciona o nome da cidade que deseja filtrar no select "Filtrar por Cidade". <br>
-A3.2  <br>
+### A1 Retirar permissão Moderador
+A1.1 Após execução de P3, usuário digita/seleciona o nome da cidade que deseja filtrar no select "Filtrar por Cidade". <br>
+A1.2  <br>
 O caso de uso se encerra.
 
 ## Fluxos de Exceção:
