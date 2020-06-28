@@ -7,7 +7,7 @@ Data | Versão | Descrição | Autor
 24/06| 3.0    | Adicionado fluxos alternativos e de exceção | Carina Leal
 
 **Resumo:** 
-Este Caso de Uso irá abranger a funcionalidade de criação de anúncios de animais para adoção. <br>
+Este Caso de Uso irá abranger a funcionalidade de criação, edição e exclusão de anúncios de animais para adoção. <br>
 **Tipo:** 
 Concreto <br>
 **Atores:** <br>
@@ -23,7 +23,7 @@ O caso de uso se encerra.
 
 ## Fluxo Alternativo:
 
-### Editar Anúncio
+### A1 Editar Anúncio
 A1.1 Após execução de P5, usuário precisa editar um dado no anúncio previamente cadastrado.<br>
 A1.2 Usuário clica em Gerenciar.<br>
 A1.3 No Menu Meus Anúncios, o Usuário clica em Todos.<br>
@@ -32,6 +32,26 @@ A1.5 Usuário clica em editar.<br>
 A1.6 Usuário realiza as alterações nos campos editáveis.<br>
 A1.7 Usuário clica em Atualizar Anúncio.<br>
 A1.8 Uma mensagem de sucesso é exibida e o usuário é direcionado para os Detalhes do anúncio.<br>
+O caso de uso se encerra.<br>
+
+### A2 Excluir Anúncio
+A1.1 Após execução de P5, usuário decide excluir um anúncio previamente cadastrado.<br>
+A1.2 Usuário clica em Gerenciar.<br>
+A1.3 No Menu Meus Anúncios, o Usuário clica em Todos.<br>
+A1.4 Usuário clica sobre o anúncio da lista que deseja editar.<br>
+A1.5 Usuário clica em Excluir.<br>
+A1.6 Usuário clica em Confirmar na modal de confirmação de exclusão. <br>
+A1.7 Uma mensagem de sucesso é exibida e o usuário é direcionado para a lista de anúncios.<br>
+O caso de uso se encerra.<br>
+
+### A3 cancelar Excluir Anúncio
+A1.1 Após execução de P5, usuário decide excluir um anúncio previamente cadastrado.<br>
+A1.2 Usuário clica em Gerenciar.<br>
+A1.3 No Menu Meus Anúncios, o Usuário clica em Todos.<br>
+A1.4 Usuário clica sobre o anúncio da lista que deseja editar.<br>
+A1.5 Usuário clica em Excluir.<br>
+A1.6 Usuário clica em Cancelar na modal de confirmação de exclusão. <br>
+A1.7 A modal de confirmação é fechada e o usuário é direcionado para o detalhe do anúncios.<br>
 O caso de uso se encerra.<br>
 
 ## Fluxos de Exceção:
