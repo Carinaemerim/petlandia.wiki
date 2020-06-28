@@ -19,7 +19,7 @@ O caso de uso se encerra.
 
 ## Fluxo Alternativo:
 
-###A1 Rejeitar denúncia de comentário
+### A1 Rejeitar denúncia de comentário
 A1.1 Após execução de P3, usuário digita/seleciona o nome da cidade que deseja filtrar no select "Filtrar por Cidade".<br>
 A1.2 <br>
 O caso de uso se encerra.
