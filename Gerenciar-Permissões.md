@@ -3,8 +3,8 @@
 Data | Versão | Descrição | Autor
 ---- | ------ | --------- | ------
 21/06| 1.0    | Versão inicial documento | Carina Leal
-28/06| 2.0    | Adição dos títulos do fluxo principal, alternativos e de exceção | Carina Leal
-29/06| 2.1    | Adição dos passos dos fluxos | Carina Leal
+28/06| 2.0    | Adição dos título do fluxo principal | Carina Leal
+29/06| 2.1    | Adição dos passos do fluxo | Carina Leal
 
 **Resumo:** 
 Este Caso de Uso irá abranger a funcionalidade de gerenciamento de permissões de usuário no sistema. <br>
