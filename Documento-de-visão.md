@@ -7,7 +7,8 @@ Data &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb
 05/05   | 2.1    | Inserção de usuário não logado como parte interessada | Carina Leal
 11/05   | 3.0    | Adição de restrições | Carina Leal
 21/06   | 4.0    | Adição de funcionalidades | Carina Leal
-2/06   | 4.    | Pequenas correções nos textos | Carina Leal
+2/06   | 4.1    | Pequenas correções nos textos | Carina Leal
+29/06   | 4.2    | Alteração regra de negócio | Carina Leal
 
 ## 1. Objetivo
 
@@ -145,20 +146,23 @@ _Administrador:_
 * O administrador poderá banir usuários.<br>
 * O administrador poderá conceder ou retirar permissão de administrador ou moderador de outros usuários existentes na plataforma.<br>
 * O administrador não poderá retirar sua própria permissão.<br>
+* O administrador não poderá banir seu próprio usuário.<br>
 
 _Moderador:_
 * O moderador poderá aprovar ou bloquear anúncios e comentários.<br>
 * O moderador não poderá moderar seus próprios anúncios e comentários.<br>
 
 _Usuário logado:_
-* O usuário logado só poderá realizar cadastro usando um cpf que ainda não existe no sistema. <br>
-* O sistema logado só poderá realizar cadastro usando um nome de usuário que ainda não existe no sistema.<br>
 * O usuário logado poderá fazer upload de no mínimo uma e no máximo três fotos por anúncio.<br>
 * O usuário logado só poderá realizar alterações nos anúncios que ele próprio criou. <br>
 * O usuário logado só poderá alterar um anúncio que ele criou se o mesmo estiver ativo. <br>
 
 _Visitante:_
-* Este usuário poderá apenas realizar consultas e filtros no sistema.<br>
+* O Visitante só poderá realizar cadastro usando um cpf que ainda não existe no sistema. <br>
+* O Visitante só poderá realizar cadastro usando um nome de usuário que ainda não existe no sistema.<br>
+* Este usuário poderá realizar consultas e filtros no sistema.<br>
+* Este usuário poderá criar seu cadastro no sistema.<br>
+* Não será possível utilizar um nome de usuário/cpf que foi banido previamente pelo administrador. <br>
 
 **Tecnológicas:** O sistema dependerá de conexão com a internet para poder ser utilizado. Em um primeiro momento não será otimizado para uso mobile.
 
