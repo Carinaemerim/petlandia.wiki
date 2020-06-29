@@ -13,22 +13,22 @@ Concreto <br>
    - _Primário_: Moderador, Administrador<br> 
 
 ## Fluxo Principal de Eventos: Aceitar denúncia de anúncio
-P1. Usuário realiza login na plataforma. <br>
-P2. <br>
+P1. Usuário com permissão realiza login na plataforma. <br>
+P2. Usuário clica em Gerenciar. <br>
+P3. Usuário clica em Anúncios. <br>
+P4. Na lista de anúncios reportados, o usuário clica em Aceitar. <br>
+P5. na modal de Aceitar denúncia, o usuário clica em Confirma. <br>
+P6. O anúncio é retirado da lista de denúncias e não é mais apresentado para outros usuários da plataforma. <br>
 O caso de uso se encerra.
 
 ## Fluxo Alternativo:
 
-###A1 Rejeitar denúncia de anúncio
+### A1 Rejeitar denúncia de anúncio
 A1.1 Após execução de P3, usuário digita/seleciona o nome da cidade que deseja filtrar no select "Filtrar por Cidade".<br>
 A1.2 <br>
 O caso de uso se encerra.
 
-## Fluxos de Exceção:
-
-### E1 
-
-E1.1 Após execução de P3, usuário deseja filtrar anúncios por cidade. <br>
-E1.2 <br>
+### A2 Cancelar processo de denúncia de anúncio
+A2.1 Após execução de P3, usuário digita/seleciona o nome da cidade que deseja filtrar no select "Filtrar por Cidade".<br>
+A2.2 <br>
 O caso de uso se encerra.
-
