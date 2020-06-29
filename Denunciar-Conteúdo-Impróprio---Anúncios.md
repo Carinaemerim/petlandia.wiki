@@ -20,6 +20,7 @@ P3. O usuário clica sobre o anúncio. <br>
 P4. O usuário visualiza algum conteúdo impróprio e clica em Reportar para enviar o anúncio para moderação. <br>
 P5. Na modal de Reportar Anúncio, o usuário insere texto com os motivos de estar reportando o anúncio.<br>
 P6. O usuário clica em Confirmar. <br>
+P7. O anúncio não é mais exibido. <br>
 O caso de uso se encerra.
 
 ## Fluxo Alternativo:
