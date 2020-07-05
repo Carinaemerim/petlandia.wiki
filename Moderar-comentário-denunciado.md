@@ -25,7 +25,12 @@ O caso de uso se encerra.
 ## Fluxo Alternativo:
 
 ### A1 Rejeitar denúncia de comentário
-A1.1 Após execução de P3, o usuário clica em Rejeitar em um comentário.<br>
+A1.1 Após execução de P3, na lista de comentários denunciados o usuário clica em Rejeitar em um comentário.<br>
 A1.2 Na modal de confirmação, o usuário clica em Confirmar.<br>
 A1.3 O comentário volta a ser apresentado na plataforma e é retirado da lista de comentários denunciados.<br>
+O caso de uso se encerra.
+
+### A2 Cancelar processo de denúncia de comentário
+A2.1 Após execução de P5, na modal de Aceitar comentário, o usuário clica em Cancelar.<br>
+A2.2 A modal é fechada e o comentário permanece na lista de comentários denunciados. <br>
 O caso de uso se encerra.
