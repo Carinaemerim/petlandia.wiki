@@ -25,32 +25,25 @@
 * RNG016 O usuário administrador não poderá alterar sua própria permissão.
 
 ## cdU005 - Visualizar Anúncios
-
+* RNG017 Qualquer usuário logado ou não poderá visualizar e filtrar anúncios.
+* RNG018 Apenas usuário cadastrado e logado em sua conta poderá visualizar anúncios sugeridos.
 
 ## cdU006 - Denunciar Conteúdo Impróprio - Anúncios
+* RNG019 Apenas usuário cadastrado e logado em sua conta poderá denunciar anúncios.
+* RNG021 Após a denúncia, o anúncio não será mais apresentado na plataforma.
 
 ## cdU007 - Denunciar Conteúdo Impróprio - Comentários
+* RNG022 Apenas usuário cadastrado e logado em sua conta poderá denunciar comentários.
+* RNG023 Após a denúncia, o comentário não será mais apresentado na plataforma.
 
 ## cdU008 - Moderar Anúncio Denunciado
+* RNG024 Usuário moderador ou administrador poderá moderar anúncio.
+* RNG025 Um anúncio denunciado, após ser revisado, poderá retornar para a plataforma ou ser inativado.
 
 ## cdU009 - Moderar Comentário Denunciado
+* RNG026 Usuário moderador ou administrador poderá moderar comentários.
+* RNG027 Um comentário denunciado, após ser revisado, poderá retornar para a plataforma ou ser inativado.
 
 ## cdU0010 - Banir usuário
-
-Administrador:
-
-O administrador poderá banir usuários.
-O administrador poderá conceder ou retirar permissão de administrador ou moderador de outros usuários existentes na plataforma.
-O administrador não poderá retirar sua própria permissão.
-
-Moderador:
-
-O moderador poderá aprovar ou bloquear anúncios e comentários.
-O moderador não poderá moderar seus próprios anúncios e comentários.
-Usuário logado:
-
-O usuário logado só poderá realizar cadastro usando um cpf que ainda não existe no sistema.
-O sistema logado só poderá realizar cadastro usando um nome de usuário que ainda não existe no sistema.
-O usuário logado poderá fazer upload de no mínimo uma e no máximo três fotos por anúncio.
-O usuário logado só poderá realizar alterações nos anúncios que ele próprio criou.
-O usuário logado só poderá alterar um anúncio que ele criou se o mesmo estiver ativo.
+* RNG028 Apenas o usuário administrador poderá banir usuários da plataforma.
+* RNG029 Após banir um usuário da plataforma, aquele cpf/username não poderá ser utilizado em um novo cadastro.
