@@ -12,14 +12,30 @@
 
 ## cdU002 - Gerenciar Anúncios
 * RNG009 Os campos marcados com * são requeridos na criação do anúncio.
+* RNG010 O usuário não poderá editar seu anúncio se o anúncio não estiver com status ativo.
+* RNG011 Usuário Visitante não poderá criar anúncios.
 
 ## cdU003 - Gerenciar Comentários
-* O Comentário precisa ter entre 5 e 250 caracteres.
+* RNG012 O Comentário precisa ter entre 5 e 250 caracteres.
+* RNG013 O usuário não poderá excluir seu comentário se o comentário não estiver com status ativo.
+* RNG014 Usuário visitante não poderá criar comentários.
 
-## cdU004 - Gerenciar Permissões de Usuário
+## cdU004 - Gerenciar Permissões
+* RNG015 Apenas o usuário administrador poderá conceder e retirar permissões de usuários.
+* RNG016 O usuário administrador não poderá alterar sua própria permissão.
+
 ## cdU005 - Visualizar Anúncios
-## cdU006 - Denunciar Conteúdo Impróprio
-## cdU007 - Moderar Conteúdo Denunciado
+
+
+## cdU006 - Denunciar Conteúdo Impróprio - Anúncios
+
+## cdU007 - Denunciar Conteúdo Impróprio - Comentários
+
+## cdU008 - Moderar Anúncio Denunciado
+
+## cdU009 - Moderar Comentário Denunciado
+
+## cdU0010 - Banir usuário
 
 Administrador:
 
@@ -38,7 +54,3 @@ O sistema logado só poderá realizar cadastro usando um nome de usuário que ai
 O usuário logado poderá fazer upload de no mínimo uma e no máximo três fotos por anúncio.
 O usuário logado só poderá realizar alterações nos anúncios que ele próprio criou.
 O usuário logado só poderá alterar um anúncio que ele criou se o mesmo estiver ativo.
-
-Visitante:
-
-Este usuário poderá apenas realizar consultas e filtros no sistema.
