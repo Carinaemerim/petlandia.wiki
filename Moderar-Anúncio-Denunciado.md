@@ -25,10 +25,10 @@ O caso de uso se encerra.
 ## Fluxo Alternativo:
 
 ### A1 Rejeitar denúncia de anúncio
-A1.1 Após execução de P3, na lista de anúncios reportados o usuário clica em Rejeitar em um anúncio.
-A1.2 Na modal de confirmação, o usuário clica em Confirmar.
-A1.3 O anúncio volta a ser apresentado na plataforma e é retirado da lista de anúncios denunciados.
-O caso de uso se encerra.
+A1.1 Após execução de P3, na lista de anúncios reportados o usuário clica em Rejeitar em um anúncio.<br>
+A1.2 Na modal de confirmação, o usuário clica em Confirmar.<br>
+A1.3 O anúncio volta a ser apresentado na plataforma e é retirado da lista de anúncios denunciados.<br>
+O caso de uso se encerra.<br>
 
 ### A2 Cancelar processo de denúncia de anúncio
 A2.1 Após execução de P5, na modal de Aceitar denúncia, o usuário clica em Cancelar.<br>
