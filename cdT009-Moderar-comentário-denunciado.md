@@ -7,7 +7,7 @@ Data | Versão | Descrição | Autor
 
 ## Descrição da funcionalidade
 
-Esta funcionalidade irá abranger a funcionalidade de moderação de comentários que foram denunciados por usuários da plataforma. O usuário moderador ou administrador poderá verificar o conteúdo denunciado e definir se o comentário poderá retornar para a plataforma ou será definitivamente removido.
+Esta funcionalidade irá abranger a moderação de comentários que foram denunciados por usuários da plataforma. O usuário moderador ou administrador poderá verificar o conteúdo denunciado e definir se o comentário poderá retornar para a plataforma ou será definitivamente removido.
 
 ## Caso de Uso
 - [cdU009 - Moderar comentário denunciado](https://github.com/Carinaemerim/petlandia/wiki/Moderar-coment%C3%A1rio-denunciado)
