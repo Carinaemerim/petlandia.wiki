@@ -38,15 +38,24 @@ Esta funcionalidade irá abranger a funcionalidade de moderação de comentário
 ### Caso 3 - Rejeitar denúncia de comentário
 
 ```gherkin
-    Dado 
-    Quando 
-    Então 
+    Dado que existem comentários denunciados na plataforma
+    E eu clico em Gerenciar
+    E clico em Comentários
+    Quando eu Clicar em Rejeitar em um comentário denunciado
+    E clicar em Confirmar na modal de confirmação
+    Então a modal será fechada 
+    E o comentário será removido da lista de comentários denunciados da plataforma
+    E o comentário será apresentado novamente no anúncio onde foi inserido.
 ```   
 
-### Caso 4 - Cancelar processo de denúncia de comentário
+### Caso 4 - Cancelar processo de moderação de denúncia de comentário
 
 ```gherkin
-    Dado 
-    Quando 
-    Então 
+    Dado que existem comentários denunciados na plataforma
+    E eu clico em Gerenciar
+    E clico em Comentários
+    Quando eu Clicar em Aceitar em um comentário denunciado
+    E clicar em Cancelar na modal de confirmação
+    Então a modal será fechada 
+    E serei direcionado a lista de comentários denunciados.
 ```  
