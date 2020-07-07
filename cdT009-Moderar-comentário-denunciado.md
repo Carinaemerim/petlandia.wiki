@@ -13,43 +13,40 @@ Esta funcionalidade irá abranger a funcionalidade de moderação de comentário
 - [cdU009 - Moderar comentário denunciado](https://github.com/Carinaemerim/petlandia/wiki/Moderar-coment%C3%A1rio-denunciado)
 
 
-### Caso 1 - Banir Usuário
+### Caso 1 - Aceitar denúncia de comentário
 
 ```gherkin
-    Dado que existem usuários cadastrados na plataforma
+    Dado que existem comentários denunciados na plataforma
     E eu clico em Gerenciar
-    E clico em Usuários
-    Quando eu Clicar em Visualizar um usuário
-    E clicar em Bloquear usuário
-    E na modal de confirmação clicar em confirmar
+    E clico em Comentários
+    Quando eu Clicar em Aceitar em um comentário denunciado
+    E clicar em Confirmar na modal de confirmação
     Então a modal será fechada 
-    E o usuário será removido da lista de usuários da plataforma.
+    E o comentário será removido da lista de comentários denunciados da plataforma.
 ```   
 
-### Caso 2 - Cancelar processo Banir Usuário
+### Caso 2 - Verificar link do anúncio do comentário denunciado
 
 ```gherkin
-    Dado que existem usuários cadastrados na plataforma
+    Dado que existem comentários denunciados na plataforma
     E eu clico em Gerenciar
-    E clico em Usuários
-    Quando eu Clicar em Visualizar um usuário
-    E clicar em Bloquear usuário
-    E na modal de confirmação clicar em cancelar
-    Então a modal será fechada 
-    E serei retornado ao cadastro do usuário.
+    E clico em Comentários
+    Quando eu Clicar em Link do anúncio
+    Então sou direcionado para o anúncio onde foi inserido o comentário. 
 ```   
 
-### Caso 3 - Administrador banir seu próprio usuário
+### Caso 3 - Rejeitar denúncia de comentário
 
 ```gherkin
-    Dado que estou cadastrado na plataforma
-    E possuo permissão de administrador
-    E eu clico em Gerenciar
-    E clico em Usuários
-    Quando eu Clicar em Visualizar sobre meu próprio usuário
-    E clicar em Bloquear usuário
-    E na modal de confirmação clicar em confirmar
-    Então uma mensagem de erro será exibida
-    E a modal será fechada 
-    E serei retornado ao cadastro do usuário.
+    Dado 
+    Quando 
+    Então 
+```   
+
+### Caso 4 - Cancelar processo de denúncia de comentário
+
+```gherkin
+    Dado 
+    Quando 
+    Então 
 ```  
