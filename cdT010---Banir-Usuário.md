@@ -53,3 +53,27 @@ Esta funcionalidade irá abranger a remoção de um cadastro de usuário da plat
     E a modal será fechada 
     E serei retornado ao cadastro do usuário.
 ```  
+
+### Caso 4 - Criar usuário utilizando cpf banido anteriormente
+
+```gherkin
+    Dado que meu cadastro foi banido anteriormente da plataforma
+    E eu desejo criar meu cadastro novamente
+    Quando eu Clicar em Criar cadastro
+    E preencher todas as informações requeridas
+    E no campo cpf, inserir meu cpf
+    Então uma mensagem de erro será exibida
+    E o cadastro não será criado. 
+```
+
+### Caso 5 - Criar usuário utilizando nome de usuário banido anteriormente
+
+```gherkin
+    Dado que meu cadastro foi banido anteriormente da plataforma
+    E eu desejo criar meu cadastro novamente
+    Quando eu Clicar em Criar cadastro
+    E preencher todas as informações requeridas
+    E no campo nome de usuário, inserir meu nome de usuário igual ao nome de usuário banido anteriormente
+    Então uma mensagem de erro será exibida
+    E o cadastro não será criado. 
+```
