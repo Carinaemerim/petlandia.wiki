@@ -40,15 +40,13 @@ O sistema a ser testado inclui uma ferramenta para **cadastro e visualização d
 
 - Eu como Usuário logado/moderador/administrador gostaria de denunciar conteúdos impróprios ou inválidos para evitar informações que possam comprometer os possíveis processos de adoção realizados através da plataforma.
 
-- Eu como Usuário logado/moderador/administrador gostaria de gerenciar meus comentários para que possa inserir novos comentários e excluir comentários enviados indevidamente.
-
 - Eu como Usuário moderador/administrador gostaria de moderar as denuncias de comentários para que seja possível excluir o conteúdo caso seja impróprio ou retorná-lo para a plataforma.
 
 - Eu como Usuário moderador/administrador gostaria de moderar as denuncias de anúncios para que seja possível excluir o conteúdo caso seja impróprio ou retorná-lo para a plataforma.
 
 - Eu como Usuário administrador gostaria de moderar os usuários para que seja possível banir um usuário da plataforma.
 
-- Eu como Usuário administrador gostaria de moderar os usuários para que seja possível tornar um usuário logado, um usuário moderador e vice-versa.
+- Eu como Usuário administrador gostaria de moderar os usuários para que seja possível conceder e retirar permissões dos mesmos.
 
 ## 4. Funcionalidades que não serão testadas
 
