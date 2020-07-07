@@ -9,4 +9,4 @@
 * [cdT007 - Denunciar conteúdo impróprio - Comentários](https://github.com/Carinaemerim/petlandia/wiki/cdT007-Denunciar-conte%C3%BAdo-impr%C3%B3prio-Coment%C3%A1rios)
 * [cdT008 - Moderar Anúncio denunciado](https://github.com/Carinaemerim/petlandia/wiki/cdT008-Moderar-an%C3%BAncio-denunciado)
 * [cdT009 - Moderar Comentário denunciado](https://github.com/Carinaemerim/petlandia/wiki/cdT009-Moderar-coment%C3%A1rio-denunciado)
-* [cdT010 - Banir usuário](https://github.com/Carinaemerim/petlandia/wiki/cdT006-Denunciar-conte%C3%BAdo-impr%C3%B3prio)
+* [cdT010 - Banir usuário](https://github.com/Carinaemerim/petlandia/wiki/cdT010---Banir-Usuário)
