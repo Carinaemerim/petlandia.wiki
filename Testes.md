@@ -1,4 +1,4 @@
-## Casos e Cenários de teste
+## Cenários de teste
 
 * [cdT001 - Gerenciar Usuários](https://github.com/Carinaemerim/petlandia/wiki/cdT001-Gerenciar-Usu%C3%A1rios)
 * [cdT002 - Gerenciar Anúncios](https://github.com/Carinaemerim/petlandia/wiki/cdT002---Gerenciar-An%C3%BAncios)
