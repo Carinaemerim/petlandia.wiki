@@ -4,6 +4,7 @@ Data | Versão | Descrição | Autor
 ---- | ------ | --------- | ------
 14/06/2020| 1.0    | Versão inicial documento | Carina Leal
 07/07/2020| 2.0    | Criação de casos de teste| Carina Leal
+08/07/2020| 2.1    | Alteração no título  de casos de teste| Carina Leal
 
 ## Descrição da funcionalidade
 
@@ -13,7 +14,7 @@ Esta funcionalidade irá abranger a moderação de anúncios que foram denunciad
 - [cdU008 - Moderar anúncio denunciado](https://github.com/Carinaemerim/petlandia/wiki/Moderar-An%C3%BAncio-Denunciado)
 
 
-### Caso 1 - Aceitar denúncia de anúncio
+### Caso 1 - Verificar se é possível  aceitar denúncia de anúncio. 
 
 ```gherkin
     Dado que existem anúncios denunciados na plataforma
@@ -25,7 +26,7 @@ Esta funcionalidade irá abranger a moderação de anúncios que foram denunciad
     E o anúncio será removido da lista de anúncios denunciados da plataforma.
 ```   
 
-### Caso 2 - Verificar link do anúncio do anúncio denunciado
+### Caso 2 - Verificar se ao clicar em link do anúncio em um anúncio da lista de anúncios denunciados, o usuário é direcionado para o anúncio corretamente.
 
 ```gherkin
     Dado que existem anúncios denunciados na plataforma
@@ -35,7 +36,7 @@ Esta funcionalidade irá abranger a moderação de anúncios que foram denunciad
     Então sou direcionado para o Anúncio que foi denunciado. 
 ```   
 
-### Caso 3 - Rejeitar denúncia de anúncio
+### Caso 3 - Verificar se é possível Rejeitar denúncia de anúncio.
 
 ```gherkin
     Dado que existem anúncios denunciados na plataforma
@@ -48,7 +49,7 @@ Esta funcionalidade irá abranger a moderação de anúncios que foram denunciad
     E o anúncio será apresentado novamente na plataforma.
 ```   
 
-### Caso 4 - Cancelar processo de moderação de denúncia de anúncio
+### Caso 4 - Verificar se é possível cancelar processo de moderação de denúncia de anúncio. 
 
 ```gherkin
     Dado que existem anúncio denunciados na plataforma
