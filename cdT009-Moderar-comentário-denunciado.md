@@ -4,6 +4,7 @@ Data | Versão | Descrição | Autor
 ---- | ------ | --------- | ------
 14/06/2020| 1.0    | Versão inicial documento | Carina Leal
 07/07/2020| 2.0    | Criação de casos de teste| Carina Leal
+08/07/2020| 2.1    | Alteração no título de casos de teste| Carina Leal
 
 ## Descrição da funcionalidade
 
@@ -13,7 +14,7 @@ Esta funcionalidade irá abranger a moderação de comentários que foram denunc
 - [cdU009 - Moderar comentário denunciado](https://github.com/Carinaemerim/petlandia/wiki/Moderar-coment%C3%A1rio-denunciado)
 
 
-### Caso 1 - Aceitar denúncia de comentário
+### Caso 1 - Verificar se é possível aceitar denúncia de comentário.
 
 ```gherkin
     Dado que existem comentários denunciados na plataforma
@@ -25,7 +26,7 @@ Esta funcionalidade irá abranger a moderação de comentários que foram denunc
     E o comentário será removido da lista de comentários denunciados da plataforma.
 ```   
 
-### Caso 2 - Verificar link do anúncio do comentário denunciado
+### Caso 2 - Verificar Se ao clicar em link do anúncio em um comentário da lista de comentários denunciados, redireciona o usuário para anúncio corretamente. 
 
 ```gherkin
     Dado que existem comentários denunciados na plataforma
@@ -35,7 +36,7 @@ Esta funcionalidade irá abranger a moderação de comentários que foram denunc
     Então sou direcionado para o anúncio onde foi inserido o comentário. 
 ```   
 
-### Caso 3 - Rejeitar denúncia de comentário
+### Caso 3 - Verificar se é possível rejeitar uma denúncia de comentário.
 
 ```gherkin
     Dado que existem comentários denunciados na plataforma
@@ -48,7 +49,7 @@ Esta funcionalidade irá abranger a moderação de comentários que foram denunc
     E o comentário será apresentado novamente no anúncio onde foi inserido.
 ```   
 
-### Caso 4 - Cancelar processo de moderação de denúncia de comentário
+### Caso 4 - Verificar se é possível  Cancelar processo de moderação de denúncia de comentário.
 
 ```gherkin
     Dado que existem comentários denunciados na plataforma
