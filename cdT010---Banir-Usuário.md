@@ -4,6 +4,7 @@ Data | Versão | Descrição | Autor
 ---- | ------ | --------- | ------
 14/06/2020| 1.0    | Versão inicial documento | Carina Leal
 07/07/2020| 2.0    | Criação de casos de teste| Carina Leal
+08/07/2020| 2.1    | Correção nos títulos dos casos de teste| Carina Leal
 
 ## Descrição da funcionalidade
 
@@ -13,7 +14,7 @@ Esta funcionalidade irá abranger a remoção de um cadastro de usuário da plat
 - [cdU010 - Banir Usuário](https://github.com/Carinaemerim/petlandia/wiki/Banir-usu%C3%A1rio)
 
 
-### Caso 1 - Banir Usuário
+### Caso 1 - Verificar se é possível banir um usuário. 
 
 ```gherkin
     Dado que existem usuários cadastrados na plataforma
@@ -26,7 +27,7 @@ Esta funcionalidade irá abranger a remoção de um cadastro de usuário da plat
     E o usuário será removido da lista de usuários da plataforma.
 ```   
 
-### Caso 2 - Cancelar processo Banir Usuário
+### Caso 2 - Verificar se é possível cancelar o processo de banir usuário.
 
 ```gherkin
     Dado que existem usuários cadastrados na plataforma
@@ -39,7 +40,7 @@ Esta funcionalidade irá abranger a remoção de um cadastro de usuário da plat
     E serei retornado ao cadastro do usuário.
 ```   
 
-### Caso 3 - Administrador banir seu próprio usuário
+### Caso 3 - Verificar que não deve ser possível um Administrador banir seu próprio usuário.
 
 ```gherkin
     Dado que estou cadastrado na plataforma
@@ -54,7 +55,7 @@ Esta funcionalidade irá abranger a remoção de um cadastro de usuário da plat
     E serei retornado ao cadastro do usuário.
 ```  
 
-### Caso 4 - Criar usuário utilizando cpf banido anteriormente
+### Caso 4 - Verificar se é possível criar usuário utilizando um cpf  banido anteriormente.
 
 ```gherkin
     Dado que meu cadastro foi banido anteriormente da plataforma
@@ -66,7 +67,7 @@ Esta funcionalidade irá abranger a remoção de um cadastro de usuário da plat
     E o cadastro não será criado. 
 ```
 
-### Caso 5 - Criar usuário utilizando nome de usuário banido anteriormente
+### Caso 5 - Verificar se é possível criar usuário utilizando nome de usuário banido anteriormente.
 
 ```gherkin
     Dado que meu cadastro foi banido anteriormente da plataforma
