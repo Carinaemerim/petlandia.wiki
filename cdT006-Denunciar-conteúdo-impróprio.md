@@ -69,7 +69,7 @@ Esta funcionalidade irá abranger a denúncia de anúncios por usuários da plat
     E clico sobre o anúncio que eu criei na lista
     Então a opção Reportar anúncio não é apresentada.
 ```  
-### Caso 6 - Verificar se uma mensagem de ero é apresentada quando o usuário insere menos de dez caracteres no campo Motivo na modal de reportar anúncio.
+### Caso 6 - Verificar se uma mensagem de erro é apresentada quando o usuário insere menos de dez caracteres no campo Motivo na modal de reportar anúncio.
 
 ```gherkin
     Dado que existe um anúncio cadastrado na plataforma
