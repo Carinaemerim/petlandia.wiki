@@ -74,3 +74,29 @@ Esta funcionalidade irá abranger a denúncia de comentários por usuários da p
     Quando eu acesso o comentário feito por mim
     Então a opção Denunciar comentário não é apresentada.
 ```  
+
+### Caso 6 - Verificar se uma mensagem de erro é apresentada quando o usuário insere menos de dez caracteres no campo Motivo na modal de reportar anúncio.
+
+```gherkin
+    Dado que existe um comentário em um anúncio cadastrado na plataforma
+    E eu clico em Ver anúncios
+    E clico sobre um anúncio da lista que possui um comentário
+    Quando eu Clicar em Denunciar comentário
+    E inserir um motivo na modal de Reportar comentário com menos de dez caracteres
+    E clicar em Confirmar
+    Então uma mensagem de erro é exibida
+    E a modal não é fechada.
+```  
+
+### Caso 7 - Verificar se é possível reportar comentário inserindo campo motivo na modal de reportar comentário que contenha dez caracteres.
+
+```gherkin
+    Dado que existe um comentário em um anúncio cadastrado na plataforma
+    E eu clico em Ver anúncios
+    E clico sobre um anúncio da lista que possui um comentário
+    Quando eu Clicar em Denunciar comentário
+    E inserir um motivo na modal de Reportar comentário com menos de dez caracteres
+    E clicar em Confirmar
+    Então a modal é fechada
+    E o comentário não será mais exibido na plataforma
+    E o comentário será adicionado a lista de comentários denunciados.
