@@ -18,6 +18,7 @@ Esta funcionalidade irá abranger a moderação de comentários que foram denunc
 
 ```gherkin
     Dado que existem comentários denunciados na plataforma
+    E possuo permissão de moderador
     E eu clico em Gerenciar
     E clico em Comentários
     Quando eu Clicar em Aceitar em um comentário denunciado
@@ -30,6 +31,7 @@ Esta funcionalidade irá abranger a moderação de comentários que foram denunc
 
 ```gherkin
     Dado que existem comentários denunciados na plataforma
+    E possuo permissão de moderador
     E eu clico em Gerenciar
     E clico em Comentários
     Quando eu Clicar em Link do anúncio
@@ -40,6 +42,7 @@ Esta funcionalidade irá abranger a moderação de comentários que foram denunc
 
 ```gherkin
     Dado que existem comentários denunciados na plataforma
+    E possuo permissão de moderador
     E eu clico em Gerenciar
     E clico em Comentários
     Quando eu Clicar em Rejeitar em um comentário denunciado
@@ -53,6 +56,7 @@ Esta funcionalidade irá abranger a moderação de comentários que foram denunc
 
 ```gherkin
     Dado que existem comentários denunciados na plataforma
+    E possuo permissão de moderador
     E eu clico em Gerenciar
     E clico em Comentários
     Quando eu Clicar em Aceitar em um comentário denunciado
