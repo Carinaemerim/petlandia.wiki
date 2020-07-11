@@ -149,8 +149,7 @@ _Administrador:_
 * O administrador não poderá banir seu próprio usuário.<br>
 
 _Moderador:_
-* O moderador poderá aprovar ou bloquear anúncios e comentários.<br>
-* O moderador não poderá moderar seus próprios anúncios e comentários.<br>
+* O moderador poderá aprovar ou rejeitar denúncias de anúncios e comentários.<br>
 
 _Usuário logado:_
 * O usuário logado poderá fazer upload de no mínimo uma e no máximo três fotos por anúncio.<br>
