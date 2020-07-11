@@ -35,6 +35,7 @@
 ## cdU007 - Denunciar Conteúdo Impróprio - Comentários
 * RNG022 Apenas usuário cadastrado e logado em sua conta poderá denunciar comentários.
 * RNG023 Após a denúncia, o comentário não será mais apresentado na plataforma.
+* RNG030 Um usuário não consegue denunciar seu próprio comentário.
 
 ## cdU008 - Moderar Anúncio Denunciado
 * RNG024 Usuário moderador ou administrador poderá moderar anúncio.
