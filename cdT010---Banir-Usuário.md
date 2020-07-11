@@ -18,6 +18,7 @@ Esta funcionalidade irá abranger a remoção de um cadastro de usuário da plat
 
 ```gherkin
     Dado que existem usuários cadastrados na plataforma
+    E possuo permissão de administrador
     E eu clico em Gerenciar
     E clico em Usuários
     Quando eu Clicar em Visualizar um usuário
@@ -31,6 +32,7 @@ Esta funcionalidade irá abranger a remoção de um cadastro de usuário da plat
 
 ```gherkin
     Dado que existem usuários cadastrados na plataforma
+    E possuo permissão de administrador
     E eu clico em Gerenciar
     E clico em Usuários
     Quando eu Clicar em Visualizar um usuário
