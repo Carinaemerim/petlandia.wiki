@@ -99,3 +99,91 @@ Esta funcionalidade irá abranger a visualização de anúncios de animais dispo
     Quando eu clico em Buscar
     E existem resultados para o conjunto de filtros
     Então uma lista de anúncios é exibida de acordo com os novos filtros selecionados.
+
+### Caso 10 - Verificar se a lista de anúncios sugeridos não é exibida para usuários que não estão logados.
+
+```gherkin
+    Dado que existem anúncios cadastrados na plataforma
+    E eu não estou logado
+    Quando eu acesso a Página inicial da plataforma
+    Então uma mensagem solicitando que eu me registre ou me autentique na plataforma é apresentada na seção de anúncios sugeridos
+    E os anúncios sugeridos não são apresentados.
+``` 
+
+### Caso 11 - Verificar se quando o usuário não está logado e clica em Ver mais na seção de anúncios sugeridos, ele é redirecionado para login.
+
+```gherkin
+    Dado que existem anúncios cadastrados na plataforma
+    E eu não estou logado
+    Quando eu acesso a Página inicial da plataforma
+    E uma mensagem solicitando que eu me registre ou me autentique na plataforma é apresentada na sessão de anúncios sugeridos
+    E eu clico no botão Ver mais
+    Então sou redirecionado para tela de login.
+``` 
+
+### Caso 12 - Verificar se quando o usuário não está logado e clica no link Faça Login na seção de anúncios sugeridos, ele é redirecionado para login.
+
+```gherkin
+    Dado que existem anúncios cadastrados na plataforma
+    E eu não estou logado
+    Quando eu acesso a Página inicial da plataforma
+    E uma mensagem solicitando que eu me registre ou me autentique na plataforma é apresentada na sessão de anúncios sugeridos
+    E eu clico no link para realizar login
+    Então sou redirecionado para tela de login.
+``` 
+
+### Caso 13 - Verificar se quando o usuário não está logado e clica no link Registre-se na seção de anúncios sugeridos, ele é redirecionado para a paǵina Criar cadastro.
+
+```gherkin
+    Dado que existem anúncios cadastrados na plataforma
+    E eu não estou logado
+    Quando eu acesso a Página inicial da plataforma
+    E uma mensagem solicitando que eu me registre ou me autentique na plataforma é apresentada na sessão de anúncios sugeridos
+    E eu clico no link para me registrar
+    Então sou redirecionado para tela de Criar cadastro.
+``` 
+
+### Caso 14 - Verificar se é possível visualizar os detalhes de um anúncio ao clicar sobre um anúncio na página Ver anúncios.
+
+```gherkin
+    Dado que existe ao menos um anúncio cadastrado na plataforma
+    E eu clico em Ver anúncios
+    E a lista de todos os anúncios é exibida
+    Quando eu clicar sobre um anúncio da lista
+    Então a página de detalhes do anúncio deve ser exibida
+    E os dados apresentados devem ser coerentes com o anúncio clicado.
+```  
+
+### Caso 15 - Verificar se é possível visualizar os detalhes de um anúncio ao clicar sobre um anúncio na lista de cinco anúncios na página inicial.
+
+```gherkin
+    Dado que existem ao menos cinco anúncios cadastrados na plataforma
+    E eu acesso a página inicial
+    E a lista de cinco anúncios é exibida
+    Quando eu clicar sobre um anúncio da lista de cinco anúncios
+    Então a página de detalhes do anúncio deve ser exibida
+    E os dados apresentados devem ser coerentes com o anúncio clicado.
+```  
+
+### Caso 16 - Verificar se é possível visualizar os detalhes de um anúncio ao clicar sobre um anúncio no carrossel de anúncios sugeridos na página inicial.
+
+```gherkin
+    Dado que existem anúncios cadastrados na plataforma
+    E eu estou logado
+    E eu acesso a página inicial
+    E o carrossel de anúncios sugeridos é exibido
+    Quando eu clicar sobre um anúncio da lista de sugeridos
+    Então a página de detalhes do anúncio deve ser exibida
+    E os dados apresentados devem ser coerentes com o anúncio clicado.
+```  
+
+### Caso 16 - Verificar se é possível navegar entre os anúncio do carrossel de anúncios sugeridos na página inicial.
+
+```gherkin
+    Dado que existem anúncios cadastrados na plataforma
+    E eu estou logado
+    E eu acesso a página inicial
+    E o carrossel de anúncios sugeridos é exibido
+    Quando eu clicar sobre a seta de próximo
+    Então o carrossel deve apresentar o próximo anúncio.
+``` 
