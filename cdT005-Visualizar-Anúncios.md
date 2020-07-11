@@ -177,7 +177,7 @@ Esta funcionalidade irá abranger a visualização de anúncios de animais dispo
     E os dados apresentados devem ser coerentes com o anúncio clicado.
 ```  
 
-### Caso 16 - Verificar se é possível navegar entre os anúncio do carrossel de anúncios sugeridos na página inicial.
+### Caso 17 - Verificar se é possível navegar entre os anúncio do carrossel de anúncios sugeridos na página inicial.
 
 ```gherkin
     Dado que existem anúncios cadastrados na plataforma
