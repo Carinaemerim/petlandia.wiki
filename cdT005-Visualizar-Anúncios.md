@@ -99,6 +99,7 @@ Esta funcionalidade irá abranger a visualização de anúncios de animais dispo
     Quando eu clico em Buscar
     E existem resultados para o conjunto de filtros
     Então uma lista de anúncios é exibida de acordo com os novos filtros selecionados.
+```
 
 ### Caso 10 - Verificar se a lista de anúncios sugeridos não é exibida para usuários que não estão logados.
 
