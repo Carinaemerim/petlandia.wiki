@@ -89,6 +89,7 @@ Esta funcionalidade irá abranger a visualização de anúncios de animais dispo
     Quando eu clico em Buscar
     E existem resultados para o conjunto de filtros
     Então uma lista de anúncios é exibida de acordo com os filtros selecionados.
+```
 
 ### Caso 9 - Verificar se é possível alterar filtros após realizar uma busca.
 
