@@ -41,3 +41,48 @@ Esta funcionalidade irá abranger a visualização de anúncios de animais dispo
     Então a modal será fechada
     E no cadastro do usuário sua permissão sera "Administrador".
 ``` 
+
+### Caso 3 - Verificar se é possível adicionar permissão de administrador a um moderador.
+
+```gherkin
+    Dado que existem usuários cadastrados na plataforma
+    E eu sou um usuário administrador
+    E eu clico em Gerenciar
+    E clico em Usuários
+    E clico em visualizar sobre um dos usuário da lista com permissão "Moderador"
+    Quando eu clicar em Editar Permissão
+    E selecionar a opção Administrador na modal de Editar permissão
+    E clicar em confirmar
+    Então a modal será fechada
+    E no cadastro do usuário sua permissão sera "Administrador".
+``` 
+
+### Caso 4 - Verificar se é possível adicionar permissão de usuário a um moderador.
+
+```gherkin
+    Dado que existem usuários cadastrados na plataforma
+    E eu sou um usuário administrador
+    E eu clico em Gerenciar
+    E clico em Usuários
+    E clico em visualizar sobre um dos usuário da lista com permissão "Moderador"
+    Quando eu clicar em Editar Permissão
+    E selecionar a opção Usuário na modal de Editar permissão
+    E clicar em confirmar
+    Então a modal será fechada
+    E no cadastro do usuário sua permissão sera "Usuário".
+``` 
+
+### Caso 4 - Verificar se é possível adicionar permissão de usuário a um administrador.
+
+```gherkin
+    Dado que existem usuários cadastrados na plataforma
+    E eu sou um usuário administrador
+    E eu clico em Gerenciar
+    E clico em Usuários
+    E clico em visualizar sobre um dos usuário da lista com permissão "Administrador"
+    Quando eu clicar em Editar Permissão
+    E selecionar a opção Usuário na modal de Editar permissão
+    E clicar em confirmar
+    Então a modal será fechada
+    E no cadastro do usuário sua permissão sera "Usuário".
+``` 
