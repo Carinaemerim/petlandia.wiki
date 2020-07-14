@@ -54,6 +54,17 @@ A1.6 Usuário clica em Cancelar na modal de confirmação de exclusão. <br>
 A1.7 A modal de confirmação é fechada e o usuário é direcionado para o detalhe do anúncios.<br>
 O caso de uso se encerra.<br>
 
+### A4 Administrador excluir anúncio de outro usuário.
+A4.1 Administrador realiza login na plataforma. <br>
+A4.2 Administrador clica em Ver anúncios. <br>
+A4.3 Administrador clica sobre um anúncio criado por outro usuário. <br>
+A4.4 O administrador decide excluir o anúncio.<br>
+A4.5 O administrador clica em Excluir.<br>
+A4.6 Uma modal solicitando a confirmação da exclusão é apresentada.<br>
+A4.7 O administrador clica em Confirmar.<br>
+A4.8 A modal é fechada e o administrador é direcionado para a lista de anúncios. <br>
+O caso de uso se encerra.
+
 ## Fluxos de Exceção:
 
 ### E1 Salvar anúncio com dados requeridos em branco.
