@@ -27,7 +27,7 @@ Esta funcionalidade irá abranger a visualização de anúncios de animais dispo
     E no cadastro do usuário sua permissão será "Moderador".
 ```   
 
-### Caso 2 - Verificar se é possível adicionar permissão de Administrador a um usuário logado.
+### Caso 2 - Verificar se é possível adicionar permissão de Administrador a um usuário.
 
 ```gherkin
     Dado que existem usuários cadastrados na plataforma
@@ -57,7 +57,7 @@ Esta funcionalidade irá abranger a visualização de anúncios de animais dispo
     E no cadastro do usuário sua permissão será "Administrador".
 ``` 
 
-### Caso 4 - Verificar se é possível adicionar permissão de usuário a um moderador.
+### Caso 5 - Verificar se é possível adicionar permissão de usuário a um moderador.
 
 ```gherkin
     Dado que existem usuários cadastrados na plataforma
@@ -72,7 +72,7 @@ Esta funcionalidade irá abranger a visualização de anúncios de animais dispo
     E no cadastro do usuário sua permissão será "Usuário".
 ``` 
 
-### Caso 4 - Verificar se é possível adicionar permissão de usuário a um administrador.
+### Caso 5 - Verificar se é possível adicionar permissão de usuário a um administrador.
 
 ```gherkin
     Dado que existem usuários cadastrados na plataforma
@@ -87,7 +87,7 @@ Esta funcionalidade irá abranger a visualização de anúncios de animais dispo
     E no cadastro do usuário sua permissão será "Usuário".
 ``` 
 
-### Caso 5 - Verificar se é possível adicionar permissão de moderador a um administrador.
+### Caso 6 - Verificar se é possível adicionar permissão de moderador a um administrador.
 
 ```gherkin
     Dado que existem usuários cadastrados na plataforma
@@ -102,7 +102,7 @@ Esta funcionalidade irá abranger a visualização de anúncios de animais dispo
     E no cadastro do usuário sua permissão será "Moderador".
 ``` 
 
-### Caso 5 - Verificar se quando um administrador acessa seu próprio usuário, a opção de Editar Permissão é bloqueada.
+### Caso 7 - Verificar se quando um administrador acessa seu próprio usuário, a opção de Editar Permissão é bloqueada.
 
 ```gherkin
     Dado que existem usuários cadastrados na plataforma
