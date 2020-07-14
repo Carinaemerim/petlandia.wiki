@@ -146,15 +146,21 @@ _Administrador:_
 * O administrador poderá banir usuários.<br>
 * O administrador poderá conceder ou retirar permissão de administrador ou moderador de outros usuários existentes na plataforma.<br>
 * O administrador não poderá retirar sua própria permissão.<br>
-* O administrador não poderá banir seu próprio usuário.<br>
+* O administrador não poderá banir seu próprio usuário. <br>
+* O administrador poderá inativar qualquer anúncio. <br>
+* O administrador poderá excluir qualquer comentário. 
 
 _Moderador:_
 * O moderador poderá aprovar ou rejeitar denúncias de anúncios e comentários.<br>
+* O moderador só poderá inativar um anúncio que foi denunciado. <br>
+* O moderador só poderá excluir um comentário que foi denunciado. <br>
 
 _Usuário logado:_
 * O usuário logado poderá fazer upload de no mínimo uma e no máximo três fotos por anúncio.<br>
 * O usuário logado só poderá realizar alterações nos anúncios que ele próprio criou. <br>
 * O usuário logado só poderá alterar um anúncio que ele criou se o mesmo estiver ativo. <br>
+* O usuário logado poderá realizar denúncia de anúncios.<br>
+* O usuário logado poderá realizar denúncia de comentários.
 
 _Visitante:_
 * O Visitante só poderá realizar cadastro usando um cpf que ainda não existe no sistema. <br>
