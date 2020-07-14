@@ -112,3 +112,18 @@ Esta funcionalidade irá abranger o gerenciamento de permissões de usuário.
     Quando eu clicar em visualizar sobre meu próprio usuário na lista de usuários    
     Então a opção de Editar permissão é apresentada inativa.
 ``` 
+
+### Caso 8 - Verificar se é possível cancelar a alteração de permissão na modal de Editar Permissão.
+
+```gherkin
+    Dado que existem usuários cadastrados na plataforma
+    E eu sou um usuário administrador
+    E eu clico em Gerenciar
+    E clico em Usuários
+    E clico em visualizar sobre um dos usuário da lista
+    Quando eu clicar em Editar Permissão
+    E selecionar uma opção na modal de Editar permissão
+    E clicar em Cancelar
+    Então a modal será fechada
+    E no cadastro do usuário sua permissão permanecerá a mesma que constava inicialmente.
+``` 
