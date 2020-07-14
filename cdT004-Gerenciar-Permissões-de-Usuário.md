@@ -7,7 +7,7 @@ Data | Versão | Descrição | Autor
 
 ## Descrição da funcionalidade
 
-Esta funcionalidade irá abranger a visualização de anúncios de animais disponíveis para adoção, bem como as opções de filtro por cidade ou tipo e animal.
+Esta funcionalidade irá abranger o gerenciamento de permissões de usuário.
 
 ## Caso de Uso
 - [cdU004 - Gerenciar Permissões de Usuário](https://github.com/Carinaemerim/petlandia/wiki/Gerenciar-Permiss%C3%B5es-de-Usu%C3%A1rio)
