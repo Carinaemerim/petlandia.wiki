@@ -51,6 +51,17 @@ A3.4 O usuário clica em Cancelar.<br>
 A3.5 A modal é fechada, o usuário é direcionado para a página do anúncio e o comentário não é excluído. <br>
 O caso de uso se encerra.
 
+### A4 Administrador excluir comentário
+A4.1 Administrador realiza login na plataforma. <br>
+A4.2 Administrador clica em Ver anúncios. <br>
+A4.3 Administrador clica sobre um anúncio que possui um comentário deixado por outro usuário. <br>
+A4.4 O administrador decide excluir o comentário deixado por outro usuário.<br>
+A4.5 O administrador clica em Remover Comentário.<br>
+A4.6 Uma modal solicitando a confirmação da exclusão é apresentada.<br>
+A4.7 O administrador clica em Confirmar.<br>
+A4.8 A modal é fechada, o administrador é direcionado para a página do anúncio e o comentário é excluído. <br>
+O caso de uso se encerra.
+
 ## Fluxos de Exceção:
 
 ### E1 Criar comentário sem possui cadastro na plataforma
