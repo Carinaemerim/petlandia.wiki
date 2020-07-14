@@ -24,7 +24,7 @@ Esta funcionalidade irá abranger a visualização de anúncios de animais dispo
     E selecionar a opção Moderador na modal de Editar permissão
     E clicar em confirmar
     Então a modal será fechada
-    E no cadastro do usuário sua permissão sera "Moderador".
+    E no cadastro do usuário sua permissão será "Moderador".
 ```   
 
 ### Caso 2 - Verificar se é possível adicionar permissão de Administrador a um usuário logado.
@@ -39,7 +39,7 @@ Esta funcionalidade irá abranger a visualização de anúncios de animais dispo
     E selecionar a opção Administrador na modal de Editar permissão
     E clicar em confirmar
     Então a modal será fechada
-    E no cadastro do usuário sua permissão sera "Administrador".
+    E no cadastro do usuário sua permissão será "Administrador".
 ``` 
 
 ### Caso 3 - Verificar se é possível adicionar permissão de administrador a um moderador.
@@ -54,7 +54,7 @@ Esta funcionalidade irá abranger a visualização de anúncios de animais dispo
     E selecionar a opção Administrador na modal de Editar permissão
     E clicar em confirmar
     Então a modal será fechada
-    E no cadastro do usuário sua permissão sera "Administrador".
+    E no cadastro do usuário sua permissão será "Administrador".
 ``` 
 
 ### Caso 4 - Verificar se é possível adicionar permissão de usuário a um moderador.
@@ -69,7 +69,7 @@ Esta funcionalidade irá abranger a visualização de anúncios de animais dispo
     E selecionar a opção Usuário na modal de Editar permissão
     E clicar em confirmar
     Então a modal será fechada
-    E no cadastro do usuário sua permissão sera "Usuário".
+    E no cadastro do usuário sua permissão será "Usuário".
 ``` 
 
 ### Caso 4 - Verificar se é possível adicionar permissão de usuário a um administrador.
@@ -84,5 +84,31 @@ Esta funcionalidade irá abranger a visualização de anúncios de animais dispo
     E selecionar a opção Usuário na modal de Editar permissão
     E clicar em confirmar
     Então a modal será fechada
-    E no cadastro do usuário sua permissão sera "Usuário".
+    E no cadastro do usuário sua permissão será "Usuário".
+``` 
+
+### Caso 5 - Verificar se é possível adicionar permissão de moderador a um administrador.
+
+```gherkin
+    Dado que existem usuários cadastrados na plataforma
+    E eu sou um usuário administrador
+    E eu clico em Gerenciar
+    E clico em Usuários
+    E clico em visualizar sobre um dos usuário da lista com permissão "Administrador"
+    Quando eu clicar em Editar Permissão
+    E selecionar a opção Moderador na modal de Editar permissão
+    E clicar em confirmar
+    Então a modal será fechada
+    E no cadastro do usuário sua permissão será "Moderador".
+``` 
+
+### Caso 5 - Verificar se quando um administrador acessa seu próprio usuário, a opção de Editar Permissão é bloqueada.
+
+```gherkin
+    Dado que existem usuários cadastrados na plataforma
+    E eu sou um usuário administrador
+    E eu clico em Gerenciar
+    E clico em Usuários
+    Quando eu clicar em visualizar sobre meu próprio usuário na lista de usuários    
+    Então a opção de Editar permissão é apresentada inativa.
 ``` 
