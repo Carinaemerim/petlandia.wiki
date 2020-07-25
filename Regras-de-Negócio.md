@@ -14,6 +14,9 @@
 * RNG009 Os campos marcados com * são requeridos na criação do anúncio.
 * RNG010 O usuário não poderá editar seu anúncio se o anúncio não estiver com status ativo.
 * RNG011 Usuário Visitante não poderá criar anúncios.
+* RNG030 O usuário Moderador não poderá excluir um anúncio criado por outro usuário.
+* RNG031 O usuário Admin poderá excluir qualquer anúncio ativo.
+* RNG032 Um anúncio com status Under Review não poderá ser excluído.
 
 ## cdU003 - Gerenciar Comentários
 * RNG012 O Comentário precisa ter entre 5 e 250 caracteres.
