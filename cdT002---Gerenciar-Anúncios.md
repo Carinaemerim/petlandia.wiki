@@ -35,11 +35,13 @@ Esta funcionalidade irá abranger a criação de anúncios de animais disponíve
 ### Cenário 3 - Verificar se não é possível criar um anúncio com campo Título do Anúncio em branco
 
 ```gherkin
-    Dado que existem anúncios cadastrados no sistema
-    E existe um usuário "Voluntário" logado no sistema
-    Quando for selecionado Ver Detalhes de um anúncio
-    E o usuário "Voluntário" logado é o mesmo que criou o anúncio
-    Então será possível editar ou excluir este anúncio.
+    Dado que estou logado na aplicação
+    E clico em Criar Anúncio
+    E eu preencho todos os campos requeridos do formulário corretamente
+    E deixo o campo Título do anúncio em branco
+    Quando eu clicar em Criar Anúncio
+    Então uma mensagem de erro será apresentada
+    E o anúncio não será criado.
 ```
 
 ### Cenário 4 - 
