@@ -32,7 +32,7 @@ Esta funcionalidade irá abranger a criação de anúncios de animais disponíve
     Então sou redirecionado para tela de login.
 ```
 
-### Cenário 3 - Verificar se é possível criar um anúncio com campo Título do Anúncio em branco
+### Cenário 3 - Verificar se não é possível criar um anúncio com campo Título do Anúncio em branco
 
 ```gherkin
     Dado que existem anúncios cadastrados no sistema
