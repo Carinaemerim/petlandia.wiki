@@ -4,6 +4,7 @@ Data | Versão | Descrição | Autor
 ---- | ------ | --------- | ------
 14/06/2020| 1.0    | Versão inicial documento | Carina Leal
 19/07/2020| 2.0    | Criação de casos de teste| Carina Leal
+10/08/2020| 3.0    | Adição de mais casos de teste| Carina Leal
 
 ## Descrição da funcionalidade
 
