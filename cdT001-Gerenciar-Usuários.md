@@ -25,7 +25,7 @@ Esta funcionalidade irá abranger o gerenciamento de usuários que se trata da c
     E será possível realizar o login utilizando os dados cadastrados anteriormente.
 ```   
 
-### Cenário 2 - Verificar se é possível um usuário criar cadastro com cpf já utilizado na criação de outro cadastro.
+### Cenário 2 - Verificar se não é possível um usuário criar cadastro com cpf já utilizado na criação de outro cadastro.
 
 ```gherkin
     Dado que não estou logado na aplicação
@@ -37,7 +37,7 @@ Esta funcionalidade irá abranger o gerenciamento de usuários que se trata da c
     E o cadastro não será criado no sistema.
 ```   
 
-### Cenário 3 - Verificar se é possível um usuário criar cadastro com nome de usuário já utilizado na criação de outro cadastro.
+### Cenário 3 - Verificar se não é possível um usuário criar cadastro com nome de usuário já utilizado na criação de outro cadastro.
 
 ```gherkin
     Dado que não estou logado na aplicação
@@ -49,7 +49,7 @@ Esta funcionalidade irá abranger o gerenciamento de usuários que se trata da c
     E o cadastro não será criado no sistema.
 ```  
 
-### Cenário 4 - Verificar se é possível um usuário criar cadastro deixando o campo nome de usuário em branco.
+### Cenário 4 - Verificar se não é possível um usuário criar cadastro deixando o campo nome de usuário em branco.
 
 ```gherkin
     Dado que não estou logado na aplicação
@@ -61,7 +61,7 @@ Esta funcionalidade irá abranger o gerenciamento de usuários que se trata da c
     E o cadastro não será criado no sistema.
 ```  
 
-### Cenário 5 - Verificar se é possível um usuário criar cadastro deixando o campo cpf em branco.
+### Cenário 5 - Verificar se não é possível um usuário criar cadastro deixando o campo cpf em branco.
 
 ```gherkin
     Dado que não estou logado na aplicação
@@ -73,7 +73,7 @@ Esta funcionalidade irá abranger o gerenciamento de usuários que se trata da c
     E o cadastro não será criado no sistema.
 ``` 
 
-### Cenário 6 - Verificar se é possível um usuário criar cadastro deixando o campo Insira sua senha em branco.
+### Cenário 6 - Verificar se não é possível um usuário criar cadastro deixando o campo Insira sua senha em branco.
 
 ```gherkin
     Dado que não estou logado na aplicação
@@ -85,7 +85,7 @@ Esta funcionalidade irá abranger o gerenciamento de usuários que se trata da c
     E o cadastro não será criado no sistema.
 ``` 
 
-### Cenário 7 - Verificar se é possível um usuário criar cadastro deixando o campo Confirme sua senha em branco.
+### Cenário 7 - Verificar se não é possível um usuário criar cadastro deixando o campo Confirme sua senha em branco.
 
 ```gherkin
     Dado que não estou logado na aplicação
@@ -97,7 +97,7 @@ Esta funcionalidade irá abranger o gerenciamento de usuários que se trata da c
     E o cadastro não será criado no sistema.
 ``` 
 
-### Cenário 8 - Verificar se é possível um usuário criar cadastro inserindo termos diferentes nos campos Insira sua senha e Confirme sua senha.
+### Cenário 8 - Verificar se não é possível um usuário criar cadastro inserindo termos diferentes nos campos Insira sua senha e Confirme sua senha.
 
 ```gherkin
     Dado que não estou logado na aplicação
@@ -110,7 +110,7 @@ Esta funcionalidade irá abranger o gerenciamento de usuários que se trata da c
     E o cadastro não será criado no sistema.
 ``` 
 
-### Cenário 9 - Verificar se é possível um usuário criar cadastro deixando o campo CEP em branco.
+### Cenário 9 - Verificar se não é possível um usuário criar cadastro deixando o campo CEP em branco.
 
 ```gherkin
     Dado que não estou logado na aplicação
@@ -122,7 +122,7 @@ Esta funcionalidade irá abranger o gerenciamento de usuários que se trata da c
     E o cadastro não será criado no sistema.
 ``` 
 
-### Cenário 10 - Verificar se é possível um usuário criar cadastro deixando o campo Estado em branco.
+### Cenário 10 - Verificar se não é possível um usuário criar cadastro deixando o campo Estado em branco.
 
 ```gherkin
     Dado que não estou logado na aplicação
@@ -134,7 +134,7 @@ Esta funcionalidade irá abranger o gerenciamento de usuários que se trata da c
     E o cadastro não será criado no sistema.
 ``` 
 
-### Cenário 11 - Verificar se é possível um usuário criar cadastro deixando o campo Cidade em branco.
+### Cenário 11 - Verificar se não é possível um usuário criar cadastro deixando o campo Cidade em branco.
 
 ```gherkin
     Dado que não estou logado na aplicação
@@ -146,7 +146,7 @@ Esta funcionalidade irá abranger o gerenciamento de usuários que se trata da c
     E o cadastro não será criado no sistema.
 ``` 
 
-### Cenário 12 - Verificar se é possível um usuário criar cadastro deixando o campo Bairro em branco.
+### Cenário 12 - Verificar se não é possível um usuário criar cadastro deixando o campo Bairro em branco.
 
 ```gherkin
     Dado que não estou logado na aplicação
@@ -158,7 +158,7 @@ Esta funcionalidade irá abranger o gerenciamento de usuários que se trata da c
     E o cadastro não será criado no sistema.
 ``` 
 
-### Cenário 13 - Verificar se é possível um usuário criar cadastro deixando o campo Endereço em branco.
+### Cenário 13 - Verificar se não é possível um usuário criar cadastro deixando o campo Endereço em branco.
 
 ```gherkin
     Dado que não estou logado na aplicação
@@ -170,7 +170,7 @@ Esta funcionalidade irá abranger o gerenciamento de usuários que se trata da c
     E o cadastro não será criado no sistema.
 ``` 
 
-### Cenário 14 - Verificar se é possível um usuário criar cadastro deixando o campo Número em branco.
+### Cenário 14 - Verificar se não é possível um usuário criar cadastro deixando o campo Número em branco.
 
 ```gherkin
     Dado que não estou logado na aplicação
@@ -182,7 +182,7 @@ Esta funcionalidade irá abranger o gerenciamento de usuários que se trata da c
     E o cadastro não será criado no sistema.
 ``` 
 
-### Cenário 15 - Verificar se é possível um usuário criar cadastro deixando o campo Nome em branco.
+### Cenário 15 - Verificar se não é possível um usuário criar cadastro deixando o campo Nome em branco.
 
 ```gherkin
     Dado que não estou logado na aplicação
@@ -194,7 +194,7 @@ Esta funcionalidade irá abranger o gerenciamento de usuários que se trata da c
     E o cadastro não será criado no sistema.
 ``` 
 
-### Cenário 16 - Verificar se é possível um usuário criar cadastro deixando o campo Email em branco.
+### Cenário 16 - Verificar se não é possível um usuário criar cadastro deixando o campo Email em branco.
 
 ```gherkin
     Dado que não estou logado na aplicação
@@ -206,7 +206,7 @@ Esta funcionalidade irá abranger o gerenciamento de usuários que se trata da c
     E o cadastro não será criado no sistema.
 ``` 
 
-### Cenário 17 - Verificar se é possível um usuário criar cadastro deixando o campo Telefone Residencial em branco.
+### Cenário 17 - Verificar se não é possível um usuário criar cadastro deixando o campo Telefone Residencial em branco.
 
 ```gherkin
     Dado que não estou logado na aplicação
