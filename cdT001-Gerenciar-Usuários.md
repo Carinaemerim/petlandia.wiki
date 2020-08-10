@@ -557,3 +557,474 @@ Esta funcionalidade irá abranger o gerenciamento de usuários que se trata da c
     Então uma mensagem de erro é apresentada
     E meus dados não serão alterados.
 ``` 
+
+### Cenário 42 - Verificar se não é possível um usuário criar cadastro inserindo menos de 9 caracteres no campo CEP.
+
+```gherkin
+    Dado que não estou logado na aplicação
+    E eu clico em Criar Cadastro
+    E insiro menos de 9 caracteres no campo CEP
+    E preencho os demais dados requeridos do formulário de criação de cadastro
+    Quando eu clicar no botão Criar Cadastro
+    Então uma mensagem de erro é exibida
+    E o cadastro não será criado no sistema.
+``` 
+
+### Cenário 43 - Verificar se não é possível um usuário editar seu cadastro inserindo menos de 9 caracteres no campo CEP.
+
+```gherkin
+    Dado que estou logado na aplicação
+    E eu clico em Gerenciar
+    E clico em Meus Dados
+    E clico em Editar
+    E no campo CEP, retiro o termo existente e insiro um com menos de 9 caracteres
+    Quando eu clicar no botão Atualizar dados
+    Então uma mensagem de erro é apresentada
+    E meus dados não serão alterados.
+``` 
+
+### Cenário 44 - Verificar se não é possível um usuário criar cadastro inserindo menos de 2 caracteres no campo Estado.
+
+```gherkin
+    Dado que não estou logado na aplicação
+    E eu clico em Criar Cadastro
+    E insiro menos de 2 caracteres no campo Estado
+    E preencho os demais dados requeridos do formulário de criação de cadastro
+    Quando eu clicar no botão Criar Cadastro
+    Então uma mensagem de erro é exibida
+    E o cadastro não será criado no sistema.
+``` 
+
+### Cenário 45 - Verificar se não é possível um usuário editar seu cadastro inserindo menos de 2 caracteres no campo Estado.
+
+```gherkin
+    Dado que estou logado na aplicação
+    E eu clico em Gerenciar
+    E clico em Meus Dados
+    E clico em Editar
+    E no campo Estado, retiro o termo existente e insiro um com menos de 2 caracteres
+    Quando eu clicar no botão Atualizar dados
+    Então uma mensagem de erro é apresentada
+    E meus dados não serão alterados.
+``` 
+
+### Cenário 46 - Verificar se não é possível um usuário criar cadastro inserindo menos de 3 caracteres no campo Cidade.
+
+```gherkin
+    Dado que não estou logado na aplicação
+    E eu clico em Criar Cadastro
+    E insiro menos de 3 caracteres no campo Cidade
+    E preencho os demais dados requeridos do formulário de criação de cadastro
+    Quando eu clicar no botão Criar Cadastro
+    Então uma mensagem de erro é exibida
+    E o cadastro não será criado no sistema.
+``` 
+
+### Cenário 47 - Verificar se não é possível um usuário editar seu cadastro inserindo menos de 3 caracteres no campo Cidade.
+
+```gherkin
+    Dado que estou logado na aplicação
+    E eu clico em Gerenciar
+    E clico em Meus Dados
+    E clico em Editar
+    E no campo Cidade, retiro o termo existente e insiro um com menos de 3 caracteres
+    Quando eu clicar no botão Atualizar dados
+    Então uma mensagem de erro é apresentada
+    E meus dados não serão alterados.
+``` 
+
+### Cenário 48 - Verificar se não é possível um usuário criar cadastro inserindo menos de 3 caracteres no campo Bairro.
+
+```gherkin
+    Dado que não estou logado na aplicação
+    E eu clico em Criar Cadastro
+    E insiro menos de 3 caracteres no campo Bairro
+    E preencho os demais dados requeridos do formulário de criação de cadastro
+    Quando eu clicar no botão Criar Cadastro
+    Então uma mensagem de erro é exibida
+    E o cadastro não será criado no sistema.
+``` 
+
+### Cenário 49 - Verificar se não é possível um usuário editar seu cadastro inserindo menos de 3 caracteres no campo Bairro.
+
+```gherkin
+    Dado que estou logado na aplicação
+    E eu clico em Gerenciar
+    E clico em Meus Dados
+    E clico em Editar
+    E no campo Bairro, retiro o termo existente e insiro um com menos de 3 caracteres
+    Quando eu clicar no botão Atualizar dados
+    Então uma mensagem de erro é apresentada
+    E meus dados não serão alterados.
+``` 
+
+### Cenário 50 - Verificar se não é possível um usuário criar cadastro inserindo menos de 3 caracteres no campo Endereço.
+
+```gherkin
+    Dado que não estou logado na aplicação
+    E eu clico em Criar Cadastro
+    E insiro menos de 3 caracteres no campo Endereço
+    E preencho os demais dados requeridos do formulário de criação de cadastro
+    Quando eu clicar no botão Criar Cadastro
+    Então uma mensagem de erro é exibida
+    E o cadastro não será criado no sistema.
+``` 
+
+### Cenário 51 - Verificar se não é possível um usuário editar seu cadastro inserindo menos de 3 caracteres no campo Endereço.
+
+```gherkin
+    Dado que estou logado na aplicação
+    E eu clico em Gerenciar
+    E clico em Meus Dados
+    E clico em Editar
+    E no campo Endereço, retiro o termo existente e insiro um com menos de 3 caracteres
+    Quando eu clicar no botão Atualizar dados
+    Então uma mensagem de erro é apresentada
+    E meus dados não serão alterados.
+``` 
+
+### Cenário 52 - Verificar se não é possível um usuário criar cadastro inserindo menos de 3 caracteres no campo Nome.
+
+```gherkin
+    Dado que não estou logado na aplicação
+    E eu clico em Criar Cadastro
+    E insiro menos de 3 caracteres no campo Nome
+    E preencho os demais dados requeridos do formulário de criação de cadastro
+    Quando eu clicar no botão Criar Cadastro
+    Então uma mensagem de erro é exibida
+    E o cadastro não será criado no sistema.
+``` 
+
+### Cenário 53 - Verificar se não é possível um usuário editar seu cadastro inserindo menos de 3 caracteres no campo Nome.
+
+```gherkin
+    Dado que estou logado na aplicação
+    E eu clico em Gerenciar
+    E clico em Meus Dados
+    E clico em Editar
+    E no campo Nome, retiro o termo existente e insiro um com menos de 3 caracteres
+    Quando eu clicar no botão Atualizar dados
+    Então uma mensagem de erro é apresentada
+    E meus dados não serão alterados.
+``` 
+
+### Cenário 54 - Verificar se não é possível um usuário criar cadastro inserindo menos de 6 caracteres no campo Email.
+
+```gherkin
+    Dado que não estou logado na aplicação
+    E eu clico em Criar Cadastro
+    E insiro menos de 6 caracteres no campo Email
+    E preencho os demais dados requeridos do formulário de criação de cadastro
+    Quando eu clicar no botão Criar Cadastro
+    Então uma mensagem de erro é exibida
+    E o cadastro não será criado no sistema.
+``` 
+
+### Cenário 55 - Verificar se não é possível um usuário editar seu cadastro inserindo menos de 6 caracteres no campo Email.
+
+```gherkin
+    Dado que estou logado na aplicação
+    E eu clico em Gerenciar
+    E clico em Meus Dados
+    E clico em Editar
+    E no campo Email, retiro o termo existente e insiro um com menos de 6 caracteres
+    Quando eu clicar no botão Atualizar dados
+    Então uma mensagem de erro é apresentada
+    E meus dados não serão alterados.
+``` 
+
+### Cenário 56 - Verificar se não é possível um usuário criar cadastro inserindo menos de 14 caracteres no campo Telefone.
+
+```gherkin
+    Dado que não estou logado na aplicação
+    E eu clico em Criar Cadastro
+    E insiro menos de 14 caracteres no campo Telefone
+    E preencho os demais dados requeridos do formulário de criação de cadastro
+    Quando eu clicar no botão Criar Cadastro
+    Então uma mensagem de erro é exibida
+    E o cadastro não será criado no sistema.
+``` 
+
+### Cenário 57 - Verificar se não é possível um usuário editar seu cadastro inserindo menos de 14 caracteres no campo Telefone.
+
+```gherkin
+    Dado que estou logado na aplicação
+    E eu clico em Gerenciar
+    E clico em Meus Dados
+    E clico em Editar
+    E no campo Telefone, retiro o termo existente e insiro um com menos de 14 caracteres
+    Quando eu clicar no botão Atualizar dados
+    Então uma mensagem de erro é apresentada
+    E meus dados não serão alterados.
+``` 
+
+### Cenário 58 - Verificar se não é possível um usuário criar cadastro inserindo menos de 2 caracteres no campo Nome de usuário.
+
+```gherkin
+    Dado que não estou logado na aplicação
+    E eu clico em Criar Cadastro
+    E insiro menos de 2 caracteres no campo Nome de usuário
+    E preencho os demais dados requeridos do formulário de criação de cadastro
+    Quando eu clicar no botão Criar Cadastro
+    Então uma mensagem de erro é exibida
+    E o cadastro não será criado no sistema.
+``` 
+
+### Cenário 59 - Verificar se não é possível um usuário editar seu cadastro inserindo menos de 2 caracteres no campo Nome de usuário.
+
+```gherkin
+    Dado que estou logado na aplicação
+    E eu clico em Gerenciar
+    E clico em Meus Dados
+    E clico em Editar
+    E no campo Nome de usuário, retiro o termo existente e insiro um com menos de 2 caracteres
+    Quando eu clicar no botão Atualizar dados
+    Então uma mensagem de erro é apresentada
+    E meus dados não serão alterados.
+``` 
+
+### Cenário 60 - Verificar se não é possível um usuário criar cadastro inserindo menos de 14 caracteres no campo cpf.
+
+```gherkin
+    Dado que não estou logado na aplicação
+    E eu clico em Criar Cadastro
+    E insiro menos de 14 caracteres no campo cpf
+    E preencho os demais dados requeridos do formulário de criação de cadastro
+    Quando eu clicar no botão Criar Cadastro
+    Então uma mensagem de erro é exibida
+    E o cadastro não será criado no sistema.
+``` 
+
+### Cenário 61 - Verificar se não é possível um usuário editar seu cadastro inserindo menos de 14 caracteres no campo cpf.
+
+```gherkin
+    Dado que estou logado na aplicação
+    E eu clico em Gerenciar
+    E clico em Meus Dados
+    E clico em Editar
+    E no campo cpf, retiro o termo existente e insiro um com menos de 14 caracteres
+    Quando eu clicar no botão Atualizar dados
+    Então uma mensagem de erro é apresentada
+    E meus dados não serão alterados.
+``` 
+
+### Cenário 62 - Verificar se não é possível um usuário criar cadastro inserindo menos de 6 caracteres no campo senha.
+
+```gherkin
+    Dado que não estou logado na aplicação
+    E eu clico em Criar Cadastro
+    E insiro menos de 6 caracteres no campo senha
+    E preencho os demais dados requeridos do formulário de criação de cadastro
+    Quando eu clicar no botão Criar Cadastro
+    Então uma mensagem de erro é exibida
+    E o cadastro não será criado no sistema.
+``` 
+
+### Cenário 63 - Verificar se não é possível um usuário criar cadastro inserindo mais de 9 caracteres no campo CEP.
+
+```gherkin
+    Dado que não estou logado na aplicação
+    E eu clico em Criar Cadastro
+    Quando eu tento inserir mais de 9 caracteres no campo CEP
+    Então apenas os 9 primeiros caracteres digitados são apresentados no campo
+``` 
+
+### Cenário 64 - Verificar se não é possível um usuário editar seu cadastro inserindo mais de 9 caracteres no campo CEP.
+
+```gherkin
+    Dado que estou logado na aplicação
+    E eu clico em Gerenciar
+    E clico em Meus Dados
+    E clico em Editar
+    Quando eu tento inserir mais de 9 caracteres no campo CEP
+    Então apenas os 9 primeiros caracteres digitados são apresentados no campo.
+``` 
+
+### Cenário 65 - Verificar se não é possível um usuário criar cadastro inserindo mais de 2 caracteres no campo Estado.
+
+```gherkin
+    Dado que não estou logado na aplicação
+    E eu clico em Criar Cadastro
+    Quando eu tento inserir mais de 2 caracteres no campo Estado
+    Então apenas os 2 primeiros caracteres digitados são apresentados no campo
+``` 
+
+### Cenário 66 - Verificar se não é possível um usuário editar seu cadastro inserindo mais de 2 caracteres no campo Estado.
+
+```gherkin
+    Dado que estou logado na aplicação
+    E eu clico em Gerenciar
+    E clico em Meus Dados
+    E clico em Editar
+    Quando eu tento inserir mais de 2 caracteres no campo Estado
+    Então apenas os 2 primeiros caracteres digitados são apresentados no campo.
+``` 
+
+### Cenário 67 - Verificar se não é possível um usuário criar cadastro inserindo mais de 120 caracteres no campo Cidade.
+
+```gherkin
+    Dado que não estou logado na aplicação
+    E eu clico em Criar Cadastro
+    Quando eu tento inserir mais de 120 caracteres no campo Cidade
+    Então apenas os 120 primeiros caracteres digitados são apresentados no campo.
+``` 
+
+### Cenário 68 - Verificar se não é possível um usuário editar seu cadastro inserindo mais de 120 caracteres no campo Cidade.
+
+```gherkin
+    Dado que estou logado na aplicação
+    E eu clico em Gerenciar
+    E clico em Meus Dados
+    E clico em Editar
+    Quando eu tento inserir mais de 120 caracteres no campo Cidade
+    Então apenas os 120 primeiros caracteres digitados são apresentados no campo.
+``` 
+
+### Cenário 69 - Verificar se não é possível um usuário criar cadastro inserindo mais de 120 caracteres no campo Bairro.
+
+```gherkin
+    Dado que não estou logado na aplicação
+    E eu clico em Criar Cadastro
+    Quando eu tento inserir mais de 120 caracteres no campo Bairro
+    Então apenas os 120 primeiros caracteres digitados são apresentados no campo.
+``` 
+
+### Cenário 70 - Verificar se não é possível um usuário editar seu cadastro inserindo mais de 120 caracteres no campo Bairro.
+
+```gherkin
+    Dado que estou logado na aplicação
+    E eu clico em Gerenciar
+    E clico em Meus Dados
+    E clico em Editar
+    Quando eu tento inserir mais de 120 caracteres no campo Bairro
+    Então apenas os 120 primeiros caracteres digitados são apresentados no campo.
+``` 
+
+### Cenário 71 - Verificar se não é possível um usuário criar cadastro inserindo mais de 120 caracteres no campo Endereço.
+
+```gherkin
+    Dado que não estou logado na aplicação
+    E eu clico em Criar Cadastro
+    Quando eu tento inserir mais de 120 caracteres no campo Endereço
+    Então apenas os 120 primeiros caracteres digitados são apresentados no campo.
+``` 
+
+### Cenário 72 - Verificar se não é possível um usuário editar seu cadastro inserindo mais de 120 caracteres no campo Endereço.
+
+```gherkin
+    Dado que estou logado na aplicação
+    E eu clico em Gerenciar
+    E clico em Meus Dados
+    E clico em Editar
+    Quando eu tento inserir mais de 120 caracteres no campo Endereço
+    Então apenas os 120 primeiros caracteres digitados são apresentados no campo.
+``` 
+
+### Cenário 73 - Verificar se não é possível um usuário criar cadastro inserindo mais de 120 caracteres no campo Nome.
+
+```gherkin
+    Dado que não estou logado na aplicação
+    E eu clico em Criar Cadastro
+    Quando eu tento inserir mais de 120 caracteres no campo Nome
+    Então apenas os 120 primeiros caracteres digitados são apresentados no campo.
+``` 
+
+### Cenário 74 - Verificar se não é possível um usuário editar seu cadastro inserindo mais de 120 caracteres no campo Nome.
+
+```gherkin
+    Dado que estou logado na aplicação
+    E eu clico em Gerenciar
+    E clico em Meus Dados
+    E clico em Editar
+    Quando eu tento inserir mais de 120 caracteres no campo Nome
+    Então apenas os 120 primeiros caracteres digitados são apresentados no campo.
+``` 
+
+### Cenário 75 - Verificar se não é possível um usuário criar cadastro inserindo mais de 120 caracteres no campo Email.
+
+```gherkin
+    Dado que não estou logado na aplicação
+    E eu clico em Criar Cadastro
+    Quando eu tento inserir mais de 120 caracteres no campo Email
+    Então apenas os 120 primeiros caracteres digitados são apresentados no campo.
+``` 
+
+### Cenário 76 - Verificar se não é possível um usuário editar seu cadastro inserindo mais de 120 caracteres no campo Email.
+
+```gherkin
+    Dado que estou logado na aplicação
+    E eu clico em Gerenciar
+    E clico em Meus Dados
+    E clico em Editar
+    Quando eu tento inserir mais de 120 caracteres no campo Email
+    Então apenas os 120 primeiros caracteres digitados são apresentados no campo.
+``` 
+
+### Cenário 77 - Verificar se não é possível um usuário criar cadastro inserindo mais de 15 caracteres no campo Telefone.
+
+```gherkin
+    Dado que não estou logado na aplicação
+    E eu clico em Criar Cadastro
+    Quando eu tento inserir mais de 15 caracteres no campo Telefone
+    Então apenas os 15 primeiros caracteres digitados são apresentados no campo.
+``` 
+
+### Cenário 78 - Verificar se não é possível um usuário editar seu cadastro inserindo mais de 15 caracteres no campo Telefone.
+
+```gherkin
+    Dado que estou logado na aplicação
+    E eu clico em Gerenciar
+    E clico em Meus Dados
+    E clico em Editar
+    Quando eu tento inserir mais de 15 caracteres no campo Telefone
+    Então apenas os 15 primeiros caracteres digitados são apresentados no campo.
+``` 
+
+### Cenário 79 - Verificar se não é possível um usuário criar cadastro inserindo mais de 40 caracteres no campo Nome de usuário.
+
+```gherkin
+    Dado que não estou logado na aplicação
+    E eu clico em Criar Cadastro
+    Quando eu tento inserir mais de 40 caracteres no campo Nome de usuário
+    Então apenas os 40 primeiros caracteres digitados são apresentados no campo.
+``` 
+
+### Cenário 80 - Verificar se não é possível um usuário editar seu cadastro inserindo mais de 40 caracteres no campo Nome de usuário.
+
+```gherkin
+    Dado que estou logado na aplicação
+    E eu clico em Gerenciar
+    E clico em Meus Dados
+    E clico em Editar
+    Quando eu tento inserir mais de 40 caracteres no campo Nome de usuário
+    Então apenas os 40 primeiros caracteres digitados são apresentados no campo.
+``` 
+
+### Cenário 81 - Verificar se não é possível um usuário criar cadastro inserindo mais de 14 caracteres no campo cpf.
+
+```gherkin
+    Dado que não estou logado na aplicação
+    E eu clico em Criar Cadastro
+    Quando eu tento inserir mais de 14 caracteres no campo cpf
+    Então apenas os 14 primeiros caracteres digitados são apresentados no campo.
+``` 
+
+### Cenário 82 - Verificar se não é possível um usuário editar seu cadastro inserindo mais de 14 caracteres no campo cpf.
+
+```gherkin
+    Dado que estou logado na aplicação
+    E eu clico em Gerenciar
+    E clico em Meus Dados
+    E clico em Editar
+    Quando eu tento inserir mais de 14 caracteres no campo cpf
+    Então apenas os 14 primeiros caracteres digitados são apresentados no campo.
+``` 
+
+### Cenário 83 - Verificar se não é possível um usuário criar cadastro inserindo mais de 20 caracteres no campo senha.
+
+```gherkin
+    Dado que não estou logado na aplicação
+    E eu clico em Criar Cadastro
+    Quando eu tento inserir mais de 20 caracteres no campo senha
+    Então apenas os 20 primeiros caracteres digitados são apresentados no campo.
+``` 
