@@ -44,11 +44,111 @@ Esta funcionalidade irá abranger a criação de anúncios de animais disponíve
     E o anúncio não será criado.
 ```
 
-### Cenário 4 - 
+### Cenário 4 - Verificar se não é possível criar um anúncio com campo Nome do pet em branco
 
 ```gherkin
-    Dado que existem anúncios cadastrados no sistema
-    E o usuário "Administrador" está logado no sistema
-    Quando for selecionado Ver Detalhes de um anúncio
-    Então será possível editar ou excluir este anúncio.
+    Dado que estou logado na aplicação
+    E clico em Criar Anúncio
+    E eu preencho todos os campos requeridos do formulário corretamente
+    E deixo o campo Nome do pet em branco
+    Quando eu clicar em Criar Anúncio
+    Então uma mensagem de erro será apresentada
+    E o anúncio não será criado.
 ```
+
+### Cenário 5 - Verificar se não é possível criar um anúncio com campo CEP em branco
+
+```gherkin
+    Dado que estou logado na aplicação
+    E clico em Criar Anúncio
+    E eu preencho todos os campos requeridos do formulário corretamente
+    E deixo o campo CEP em branco
+    Quando eu clicar em Criar Anúncio
+    Então uma mensagem de erro será apresentada
+    E o anúncio não será criado.
+```
+
+### Cenário 6 - Verificar se não é possível criar um anúncio com campo CEP em branco
+
+```gherkin
+    Dado que estou logado na aplicação
+    E clico em Criar Anúncio
+    E eu preencho todos os campos requeridos do formulário corretamente
+    E deixo o campo CEP em branco
+    Quando eu clicar em Criar Anúncio
+    Então uma mensagem de erro será apresentada
+    E o anúncio não será criado.
+```
+
+### Cenário 7 - Verificar se não é possível criar um anúncio com campo Estado em branco
+
+```gherkin
+    Dado que estou logado na aplicação
+    E clico em Criar Anúncio
+    E eu preencho todos os campos requeridos do formulário corretamente
+    E deixo o campo Estado em branco
+    Quando eu clicar em Criar Anúncio
+    Então uma mensagem de erro será apresentada
+    E o anúncio não será criado.
+```
+
+### Cenário 8 - Verificar se não é possível criar um anúncio com campo Cidade em branco
+
+```gherkin
+    Dado que estou logado na aplicação
+    E clico em Criar Anúncio
+    E eu preencho todos os campos requeridos do formulário corretamente
+    E deixo o campo Cidade em branco
+    Quando eu clicar em Criar Anúncio
+    Então uma mensagem de erro será apresentada
+    E o anúncio não será criado.
+```
+
+### Cenário 9 - Verificar se não é possível criar um anúncio com campo Bairro em branco
+
+```gherkin
+    Dado que estou logado na aplicação
+    E clico em Criar Anúncio
+    E eu preencho todos os campos requeridos do formulário corretamente
+    E deixo o campo Bairro em branco
+    Quando eu clicar em Criar Anúncio
+    Então uma mensagem de erro será apresentada
+    E o anúncio não será criado.
+```
+
+### Cenário 10 - Verificar se não é possível criar um anúncio com campo Endereço em branco
+
+```gherkin
+    Dado que estou logado na aplicação
+    E clico em Criar Anúncio
+    E eu preencho todos os campos requeridos do formulário corretamente
+    E deixo o campo Endereço em branco
+    Quando eu clicar em Criar Anúncio
+    Então uma mensagem de erro será apresentada
+    E o anúncio não será criado.
+```
+
+### Cenário 11 - Verificar se não é possível criar um anúncio com campo Número em branco
+
+```gherkin
+    Dado que estou logado na aplicação
+    E clico em Criar Anúncio
+    E eu preencho todos os campos requeridos do formulário corretamente
+    E deixo o campo Número em branco
+    Quando eu clicar em Criar Anúncio
+    Então uma mensagem de erro será apresentada
+    E o anúncio não será criado.
+```
+
+### Cenário 12 - Verificar se não é possível criar um anúncio com campo Foto Principal em branco
+
+```gherkin
+    Dado que estou logado na aplicação
+    E clico em Criar Anúncio
+    E eu preencho todos os campos requeridos do formulário corretamente
+    E deixo o campo Foto principal em branco
+    Quando eu clicar em Criar Anúncio
+    Então uma mensagem de erro será apresentada
+    E o anúncio não será criado.
+```
+
