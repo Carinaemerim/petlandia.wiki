@@ -30,7 +30,7 @@ A1.3 No Menu Meus Anúncios, o Usuário clica em Todos.<br>
 A1.4 Usuário clica sobre o anúncio da lista que deseja editar.<br>
 A1.5 Usuário clica em editar.<br>
 A1.6 Usuário realiza as alterações nos campos editáveis.<br>
-A1.7 Usuário clica em Atualizar Anúncio.<br>
+A1.7 Usuário clica em Atualizar Dados.<br>
 A1.8 Uma mensagem de sucesso é exibida e o usuário é direcionado para os Detalhes do anúncio.<br>
 O caso de uso se encerra.<br>
 
@@ -90,7 +90,7 @@ O caso de uso se encerra.<br>
 
 ### E4 Editar anúncio com dado inválido.
 E1.1 Após execução de A1.4, usuário realiza as alterações porém insere um dado inválido.<br>
-E1.2 Usuário clica em Atualizar anúncio.<br>
+E1.2 Usuário clica em Atualizar Dados.<br>
 E1.3 Uma mensagem de erro informando o problema deve ser apresentada.<br>
 E1.4 O anúncio não deve ser atualizado. <br>
 O caso de uso se encerra.<br>
