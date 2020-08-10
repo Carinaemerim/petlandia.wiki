@@ -380,17 +380,16 @@ Esta funcionalidade irá abranger o gerenciamento de usuários que se trata da c
     E meus dados não serão alterados.
 ``` 
 
-### Cenário 28 - Verificar se não é possível um usuário editar seu cadastro inserindo um cpf inválido no campo cpf.
+### Cenário 28 - Verificar se não é possível um usuário criar cadastro inserindo um email inválido no campo email.
 
 ```gherkin
-    Dado que estou logado na aplicação
-    E eu clico em Gerenciar
-    E clico em Meus Dados
-    E clico em Editar
-    E no campo cpf, altero o termo para um cpf inválido
-    Quando eu clicar no botão Atualizar dados
-    Então uma mensagem de erro é apresentada
-    E meus dados não serão alterados.
+    Dado que não estou logado na aplicação
+    E eu clico em Criar Cadastro
+    E no campo email insiro um termo inválido
+    E preencho os demais dados requeridos do formulário de criação de cadastro
+    Quando eu clicar no botão Criar Cadastro
+    Então uma mensagem de erro é exibida
+    E o cadastro não será criado no sistema.
 ```  
 
 ### Cenário 29 - Verificar se não é possível um usuário criar cadastro com email inválido.
