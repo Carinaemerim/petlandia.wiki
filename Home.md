@@ -2,6 +2,7 @@
 
 * [Documento de Visão](https://github.com/Carinaemerim/petlandia/wiki/Documento-de-vis%C3%A3o)
 * [Regras de negócio](https://github.com/Carinaemerim/petlandia/wiki/Regras-de-Neg%C3%B3cio)
+* [Mensagens do sistema](https://github.com/Carinaemerim/petlandia/wiki/Mensagens-do-sistema)
 
 ## Especificação de Casos de uso
 
