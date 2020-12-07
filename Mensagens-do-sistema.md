@@ -12,20 +12,20 @@
 - Campo bairro com menos de 3 caracteres ou mais de 120 caracteres = **O campo bairro precisa conter entre 3 e 120 caracteres.**
 - Campo cidade com menos de 3 caracteres ou mais de 120 caracteres = **O campo cidade precisa conter entre 3 e 120 caracteres.**
 - Campo estado com quantidade de caracteres diferente de 2 = **O campo estado precisa conter 2 caracteres.**
-- Campo Título não preenchido = Campo requerido.
-- Campo Nome não preenchido = Campo requerido.
-- Campo rua não preenchido = Campo requerido.
-- Campo bairro não preenchido = Campo requerido.
-- Campo cidade não preenchido = Campo requerido.
-- Campo cep não preenchido = Campo requerido.
-- Campo estado não preenchido = Campo requerido.
-- Campo Idade do Pet não preenchido = Campo requerido.
-- Campo Gênero não preenchido = Campo requerido.
-- Campo Porte não preenchido = Campo requerido.
-- Campo Cor predominante não preenchido = Campo requerido.
-- Campo estado não preenchido = Campo requerido.
-- Campo descrição não preenchido = Campo requerido.
-- Campo castrado não preenchido = Campo requerido.
+- Campo Título não preenchido = **Campo requerido.**
+- Campo Nome não preenchido = **Campo requerido.**
+- Campo rua não preenchido = **Campo requerido.**
+- Campo bairro não preenchido = **Campo requerido.**
+- Campo cidade não preenchido = **Campo requerido.**
+- Campo cep não preenchido = **Campo requerido.**
+- Campo estado não preenchido = **Campo requerido.**
+- Campo Idade do Pet não preenchido = **Campo requerido.**
+- Campo Gênero não preenchido = **Campo requerido.**
+- Campo Porte não preenchido = **Campo requerido.**
+- Campo Cor predominante não preenchido = **Campo requerido.**
+- Campo estado não preenchido = **Campo requerido.**
+- Campo descrição não preenchido = **Campo requerido.**
+- Campo castrado não preenchido = **Campo requerido.**
 
 ## Comentários
 
