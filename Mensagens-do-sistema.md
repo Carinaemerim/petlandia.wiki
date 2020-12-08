@@ -52,9 +52,6 @@
 - Campo mensagem com menos de 5 caracteres ou mais de 250 caracteres = **O comentário precisa conter entre 5 e 250 caracteres.** 
 - Campo mensagem não preenchido = **Campo requerido.**
 
-## Permissões
-
-
-
-
-## Login
+## Denúncias
+- Campo mensagem com menos de 10 caracteres ou mais de 250 caracteres = **A mensagem precisa conter entre 10 e 250 caracteres.**
+- Campo mensagem não preenchido = **Campo requerido.**
