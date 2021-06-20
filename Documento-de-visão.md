@@ -44,12 +44,12 @@ Usuário logado| São os principais utilizadores do sistema. Tratam-se de pessoa
 ### Moderadores
 Nome&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Descrição | Responsabilidade
 ---- | :----------:| :----------------: 
-Moderador de anúncios e comentários| O moderador de anúncios e comentários é um usuário logado com privilégio de bloquear conteúdos de anúncios e comentários previamente reportados por outros usuários logados. | Pessoa que analisar as denúncias de anúncios e comentários realizadas por usuários logados, para assegurar que informações indevidas ou incorretas não estejam disponíveis na plataforma.
+Moderador de anúncios e comentários| O moderador de anúncios e comentários é um usuário logado com privilégio de bloquear conteúdos de anúncios e comentários previamente reportados por outros usuários logados e reportar perfis de usuários que estão realizando ações indevidas no sistema. | Pessoa que analisa as denúncias de anúncios e comentários realizadas por usuários logados, para assegurar que informações indevidas ou incorretas não estejam disponíveis na plataforma.
 
 ### Administradores
 Nome&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| Descrição | Responsabilidade
 ---- | ----------| ---------------- 
-Administrador do sistema| O Administrador do sistema possui os privilégios de um Moderador de anúncios e comentários. | Além de possuir as responsabilidades do Moderador, também é responsável por bloquear outros usuários logados e moderadores como forma de prevenir ações e conteúdos impróprios na plataforma.
+Administrador do sistema| O Administrador do sistema possui os privilégios de um Moderador de anúncios e comentários. | Além de possuir as responsabilidades do Moderador, é responsável por bloquear outros usuários logados e moderadores como forma de prevenir ações e conteúdos impróprios na plataforma e gerencia as permissões dos usuários.
 
 ### Time de Desenvolvimento
 Nome &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| Descrição | Responsabilidade 
@@ -63,9 +63,9 @@ Para &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb
 :----: | :---------: 
 Que | necessitam de meios para compartilhar fotos e informações de animais que estão aguardando adoção e poderem manter contato com pessoas que desejam adotar ou auxiliar estes animais
 O | Petlandia
-É | um sistema de cadastramento e promoção de anúncios de animais disponíveis para adoção.
+É | um sistema de cadastro e promoção de anúncios de animais disponíveis para adoção.
 Ao contrário | do Amor Vira-Lata
-Nosso Produto | é desenvolvido e disponibilizado de maneira voluntária, baseando-se nas necessidades identificadas dentro do problema explanado e assim oferecendo uma ferramenta simples e que possa realizar o elo de ligação entre animais e seus possíveis adotantes. Além disso os próprios usuários poderão inserir anúncios de animais que necessitam de adoção, mediante cadastro na ferramenta.
+Nosso Produto | é desenvolvido e disponibilizado de maneira voluntária, baseando-se nas necessidades identificadas dentro do problema explanado e assim oferecendo uma ferramenta simples e que possa realizar o elo de ligação entre animais e seus possíveis adotantes. Além disso os próprios usuários poderão inserir anúncios de animais que necessitam de adoção, mediante cadastro no sistema.
 
 ## 5. Necessidades e Funcionalidades do Produto
 
@@ -100,14 +100,8 @@ Nosso Produto | é desenvolvido e disponibilizado de maneira voluntária, basean
 ### 4. Gerenciar permissões de usuário
 * **Benefício**: Importante
 * **Funcionalidades**: <br/>
-#### 4.1 Conceder permissão moderador<br/>
-  * Atores Envolvidos: Moderador, Administrador.<br/>
-#### 4.2 Retirar permissão moderador<br/>
-  * Atores Envolvidos: Moderador, Administrador.<br/>
-#### 4.3 Conceder permissão Administrador<br/>
-  * Atores Envolvidos: Administrador.<br/>
-#### 4.4 Retirar permissão Administrador<br/>
-  * Atores Envolvidos: Administrador.<br/>
+#### 4.1 Alterar permissão usuário<br/>
+  * Atores Envolvidos: Moderador, Administrador, Usuário Logado.<br/>
 
 ### 5. Visualizar anúncios
 * **Benefício**: Crítico
@@ -115,7 +109,7 @@ Nosso Produto | é desenvolvido e disponibilizado de maneira voluntária, basean
 #### 5.1 Visualizar anúncio(s)<br/>
   * Atores Envolvidos: Visitante, Usuário logado, Moderador, Administrador.<br/>
 #### 5.2 Filtrar anúncio(s)<br/>
-  * Atores Envolvidos: Usuário, Usuário logado, Moderador, Administrador.<br/>
+  * Atores Envolvidos: Visitante, Usuário logado, Moderador, Administrador.<br/>
 #### 5.3 Visualizar anúncio(s) sugeridos<br/>
   * Atores Envolvidos: Usuário logado, Moderador, Administrador.<br/>
 
@@ -126,6 +120,8 @@ Nosso Produto | é desenvolvido e disponibilizado de maneira voluntária, basean
   * Atores Envolvidos: Administrador, Moderador, Usuário Logado<br/>
 #### 6.2 Denunciar comentário(s)<br/>
   * Atores Envolvidos: Administrador, Moderador, Usuário Logado<br/>
+#### 6.3 Denunciar usuário(s)<br/>
+  * Atores Envolvidos: Administrador, Moderador<br/>
 
 ### 7. Moderar conteúdo denunciado
 * **Benefício**: Crítico
@@ -133,6 +129,8 @@ Nosso Produto | é desenvolvido e disponibilizado de maneira voluntária, basean
   * Atores Envolvidos: Administrador, Moderador.<br/>
 #### 7.2 Moderar comentários(s)<br/>
   * Atores Envolvidos: Administrador, Moderador<br/>
+#### 7.3 Moderar usuário(s)<br/>
+  * Atores Envolvidos: Administrador<br/>
 
 ## 6. Proposta de Solução Tecnológica Escolhida
 
@@ -152,8 +150,7 @@ _Administrador:_
 
 _Moderador:_
 * O moderador poderá aprovar ou rejeitar denúncias de anúncios e comentários.<br>
-* O moderador só poderá inativar um anúncio que foi denunciado. <br>
-* O moderador só poderá excluir um comentário que foi denunciado. <br>
+* O moderador poderá reportar usuário ao administrador. <br>
 
 _Usuário logado:_
 * O usuário logado poderá fazer upload de no mínimo uma e no máximo três fotos por anúncio.<br>
