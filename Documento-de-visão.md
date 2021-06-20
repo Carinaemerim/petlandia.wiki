@@ -8,7 +8,8 @@ Data &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb
 11/05   | 3.0    | Adição de restrições | Carina Leal
 21/06   | 4.0    | Adição de funcionalidades | Carina Leal
 2/06   | 4.1    | Pequenas correções nos textos | Carina Leal
-29/06   | 4.2    | Alteração regra de negócio | Carina Leal
+6/06   | 4.2    | Alteração regra de negócio | Carina Leal
+20/06   | 5.0    | Adição de funcionalidade | Carina Leal
 
 ## 1. Objetivo
 
