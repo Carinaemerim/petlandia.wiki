@@ -45,12 +45,12 @@ Usuário logado| São os principais utilizadores do sistema. Tratam-se de pessoa
 ### Moderadores
 Nome&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Descrição | Responsabilidade
 ---- | :----------:| :----------------: 
-Moderador de anúncios e comentários| O moderador de anúncios e comentários é um usuário logado com privilégio de bloquear conteúdos de anúncios e comentários previamente reportados por outros usuários logados e reportar perfis de usuários que estão realizando ações indevidas no sistema. | Pessoa que analisa as denúncias de anúncios e comentários realizadas por usuários logados, para assegurar que informações indevidas ou incorretas não estejam disponíveis na plataforma.
+Moderador de anúncios e comentários| O moderador de anúncios e comentários é um usuário logado com privilégio de bloquear conteúdos de anúncios e comentários previamente reportados por outros usuários logados e reportar perfis de usuários que estão realizando ações indevidas no sistema. | Pessoa que analisa as denúncias de anúncios e comentários realizadas por usuários logados, para assegurar que informações indevidas ou incorretas não estejam disponíveis na plataforma. Também poderá denunciar usuários ao administrador, caso identifique ações suspeitas no sistema.
 
 ### Administradores
 Nome&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| Descrição | Responsabilidade
 ---- | ----------| ---------------- 
-Administrador do sistema| O Administrador do sistema possui os privilégios de um Moderador de anúncios e comentários. | Além de possuir as responsabilidades do Moderador, é responsável por bloquear outros usuários logados e moderadores como forma de prevenir ações e conteúdos impróprios na plataforma e gerencia as permissões dos usuários.
+Administrador do sistema| O Administrador do sistema possui os privilégios de um Moderador de anúncios e comentários. | Além de possuir as responsabilidades do Moderador, é responsável por banir outros usuários logados e moderadores como forma de prevenir ações e conteúdos impróprios na plataforma e gerencia as permissões dos usuários. 
 
 ### Time de Desenvolvimento
 Nome &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| Descrição | Responsabilidade 
@@ -140,33 +140,5 @@ Durante o processo de desenvolvimento algumas outras ferramentas foram utilizada
 
 ## 7. Restrições
 
-**Funcionais/Negócio:**<br>
-_Administrador:_
-* O administrador poderá banir usuários.<br>
-* O administrador poderá conceder ou retirar permissão de administrador ou moderador de outros usuários existentes na plataforma.<br>
-* O administrador não poderá retirar sua própria permissão.<br>
-* O administrador não poderá banir seu próprio usuário. <br>
-* O administrador poderá inativar qualquer anúncio. <br>
-* O administrador poderá excluir qualquer comentário. 
-
-_Moderador:_
-* O moderador poderá aprovar ou rejeitar denúncias de anúncios e comentários.<br>
-* O moderador poderá reportar usuário ao administrador. <br>
-
-_Usuário logado:_
-* O usuário logado poderá fazer upload de no mínimo uma e no máximo três fotos por anúncio.<br>
-* O usuário logado só poderá realizar alterações nos anúncios que ele próprio criou. <br>
-* O usuário logado só poderá alterar um anúncio que ele criou se o mesmo estiver ativo. <br>
-* O usuário logado poderá realizar denúncia de anúncios.<br>
-* O usuário logado poderá realizar denúncia de comentários.
-
-_Visitante:_
-* O Visitante só poderá realizar cadastro usando um cpf que ainda não existe no sistema. <br>
-* O Visitante só poderá realizar cadastro usando um nome de usuário que ainda não existe no sistema.<br>
-* Este usuário poderá realizar consultas e filtros no sistema.<br>
-* Este usuário poderá criar seu cadastro no sistema.<br>
-* Não será possível utilizar um nome de usuário/cpf que foi banido previamente pelo administrador. <br>
-
 **Tecnológicas:** O sistema dependerá de conexão com a internet para poder ser utilizado. Em um primeiro momento não será otimizado para uso mobile.
 
-**Operacionais:** O sistema deverá estar disponível 24 horas por dia, 7 dias da semana.
